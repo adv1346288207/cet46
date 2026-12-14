@@ -1,0 +1,174 @@
+{
+  "id": "cet6-2016-12-3",
+  "title": "2016年12月 六级真题 第3套",
+  "category": "CET-6",
+  "date": "2016-12",
+  "source": "2016年12月六级真题(第3套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · The American Workplace Is Broken. Here’s How We Can Start Fixing It.",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Americans are working longer and harder hours than ever before.", "zh": "美国人的工作时间比以往任何时候都更长，工作也更拼命。"},
+          {"en": "83% of workers say they’re stressed about their jobs, nearly 50% say work-related stress is interfering with their sleep, and 60% use their smartphones to check in with work outside of normal working hours.", "zh": "83% 的员工说他们对自己的工作感到有压力，近 50% 的人说与工作相关的压力正在影响他们的睡眠，还有 60% 的人会在正常工作时间之外用智能手机查看工作。"},
+          {"en": "No wonder only 13% of employees worldwide feel engaged in their occupation.", "zh": "难怪全世界只有 13% 的员工对自己的职业有投入感。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Glimmers (少许) of hope, however, are beginning to emerge in this bruising environment: Americans are becoming aware of the toll their jobs take on them, and employers are exploring ways to alleviate the harmful effects of stress and overwork.", "zh": "不过，在这种令人身心俱疲的环境中，已经开始出现一线希望：美国人开始意识到工作给他们造成的损害，雇主也在探索各种办法来减轻压力和过度工作带来的有害影响。"},
+          {"en": "Yet much more work remains to be done.", "zh": "但还有更多的工作要做。"},
+          {"en": "To call stress an epidemic isn’t exaggeration.", "zh": "把压力称为一种流行病并不夸张。"},
+          {"en": "The 83% of American employees who are stressed about their jobs---up from 73% just a year before—say that poor compensation and an unreasonable workload are their number-one sources of stress.", "zh": "因工作而感到有压力的美国员工占 83%——一年前这一比例还是 73%——他们说，薪酬低和不合理的工作量是他们最主要的压力来源。"},
+          {"en": "And if you suspected that the workplace had gotten more stressful than it was just a few decades ago, you’re right.", "zh": "如果你曾怀疑如今职场比几十年前压力更大，那你想得没错。"},
+          {"en": "Stress levels increased 18% for women and 24% for men from 1983 to 2009.", "zh": "从 1983 年到 2009 年，女性的压力水平上升了 18%，男性上升了 24%。"},
+          {"en": "Stress is also starting earlier in life, with some data suggesting that today’s teens are even more stressed than adults.", "zh": "压力也开始在更早的人生阶段出现，一些数据表明，如今的青少年甚至比成年人压力更大。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Stress is taking a significant toll on our health, and the collective public health cost may be enormous.", "zh": "压力正在严重损害我们的健康，而由此产生的整体公共健康代价可能极为巨大。"},
+          {"en": "Occupational stress increases the risk of heart attack and diabetes, accelerates the aging process, decreases longevity, and contributes to depression and anxiety, among numerous other negative health outcomes.", "zh": "职业压力会增加心脏病发作和糖尿病的风险，加速衰老过程，缩短寿命，并导致抑郁和焦虑，此外还会造成许多其他负面的健康后果。"},
+          {"en": "Overall, stress-related health problems account for up to 90% of hospital visits, many of them preventable.", "zh": "总体而言，与压力相关的健康问题占就医人次的比例高达 90%，其中许多本是可以预防的。"},
+          {"en": "Your job is “literally killing you,” as The Washington Post put it.", "zh": "正如《华盛顿邮报》所说，你的工作“真的在杀死你”。"},
+          {"en": "It’s also hurting our relationships.", "zh": "它也在伤害我们的人际关系。"},
+          {"en": "Working parents say they feel stressed, tired, rushed and short on quality time with their children, friends and partners.", "zh": "有工作的父母说，他们感到压力大、疲惫、时间仓促，缺少与孩子、朋友和伴侣共度的优质时光。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Seven in ten workers say they struggle to maintain work-life balance.", "zh": "十分之七的员工说他们很难保持工作与生活的平衡。"},
+          {"en": "As technology (and with it, work emails) seeps (渗入) into every aspect of our lives, work-life balance has become an almost meaningless term.", "zh": "随着技术（以及随之而来的工作邮件）渗入我们生活的方方面面，工作与生活的平衡已经成了一个几乎毫无意义的词。"},
+          {"en": "Add a rapidly changing economy and an uncertain future to this 24/7 connectivity, and you’ve got a recipe for overwork, according to Phyllis Moen.", "zh": "菲利斯·莫恩认为，在这种全天候互联的基础上，再加上瞬息万变的经济和不确定的未来，就很容易导致过度工作。"},
+          {"en": "“There’s rising work demand coupled with the insecurity of mergers, takeovers, downsizing and other factors, ”Moen said.", "zh": "莫恩说：“工作要求不断提高，同时又伴随着并购、收购、裁员等因素带来的不安全感。”"},
+          {"en": "“Part of the work-life issue has to talk about uncertainty about the future.”", "zh": "“工作与生活问题有一部分必然涉及未来的不确定性。”"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "These factors have converged to create an increasingly impossible situation with many employees overworking to the point of burnout.", "zh": "这些因素汇聚在一起，造成了越来越难以承受的局面，许多员工过度工作到了精疲力竭的地步。"},
+          {"en": "It’s not only unsustainable for workers, but also for the companies that employ them.", "zh": "这不仅对员工来说不可持续，对雇用他们的公司来说也是如此。"},
+          {"en": "Science has shown a clear correlation between high stress levels in workers and absenteeism (旷工), reduced productivity, disengagement and high turnover.", "zh": "科学研究已经表明，员工的高压力水平与旷工、生产率下降、工作投入度低和高离职率之间存在明显的相关性。"},
+          {"en": "Too many workplace policies effectively prohibit employees from developing a healthy work-life balance by barring them from taking time off, even when they need it most.", "zh": "太多的职场政策不让员工休假，即使在他们最需要休假的时候也是如此，实际上就是禁止员工形成健康的工作与生活平衡。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "The U.S. trails far behind every wealthy nation and many developing ones that have family-friendly work policies including paid parental leave, paid sick days and breast-feeding support, according to a 2007 study.", "zh": "根据 2007 年的一项研究，美国远远落后于每一个富裕国家以及许多发展中国家，这些国家都有家庭友好型的工作政策，包括带薪育儿假、带薪病假和母乳喂养支持。"},
+          {"en": "The U.S. is also the only advanced economy that does not guarantee workers paid vacation time, and it’s one of only two countries in the world that does not offer guaranteed paid maternity leave.", "zh": "美国还是唯一一个不保障员工带薪休假时间的发达经济体，也是世界上仅有的两个不提供带薪产假保障的国家之一。"},
+          {"en": "But even when employees are given paid time off, workplace norms and expectations that pressure them to overwork often prevent them from taking it.", "zh": "但即使员工获得了带薪休假，那些迫使他们过度工作的职场规范和期望也常常使他们无法真正休假。"},
+          {"en": "Full-time employees who do have paid vacation days only use half of them on average.", "zh": "确实拥有带薪休假的全职员工，平均只休了其中一半。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "Our modern workplaces also operate based on outdated time constraints.", "zh": "我们的现代职场还按照过时的时间限制来运转。"},
+          {"en": "The practice of clocking in for an eight-hour workday is a leftover from the days of the Industrial Revolution, as reflected in the then-popular saying, “Eight hours labor, eight hours recreation, eight hours rest.”", "zh": "打卡上满八小时班的做法是工业革命时代遗留下来的，正如当时流行的一句话所反映的：“八小时工作，八小时娱乐，八小时休息。”"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "We’ve held on to this workday structure—but thanks to our digital devices, many employees never really clock out.", "zh": "我们一直沿用着这种工作日结构——但多亏了我们的数字设备，许多员工其实从未真正下班。"},
+          {"en": "Today, the average American spends 8.8 hours at work daily, and the majority of working professionals spend additional hours checking in with work during evenings, weekends and even vacations.", "zh": "如今，美国人平均每天花 8.8 小时工作，而大多数职场人士还会在晚上、周末甚至假期额外花时间处理工作。"},
+          {"en": "The problem isn’t the technology itself, but that the technology is being used to create more flexibility for the employer rather than the employee.", "zh": "问题不在于技术本身，而在于技术被用来为雇主而非员工创造更多灵活性。"},
+          {"en": "In a competitive work environment, employers are able to use technology to demand more from their employees rather than motivating workers with flexibility that benefits them.", "zh": "在竞争激烈的工作环境中，雇主能够利用技术向员工提出更多要求，而不是用对员工有益的灵活性来激励他们。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "In a study published last year, psychologists coined the term “workplace telepressure” to describe an employee’s urge to immediately respond to emails and engage in obsessive thoughts about returning an email to one’s boss, colleagues or clients.", "zh": "在去年发表的一项研究中，心理学家创造了“职场远程压力”这一术语，用来描述员工急于立即回复邮件、并反复想着要给老板、同事或客户回邮件的状态。"},
+          {"en": "The researchers found that telepressure is a major cause of stress at work, which over time contributes to physical and mental burnout.", "zh": "研究人员发现，远程压力是工作压力的一个主要原因，久而久之会导致身心俱疲。"},
+          {"en": "Of the 300 employees participating in the study, those who experienced high levels of telepressure were more likely to agree with statements assessing burnout, like “I’ve no energy for going to work in the morning,” and to report feeling fatigued and unfocused.", "zh": "在参与研究的 300 名员工中，那些远程压力水平高的人更可能认同用于评估职业倦怠的说法，比如“我早上没有力气去上班”，也更可能报告自己感到疲惫、注意力不集中。"},
+          {"en": "Telepressure was also correlated with sleeping poorly and missing work.", "zh": "远程压力还与睡眠不佳和缺勤相关。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "Harvard Business School professor Leslie Perlow explains that when people feel the pressure to be always “on,” they find ways to accommodate that pressure, including altering their schedules, work habits and interactions with family and friends.", "zh": "哈佛商学院教授莱斯利·珀洛解释说，当人们感到必须时刻“在线”的压力时，他们会想办法适应这种压力，包括调整自己的日程、工作习惯以及与家人和朋友的相处方式。"},
+          {"en": "Perlow calls this vicious cycle the “cycle of responsiveness”: Once bosses and colleagues experience an employee’s increased responsiveness, they increase their demands on the employee’s time.", "zh": "珀洛把这一恶性循环称为“响应循环”：一旦老板和同事体会到某位员工的响应速度变快，他们就会对这位员工的时间提出更多要求。"},
+          {"en": "And because a failure to accept these increased demands indicates a lack of commitment to one’s work, the employee complies.", "zh": "而且，由于不接受这些增加的要求会被视为对工作缺乏投入，员工便只好顺从。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "To address skyrocketing employee stress levels, many companies have implemented workplace wellness programs, partnering with health care providers that have created programs to promote employee health and well-being.", "zh": "为了应对员工急剧上升的压力水平，许多公司实施了职场健康计划，与医疗服务提供商合作，由后者设计出促进员工健康和幸福的方案。"},
+          {"en": "Some research does suggest that these programs hold promise.", "zh": "一些研究确实表明这些计划是有希望的。"},
+          {"en": "A study of employees at health insurance provider Aetna revealed that roughly one quarter of those taking in-office yoga and mindfulness classes reported a 28% reduction in their stress levels and a 20% improvement in sleep quality.", "zh": "一项针对安泰健康保险公司员工的研究显示，参加公司内瑜伽和正念课程的员工中约有四分之一的人报告说，他们的压力水平下降了 28%，睡眠质量提高了 20%。"},
+          {"en": "These less-stressed workers gained an average of 62 minutes per week of productivity.", "zh": "这些压力较小的员工平均每周多出 62 分钟的生产力。"},
+          {"en": "While yoga and meditation (静思) are scientifically proven to reduce stress levels, these programs do little to target the root causes of burnout and disengagement.", "zh": "虽然瑜伽和静思已被科学证明可以降低压力水平，但这些计划对解决职业倦怠和缺乏投入的根源几乎没有什么作用。"},
+          {"en": "The conditions creating the stress are long hours, unrealistic demands and deadlines, and work-life conflict.", "zh": "造成压力的状况是工作时间过长、不切实际的要求和截止期限，以及工作与生活的冲突。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "Moen and her colleagues may have found the solution.", "zh": "莫恩和她的同事可能已经找到了解决办法。"},
+          {"en": "In a 2011 study, she investigated the effects of implementing a Results Only Work Environment (ROWE) on the productivity and well-being of employees at Best Buy’s corporate headquarters.", "zh": "在 2011 年的一项研究中，她考察了在百思买公司总部实施“只看结果的工作环境”（ROWE）对员工生产力和幸福感的影响。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "For the study, 325 employees spent six months taking part in ROWE, while a control group of 334 employees continued with their normal workflow.", "zh": "在这项研究中，325 名员工参与了为期六个月的 ROWE，而由 334 名员工组成的对照组则继续按正常工作流程工作。"},
+          {"en": "The ROWE participants were allowed to freely determine when, where and how they worked---the only thing that mattered was that they got the job done.", "zh": "参与 ROWE 的员工可以自由决定何时、何地以及如何工作——唯一重要的是把工作完成。"},
+          {"en": "The results were striking.", "zh": "结果十分惊人。"},
+          {"en": "After six months, the employees who participated in ROWE reported reduced work-family conflict and a better sense of control of their time, and they were getting a full hour of extra sleep each night.", "zh": "六个月后，参与 ROWE 的员工报告说，工作与家庭的冲突减少了，对自己时间的掌控感更强了，而且他们每晚多睡了整整一个小时。"},
+          {"en": "The employees were less likely to leave their jobs, resulting in reduced turnover.", "zh": "员工离职的可能性降低了，从而降低了离职率。"},
+          {"en": "It’s important to note that the increased flexibility didn’t encourage them to work around the clock.", "zh": "值得注意的是，增加的灵活性并没有促使他们夜以继日地工作。"},
+          {"en": "“They didn’t work anywhere and all the time---they were better able to manage their work,” Moen said.", "zh": "莫恩说：“他们并没有随时随地都在工作——他们只是能更好地管理自己的工作。”"},
+          {"en": "“Flexibility and control is key,” she continued.", "zh": "她接着说：“灵活性和掌控感是关键。”"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Dr. Donald Sadoway at MIT started his own battery company with the hope of changing the world’s energy future.", "zh": "麻省理工学院的唐纳德·萨多韦博士创办了自己的电池公司，希望改变世界能源的未来。"},
+          {"en": "It’s a dramatic endorsement for a technology most people think about only when their smartphone goes dark.", "zh": "对于一种大多数人只在智能手机没电时才会想起的技术来说，这是一种引人注目的认可。"},
+          {"en": "But Sadoway isn’t alone in trumpeting energy storage as a missing link to a cleaner, more efficient, and more equitable energy future.", "zh": "但把储能誉为通往更清洁、更高效、更公平的能源未来的缺失一环并大声倡导的，并不只有萨多韦一人。"}
+        ]},
+        {"sentences": [
+          {"en": "Scientists and engineers have long believed in the promise of batteries to change the world.", "zh": "长期以来，科学家和工程师一直相信电池具有改变世界的潜力。"},
+          {"en": "Advanced batteries are moving out of specialized markets and creeping into the mainstream, signaling a tipping point for forward-looking technologies such as electric cars and rooftop solar panels.", "zh": "先进电池正走出专业市场，悄然进入主流，标志着电动汽车和屋顶太阳能电池板等前瞻性技术到了临界点。"}
+        ]},
+        {"sentences": [
+          {"en": "The ubiquitous (无所不在的) battery has already come a long way, of course.", "zh": "当然，无所不在的电池已经取得了长足的进步。"},
+          {"en": "For better or worse, batteries make possible our mobile-first lifestyles, our screen culture, our increasingly globalized world.", "zh": "无论好坏，电池使我们“移动优先”的生活方式、我们的屏幕文化、我们日益全球化的世界成为可能。"},
+          {"en": "Still, as impressive as all this is, it may be trivial compared with what comes next.", "zh": "尽管如此，这一切虽然令人印象深刻，但与接下来出现的变化相比，或许微不足道。"},
+          {"en": "Having already enabled a communications revolution, the battery is now poised to transform just about everything else.", "zh": "电池已经促成了通信革命，如今它又即将改变几乎其他一切。"}
+        ]},
+        {"sentences": [
+          {"en": "The wireless age is expanding to include not just our phones, tablets, and laptops, but also our cars, homes, and even whole communities.", "zh": "无线时代正在扩展，不仅涵盖我们的手机、平板电脑和笔记本电脑，还包括我们的汽车、住宅，甚至整个社区。"},
+          {"en": "In emerging economies, rural communities are bypassing the wires and wooden poles that spread power.", "zh": "在新兴经济体中，农村社区正绕过那些用于输送电力的电线和木杆。"},
+          {"en": "Instead, some in Africa and Asia are seeing their first lightbulbs illuminated by the power of sunlight stored in batteries.", "zh": "相反，在非洲和亚洲，一些人正看着自己的第一批灯泡被储存在电池里的太阳能点亮。"}
+        ]},
+        {"sentences": [
+          {"en": "Today, energy storage is a $33 billion global industry that generates nearly 100 gigawatt-hours of electricity per year.", "zh": "如今，储能是一个规模达 330 亿美元的全球产业，每年发电近 100 吉瓦时。"},
+          {"en": "By the end of the decade, it’s expected to be worth over $50 billion and generate 160 gigawatt-hours, enough to attract the attention of major companies that might not otherwise be interested in a decidedly pedestrian technology.", "zh": "到本十年末，其规模预计将超过 500 亿美元，发电量达到 160 吉瓦时，足以吸引那些原本可能对一项实在平淡无奇的技术不感兴趣的大公司的注意。"},
+          {"en": "Even utility companies, which have long viewed batteries and alternative forms of energy as a threat, are learning to embrace the technologies as enabling rather than disrupting.", "zh": "就连长期把电池和其他形式能源视为威胁的电力公司，也在学着把这些技术当作赋能手段而非颠覆力量来接纳。"}
+        ]},
+        {"sentences": [
+          {"en": "Today’s battery breakthroughs come as the world looks to expand modern energy access to the billion or so people without it, while also cutting back on fuels that warm the planet.", "zh": "当今的电池突破出现之际，世界正寻求让约十亿无法获得现代能源的人用上现代能源，同时减少使用使地球变暖的燃料。"},
+          {"en": "Those simultaneous challenges appear less overwhelming with increasingly better answers to a centuries-old question: how to make power portable.", "zh": "随着对一个延续数百年的问题——如何让电力便携——有了越来越好的答案，这些同时出现的挑战似乎不再那么难以应对。"},
+          {"en": "To be sure, the battery still has a long way to go before the nightly recharge completely replaces the weekly trip to the gas station.", "zh": "诚然，在每晚充电完全取代每周去一趟加油站之前，电池还有很长的路要走。"},
+          {"en": "A battery-powered world comes with its own risks, too.", "zh": "一个由电池驱动的世界也有其自身的风险。"},
+          {"en": "What happens to the centralized electric grid, which took decades and billions of dollars to build, as more and more people become “prosumers,” who produce and consume their own energy onsite?", "zh": "随着越来越多的人成为“产消者”，在现场生产和消费自己的能源，那个花了数十年、数十亿美元才建成的集中式电网会怎么样呢？"}
+        ]},
+        {"sentences": [
+          {"en": "No one knows which---if any---battery technology will ultimately dominate, but one thing remains clear.", "zh": "没有人知道哪种电池技术——如果有的话——最终会占据主导地位，但有一点仍然很清楚。"},
+          {"en": "The future of energy is in how we store it.", "zh": "能源的未来在于我们如何储存能源。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "More than 100 years ago, American sociologist W. E. B. Du Bois was concerned that race was being used as a biological explanation for what he understood to be social and cultural differences between different populations of people.", "zh": "100 多年前，美国社会学家 W. E. B. 杜波依斯担心，种族正被当作一种生物学解释，用来解释他眼中不同人群之间的社会与文化差异。"},
+          {"en": "He spoke out against the idea of “white” and “black” as distinct groups, claiming that these distinctions ignored the scope of human diversity.", "zh": "他公开反对把“白人”和“黑人”视为两个截然不同的群体，称这种区分忽视了人类多样性的范围。"}
+        ]},
+        {"sentences": [
+          {"en": "Science would favor Du Bois.", "zh": "科学会站在杜波依斯一边。"},
+          {"en": "Today, the mainstream belief among scientists is that race is a social construct without biological meaning.", "zh": "如今，科学家中的主流看法是：种族是一种社会建构，并不具有生物学意义。"},
+          {"en": "In an article published in the journal Science, four scholars say racial categories need to be phased out.", "zh": "在《科学》杂志上发表的一篇文章中，四位学者表示，种族类别需要逐步取消。"}
+        ]},
+        {"sentences": [
+          {"en": "“Essentially, I could not agree more with the authors,” said Svante Paabo, a biologist and director of the Max Planck Institute for Evolutionary Anthropology in Germany.", "zh": "“从根本上说，我非常赞同这些作者的观点，”斯万特·帕博说。他是生物学家，也是德国马克斯·普朗克进化人类学研究所所长。"},
+          {"en": "In one example that demonstrated genetic differences were not fixed along racial lines, the full genomes (基因组) of James Watson and Craig Venter, two famous American scientists of European ancestry, were compared to that of a Korean scientist, Seong-Jin Kim.", "zh": "有一个例子证明，基因差异并非按种族界线固定不变：研究人员把两位欧洲血统的美国著名科学家詹姆斯·沃森和克雷格·文特的完整基因组，与韩国科学家金成镇的基因组进行了比较。"},
+          {"en": "It turned out that Watson and Venter shared fewer variations in their genetic sequences than they each shared with Kim.", "zh": "结果发现，沃森和文特彼此共有的基因序列变异，比他们各自与金成镇共有的变异还要少。"},
+          {"en": "Michael Yudell, a professor of public health at Drexel University in Philadelphia, said that modern genetics research is operating in a paradox: on the one hand, race is understood to be a useful tool to illuminate human genetic diversity, but on the other hand, race is also understood to be a poorly defined marker of that diversity.", "zh": "费城德雷塞尔大学公共卫生学教授迈克尔·尤德尔说，现代遗传学研究正处于一种悖论之中：一方面，种族被认为是阐明人类遗传多样性的有用工具；另一方面，种族又被认为是对这种多样性界定不清的标志。"},
+          {"en": "Assumptions about genetic differences between people of different races could be particularly dangerous in a medical setting.", "zh": "关于不同种族人群之间基因差异的种种假设，在医疗环境中可能尤其危险。"},
+          {"en": "“If you make clinical predictions based on somebody’s race, you’re going to be wrong a good chunk of the time, Yudell told Live Science.", "zh": "“如果你根据某人的种族做出临床预测，很多时候你都会判断错误，”尤德尔对《生活科学》说。"},
+          {"en": "In the paper, he and his colleagues used the example of cystic fibrosis, which is underdiagnosed in people of African ancestry because it is thought of as a “white” disease.", "zh": "在论文中，他和同事以囊性纤维化为例：这种病在非洲裔人群中诊断不足，因为它被视为一种“白人”疾病。"}
+        ]},
+        {"sentences": [
+          {"en": "So what other variables could be used if the racial concept is thrown out?", "zh": "那么，如果抛弃种族概念，还能使用哪些其他变量呢？"},
+          {"en": "Yudell said scientists need to get more specific with their language, perhaps using terms like “ancestry” or “population” that might more precisely reflect the relationship between humans and their genes, on both the individual and population level.", "zh": "尤德尔说，科学家需要让自己的表述更具体，或许可以使用“血统”或“人群”这样的说法，以更精确地反映人类与其基因之间的关系，无论是个体层面还是群体层面。"},
+          {"en": "The researchers also acknowledged that there are a few areas where race as a construct might still be useful in scientific research: as a political and social, but not biological, variable.", "zh": "研究人员也承认，在少数领域中，作为建构的种族在科学研究中可能仍有用处：它是政治和社会变量，而不是生物学变量。"}
+        ]},
+        {"sentences": [
+          {"en": "“While we argue phasing out racial terminology (术语) in the biological sciences, we also acknowledge that using race as a political or social category to study racism, although filled with lots of challenges, remains necessary given our need to understand how structural inequities and discrimination produce health disparities (差异) between groups.”.", "zh": "“虽然我们主张在生物科学中逐步淘汰种族术语，但我们也承认，把种族作为政治或社会类别来研究种族主义，尽管充满诸多挑战，仍然有其必要，因为我们需要理解结构性不平等和歧视如何造成群体之间的健康差异。”"},
+          {"en": "Yudell said", "zh": "尤德尔说"}
+        ]}
+      ]
+    }
+  ]
+}

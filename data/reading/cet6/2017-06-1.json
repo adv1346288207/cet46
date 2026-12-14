@@ -1,0 +1,167 @@
+{
+  "id": "cet6-2017-06-1",
+  "title": "2017年6月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2017-06",
+  "source": "2017年6月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · The Price of Oil and the Price of Carbon",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Fossil fuel prices are likely to stay \"low for long\".", "zh": "化石燃料价格很可能会“长期低迷”。"},
+          {"en": "Notwithstanding important recent progress in developing renewable fuel sources, low fossil fuel prices could discourage further innovation in, and adoption of, cleaner energy technologies.", "zh": "尽管近期在开发可再生燃料来源方面取得了重要进展，但化石燃料价格低迷可能会抑制清洁能源技术的进一步创新和采用。"},
+          {"en": "The result would be higher emissions of carbon dioxide and other greenhouse gases.", "zh": "其结果将是二氧化碳和其他温室气体排放量的增加。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Policymakers should not allow low energy prices to derail the clean energy transition.", "zh": "决策者不应让低能源价格破坏清洁能源转型。"},
+          {"en": "Action to restore appropriate price incentives, notably through corrective carbon pricing, is urgently needed to lower the risk of irreversible and potentially devastating effects of climate change.", "zh": "亟需采取行动恢复适当的价格激励，尤其是通过矫正性的碳定价，以降低气候变化带来不可逆转、且可能具有毁灭性影响的风险。"},
+          {"en": "That approach also offers fiscal benefits.", "zh": "这种做法还能带来财政收益。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Oil prices have dropped by over 60% since June 2014.", "zh": "自 2014 年 6 月以来，油价已下跌超过 60%。"},
+          {"en": "A commonly held view in the oil industry is that \"the best cure for low oil prices is low oil prices\".", "zh": "石油行业普遍持有的一种观点是：“低油价的最佳解药就是低油价。”"},
+          {"en": "The reasoning behind this saying is that low oil prices discourage investment in new production capacity, eventually shifting the oil supply curve backward and bringing prices back up as existing oil fields—which can be tapped at relatively low marginal cost—are depleted.", "zh": "这句话背后的逻辑是：低油价抑制了对新增产能的投资，随着现有油田——这些油田可以以相对较低的边际成本开采——逐渐枯竭，石油供给曲线最终会向后移动，从而推动价格回升。"},
+          {"en": "In fact, in line with past experience, capital expenditure in the oil sector has dropped sharply in many producing countries, including the United States.", "zh": "事实上，与以往的经验一致，包括美国在内的许多产油国，石油行业的资本支出已大幅下降。"},
+          {"en": "The dynamic adjustment to low oil prices may, however, be different this time around.", "zh": "不过，这一次对低油价的动态调整可能有所不同。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Oil prices are expected to remain lower for longer.", "zh": "预计油价将在更长时间内保持较低水平。"},
+          {"en": "The advent of new technologies has added about 4.2 million barrels per day to the crude oil market, contributing to a global over-supply.", "zh": "新技术的出现使原油市场每天增加约 420 万桶的供应，加剧了全球供应过剩。"},
+          {"en": "In addition, other factors are putting downward pressure on oil prices: change in the strategic behavior of the Organization of Petroleum Exporting Countries, the projected increase in Iranian exports, the scaling-down of global demand (especially from emerging markets), the long-term drop in petroleum consumption in the United States, and some displacement of oil by substitutes.", "zh": "此外，还有其他因素对油价构成下行压力：石油输出国组织战略行为的变化、伊朗出口的预期增长、全球需求（尤其是新兴市场需求）的缩减、美国石油消费的长期下降，以及石油在一定程度上被替代品取代。"},
+          {"en": "These likely persistent forces, like the growth of shale (页岩) oil, point to a \"low for long\" scenario.", "zh": "这些可能持续存在的作用力，比如页岩油的增长，指向一种“长期低迷”的前景。"},
+          {"en": "Futures markets, which show only a modest recovery of prices to around $60 a barrel by 2019, support this view.", "zh": "期货市场显示，到 2019 年油价仅会小幅回升至每桶 60 美元左右，这支持了这一观点。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Natural gas and coal—also fossil fuels—have similarly seen price declines that look to be long-lived.", "zh": "天然气和煤炭——同样是化石燃料——也出现了看似将长期持续的价格下跌。"},
+          {"en": "Coal and natural gas are mainly used for electricity generation, whereas oil is used mostly to power transportation, yet the prices of all these energy sources are linked.", "zh": "煤炭和天然气主要用于发电，而石油主要用于为交通运输提供动力，不过所有这些能源的价格是相互关联的。"},
+          {"en": "The North American shale gas boom has resulted in record low prices there.", "zh": "北美页岩气热潮使该地区气价创下历史新低。"},
+          {"en": "The recent discovery of the giant Zohr gas field off the Egyptian coast will eventually have impact on pricing in the Mediterranean region and Europe, and there is significant development potential in many other places, notably Argentina.", "zh": "最近在埃及海岸附近发现的巨型 Zohr 气田最终将影响地中海地区和欧洲的定价，而其他许多地方也有巨大的开发潜力，尤其是阿根廷。"},
+          {"en": "Coal prices also are low, owing to over-supply and the scaling-down of demand, especially from China, which burns half of the world's coal.", "zh": "煤炭价格同样很低，原因是供应过剩和需求缩减，尤其是中国的需求——中国消耗了全球一半的煤炭。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Technological innovations have unleashed the power of renewables such as wind, hydro, solar, and geothermal (地热).", "zh": "技术创新释放了风能、水能、太阳能和地热等可再生能源的力量。"},
+          {"en": "Even Africa and the Middle East, home to economies that are heavily dependent on fossil fuel exports, have enormous potential to develop renewables.", "zh": "即便是非洲和中东这些经济严重依赖化石燃料出口的地区，发展可再生能源的潜力也极为巨大。"},
+          {"en": "For example, the United Arab Emirates has endorsed an ambitious target to draw 24% of its primary energy consumption from renewable sources by 2021.", "zh": "例如，阿联酋已批准了一个雄心勃勃的目标：到 2021 年，其一次能源消费的 24% 来自可再生能源。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "Progress in the development of renewables could be fragile, however, if fossil fuel prices remain low for long.", "zh": "然而，如果化石燃料价格长期保持低位，可再生能源开发的进展可能会很脆弱。"},
+          {"en": "Renewables account for only a small share of global primary energy consumption, which is still dominated by fossil fuels—30% each for coal and oil, 25% for natural gas.", "zh": "可再生能源在全球一次能源消费中只占很小份额，而全球一次能源消费仍以化石燃料为主——煤炭和石油各占 30%，天然气占 25%。"},
+          {"en": "But renewable energy will have to displace fossil fuels to a much greater extent in the future to avoid unacceptable climate risks.", "zh": "但未来可再生能源必须在更大程度上取代化石燃料，才能避免不可接受的气候风险。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Unfortunately, the current low prices for oil, gas, and coal may provide little incentive for research to find even cheaper substitutes for those fuels.", "zh": "不幸的是，当前石油、天然气和煤炭的低价可能几乎无法激励人们去研究寻找这些燃料更廉价的替代品。"},
+          {"en": "There is strong evidence that both innovation and adoption of cleaner technology are strongly encouraged by higher fossil fuel prices.", "zh": "有强有力的证据表明，较高的化石燃料价格会极大地促进清洁技术的创新和采用。"},
+          {"en": "The same is true for new technologies for alleviating fossil fuel emissions.", "zh": "对于减少化石燃料排放的新技术也是如此。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "The current low fossil fuel price environment will thus certainly delay the energy transition from fossil fuel to clean energy sources.", "zh": "因此，当前化石燃料价格低迷的环境必然会导致从化石燃料向清洁能源的转型延迟。"},
+          {"en": "Unless renewables become cheap enough that substantial carbon deposits are left underground for a very long time, if not forever, the planet will likely be exposed to potentially catastrophic climate risks.", "zh": "除非可再生能源变得足够便宜，使大量碳矿藏被留在地下非常长的时间——甚至永久留存，否则地球很可能会面临潜在的灾难性气候风险。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "Some climate impacts may already be discernible.", "zh": "有些气候影响可能已经可以察觉。"},
+          {"en": "For example, the United Nations Children's Fund estimates that some 11 million children in Africa face hunger, disease, and water shortages as a result of the strongest ElNino (厄尔尼诺) weather phenomenon in decades.", "zh": "例如，联合国儿童基金会估计，由于数十年来最强的厄尔尼诺现象，非洲约有 1100 万儿童面临饥饿、疾病和缺水。"},
+          {"en": "Many scientists believe that El Nino events, caused by warming in the Pacific, are becoming more intense as a result of climate change.", "zh": "许多科学家认为，由太平洋变暖引发的厄尔尼诺现象正因气候变化而变得更加强烈。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Nations from around the world have gathered in Paris for the United Nations Climate Change Conference, COP 21, with the goal of a universal and potentially legally-binding agreement on reducing greenhouse gas emissions.", "zh": "世界各国齐聚巴黎参加联合国气候变化大会（COP 21），目标是达成一项普遍且可能具有法律约束力的温室气体减排协议。"},
+          {"en": "We need very broad participation to fully address the global tragedy that results when countries fail to take into account the negative impact oftheir carbon emissions on the rest of the world.", "zh": "我们需要非常广泛的参与，才能充分应对各国不考虑其碳排放对世界其他地区造成的负面影响而导致的全球性悲剧。"},
+          {"en": "Moreover, non-participation by nations, if sufficiently widespread, can undermine the political will of participating countries to act.", "zh": "此外，如果各国不参与的情况足够普遍，可能会削弱参与国采取行动的政治意愿。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "The nations participating at COP 21 are focusing on quantitative emissions-reduction commitments.", "zh": "参加 COP 21 的国家正聚焦于量化的减排承诺。"},
+          {"en": "Economic reasoning shows that the least expensive way for each country is to put a price on carbon emissions.", "zh": "经济推理表明，对每个国家而言，成本最低的办法是对碳排放定价。"},
+          {"en": "The reason is that when carbon is priced, those emissions reductions that are least costly to implement will happen first.", "zh": "原因在于，一旦碳被定价，那些实施成本最低的减排就会最先落实。"},
+          {"en": "The International Monetary Fund calculates that countries can generate substantial fiscal revenues by eliminating fossil fuel subsidies and levying carbon charges that capture the domestic damage caused by emissions.", "zh": "国际货币基金组织测算，各国可以通过取消化石燃料补贴，并征收能反映排放造成的国内损害的碳费，来获得可观的财政收入。"},
+          {"en": "A tax on upstream carbon sources is one easy way to put a price on carbon emissions, although some countries may wish to use other methods, such as emissions trading schemes.", "zh": "对上游碳源征税是为碳排放定价的一种简便方法，尽管有些国家可能希望采用其他方法，比如排放交易机制。"},
+          {"en": "In order to maximize global welfare, every country's carbon pricing should reflect not only the purely domestic damage from emissions, but also the damage to foreign countries.", "zh": "为了使全球福利最大化，每个国家的碳定价不仅应反映排放对本国造成的损害，也应反映对他国造成的损害。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "Setting the right carbon price will therefore efficiently align the costs paid by carbon users with the true social opportunity cost of using carbon.", "zh": "因此，设定正确的碳价将使碳使用者所付出的成本与使用碳的真实社会机会成本有效对应。"},
+          {"en": "By raising relative demand for clean energy sources, a carbon price would also help align the market return to clean-energy innovation with its social return, spurring the refinement of existing technologies and the development of new ones.", "zh": "通过提高对清洁能源的相对需求，碳价还有助于使清洁能源创新的市场回报与其社会回报相匹配，推动现有技术的改进和新技术的开发。"},
+          {"en": "And it would raise the demand for technologies such as carbon capture and storage, spurring their further development.", "zh": "它还会提高对碳捕集与封存等技术的需求，推动这些技术进一步发展。"},
+          {"en": "If not corrected by the appropriate carbon price, low fossil fuel prices a re not accurately signaling to markets the true social profitability of clean energy.", "zh": "如果不通过适当的碳价加以纠正，化石燃料价格低迷就无法向市场准确传递清洁能源真实的社会盈利性。"},
+          {"en": "While alternative estimates of the damage from carbon emissions differ, and it's especially hard to reckon the likely costs of possible catastrophic climate events, most estimates suggest substantial negative effects.", "zh": "尽管对碳排放损害的估算各不相同，而且尤其难以计算可能发生的灾难性气候事件的潜在代价，但多数估算都表明存在显著的负面影响。"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Direct subsidies to research and development have been adopted by some governments but are a poor substitute for a carbon price: they do only part of the job, leaving in place market incentives to over-use fossil fuels and there by add to the stock of atmospheric greenhouse gases without regard to the collateral (附带的) costs.", "zh": "一些政府采取了对研发的直接补贴，但这难以替代碳价：它们只完成了一部分工作，使过度使用化石燃料、进而增加大气温室气体存量的市场激励依然存在，而不考虑附带的成本。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "The hope is that the success of COP 21 opens the door to future international agreement on carbon prices.", "zh": "人们希望 COP 21 的成功能为未来就碳价达成国际协议打开大门。"},
+          {"en": "Agreement on an international carbon-price floor would be a good starting point in that process.", "zh": "就国际碳价下限达成协议将是这一进程的良好起点。"},
+          {"en": "Failure to address comprehensively the problem of greenhouse gas emissions, however, exposes all generations, present and future, to incalculable risks.", "zh": "然而，如果不能全面解决温室气体排放问题，就会使今世后代的所有人都面临无法估量的风险。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Open data sharers are still in the minority in many fields.", "zh": "在许多领域，公开数据共享者仍属少数。"},
+          {"en": "Although many researchers broadly agree that public access to raw data would accelerate science, most are reluctant to post the results of their own labors online.", "zh": "尽管许多研究人员普遍认同，让公众获取原始数据会加速科学发展，但大多数人仍不愿把自己辛勤研究的成果发布到网上。"},
+          {"en": "Some communities have agreed to share online—geneticists, for example, post DNA sequences at the GenBank repository (库), and astronomers are accustomed to accessing images of galaxies and stars from, say, the Sloan Digital Sky Survey, a telescope that has observed some 500 million objects—but these remain the exception, not the rule.", "zh": "一些学科群体已同意在线共享——例如，遗传学家把 DNA 序列发布到 GenBank 数据库，天文学家也习惯于从斯隆数字巡天这类项目中获取星系和恒星图像，该巡天项目使用的一台望远镜已观测了约 5 亿个天体——但这些仍属例外，而非普遍做法。"},
+          {"en": "Historically, scientists have objected to sharing for many reasons: it is a lot of work; until recently, good databases did no t exist; grant funders were not pushing for sharing; it has been difficult to agree on standards for formatting data; and there is no agreed way to assign credit for data.", "zh": "从历史上看，科学家反对共享数据有多种原因：这项工作量大；直到最近都没有好用的数据库；资助方过去并不推动共享；在数据格式标准上难以达成一致；而且对于数据的功劳归属也没有公认的认定办法。"}
+        ]},
+        {"sentences": [
+          {"en": "But the barriers are disappearing, in part because journals and funding agencies worldwide are encouraging scientists to make their data public.", "zh": "但这些障碍正在消失，部分原因是世界各地的期刊和资助机构都在鼓励科学家公开自己的数据。"},
+          {"en": "Last year, the Royal Society in London said in its report that scientists need to \"shift away from a research culture where data is viewed as a private preserve\".", "zh": "去年，伦敦的英国皇家学会在其报告中表示，科学家需要“摆脱那种把数据视为私人领地的研究文化”。"},
+          {"en": "Funding agencies note that data paid for with public money should be public information, and the scientific community is recognizing that data can now be shared digitally in ways that were not possible before.", "zh": "资助机构指出，用公共资金付费获得的数据应当成为公共信息；科学界也逐渐认识到，如今数据可以以过去无法实现的方式进行数字化共享。"},
+          {"en": "To match the growing demand, services are springing up to make it easier to publish research products online and enable other researchers to discover and cite them.", "zh": "为满足日益增长的需求，各种服务不断涌现，使研究成果更容易在线发布，也让其他研究人员能够发现并引用它们。"},
+          {"en": "Although calls to share data often concentrate on the moral advantages of sharing, the practice is not purely altruistic (利他的).", "zh": "尽管呼吁共享数据的人往往着眼于共享在道德上的好处，但这样做并不完全是利他的。"},
+          {"en": "Researchers who share get plenty of personal benefits, including more connections with colleagues, improved visibility and increased citations.", "zh": "共享数据的研究人员能获得许多个人好处，包括与同行建立更多联系、提高知名度和增加引用次数。"},
+          {"en": "The most successful sharers—those whose data are downloaded and cited the most often---get noticed, and their work gets used.", "zh": "最成功的共享者——即数据被下载和引用次数最多的人——会受到关注，他们的研究也会得到应用。"},
+          {"en": "For example, one of the most popular data sets on multidisciplinary repository Dryad is about wood density around the world; it has been downloaded 5,700 times.", "zh": "例如，多学科数据库 Dryad 上最受欢迎的数据集之一是关于全球木材密度的，它已被下载 5700 次。"},
+          {"en": "Co-author A my Zanne thinks that users probably range from climate-change researchers wanting to estimate how much carbon is stored in biomass, to foresters looking for information on different grades of timber.", "zh": "共同作者埃米·赞恩认为，使用者的范围可能从想要估算生物量中储存多少碳的气候变化研究人员，一直到寻找不同等级木材信息的林务人员。"},
+          {"en": "\"I'd much prefer to have my data used by the maximum number of people to ask their own questions,\" she says.", "zh": "她说：“我更希望我的数据能被尽可能多的人用来提出他们自己的问题。”"},
+          {"en": "\"It's important to allow readers a nd reviewers to see exactly how you arrive at your results.", "zh": "“让读者和评审人清楚地看到你是如何得出结果的，这一点很重要。"},
+          {"en": "Publishing data and code allows your science to be reproducible.\"", "zh": "发布数据和代码，能让你的科学研究具有可重复性。”"}
+        ]},
+        {"sentences": [
+          {"en": "Even people whose data are less popular can benefit.", "zh": "即使有些人的数据不那么受欢迎，他们也能从中受益。"},
+          {"en": "By making the effort to organize and label files so others can understand them, scientists become more organized and better disciplined themselves, thus avoiding confusion later on.", "zh": "科学家如果努力整理并标注文件，使他人能够看懂，他们自己也会变得更有条理、更守规范，从而避免日后出现混乱。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Macy's reported its sales plunged 5.2% in November and December at stores open more than a year, a disappointing holiday season performance that capped a difficult year for a department store chain facing wide-ranging challenges.", "zh": "梅西百货公布，11 月和 12 月开业一年以上门店的销售额骤降 5.2%，这一令人失望的假日季表现，为这家面临多方面挑战的百货连锁企业艰难的一年画上了句号。"},
+          {"en": "Its flagship stores in major U.S. cities depend heavily on international tourist spending, which shrank at many retailers due to a strong dollar.", "zh": "该公司位于美国主要城市的旗舰店严重依赖国际游客的消费，而由于美元走强，许多零售商的这部分消费都出现了萎缩。"},
+          {"en": "Meanwhile, Macy's has simply struggled to lure consumers who are more interested in spending on travel or dining out than on new clothes or accessories.", "zh": "与此同时，梅西百货就是难以吸引那些更愿意把钱花在旅行或外出就餐上、而不是花在新衣服或配饰上的消费者。"}
+        ]},
+        {"sentences": [
+          {"en": "The company blamed much of the poor performance in November and December on unseasonably warm weather.", "zh": "公司将 11 月和 12 月的糟糕业绩很大程度上归咎于反常的温暖天气。"},
+          {"en": "\"About 80% of our company's year-over-year declines incomparable sales can be attributed to shortfalls (短缺) in cold-weather goods,\" said chief executive Terry Lundgren in a press release.", "zh": "首席执行官特里·伦德格伦在新闻稿中说：“我们公司同比可比销售额的下滑，约有 80% 可归因于寒冷天气商品短缺。”"},
+          {"en": "This prompted the company to cut its forecasts for the full fourth quarter.", "zh": "这促使该公司下调了对整个第四季度的预测。"}
+        ]},
+        {"sentences": [
+          {"en": "However, it's clear that Macy's believes its troubles run deeper than a temporary aberration (偏离) off the thermometer.", "zh": "不过，很明显，梅西百货认为自己的问题比温度计上的一时反常更为深刻。"},
+          {"en": "The retail giant said the poor financial performance this year has pushed it to begin implementing $400 million in cost-cutting measures.", "zh": "这家零售巨头表示，今年的糟糕财务表现已迫使它开始实施 4 亿美元的成本削减措施。"},
+          {"en": "The company pledged to cut 600 back-office positions, though some 150 workers in those roles would be reassigned to other jobs.", "zh": "公司承诺裁减 600 个后台岗位，不过其中约 150 名从事这些工作的员工将被调往其他岗位。"},
+          {"en": "It also plans to offer \"voluntary separation\" packages to 165 senior executives.", "zh": "它还计划向 165 名高管提供“自愿离职”方案。"},
+          {"en": "It will slash staffing at its fleet of 770 stores, a move affecting some 3,000 employees.", "zh": "它还将削减旗下 770 家门店的人员配置，此举将影响约 3000 名员工。"}
+        ]},
+        {"sentences": [
+          {"en": "The retailer also announced the locations of 36 stores it will close in early 2016.", "zh": "这家零售商还公布了将于 2016 年初关闭的 36 家门店的位置。"},
+          {"en": "The company had previously announced the planned closures, but had not said which locations would be affected.", "zh": "公司此前已宣布了关店计划，但没有说明哪些门店会受到影响。"},
+          {"en": "None of the chain's stores in the Washington metropolitan area are to be closed.", "zh": "该连锁企业在华盛顿大都会区没有一家门店将被关闭。"}
+        ]},
+        {"sentences": [
+          {"en": "Macy's has been moving aggressively to try to remake itself for a new era of shopping.", "zh": "梅西百货一直在积极行动，力图自我改造，以适应新的购物时代。"},
+          {"en": "It has plans to open more locations of Macy's Backstage, a newly-developed off-price concept which might help it better compete with ambitious T. J. Maxx.", "zh": "它计划开设更多 Macy's Backstage 门店，这是一个新开发的折扣业态概念，或许能帮助它更好地与雄心勃勃的 T. J. Maxx 竞争。"},
+          {"en": "It's also pushing ahead in 2016 with an expansion of Bluemercury, the beauty chain it bought last year.", "zh": "2016 年它还将推进 Bluemercury 的扩张，这是它去年收购的美妆连锁品牌。"},
+          {"en": "At a time when young beauty shoppers are often turning to Sephora or Ulta instead of department store beauty counters, Macy's hopes Bluemercury will help strengthen its position in the category.", "zh": "在年轻的美妆消费者往往转向丝芙兰或 Ulta、而非百货商场美妆柜台的时候，梅西百货希望 Bluemercury 能帮助它加强在这一品类中的地位。"}
+        ]},
+        {"sentences": [
+          {"en": "One relative bright spot for Macy's during the holiday season was the online channel, where it rang up \"double-digit\" increases in sales and a 25% increase in the number of orders it filled.", "zh": "梅西百货在假日季的一个相对亮点是线上渠道，其销售额实现“两位数”增长，完成的订单数量增长了 25%。"},
+          {"en": "That relative strength would be consistent with what was seen in the wider retail industry during the early part of the holiday season.", "zh": "这一相对强劲的表现，与假日季前期更广泛的零售业中所见到的情况是一致的。"},
+          {"en": "While Thanksgiving, Black Friday and Cyber Monday all saw record spending online, in-store sales plunged over the holiday weekend.", "zh": "尽管感恩节、黑色星期五和网络星期一都创下了线上消费纪录，但整个假日周末实体店销售额却大幅下滑。"}
+        ]}
+      ]
+    }
+  ]
+}

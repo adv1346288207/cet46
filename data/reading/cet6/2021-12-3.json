@@ -1,0 +1,206 @@
+{
+  "id": "cet6-2021-12-3",
+  "title": "2021年12月 六级真题 第3套",
+  "category": "CET-6",
+  "date": "2021-12",
+  "source": "2021年12月六级真题(第3套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Why facts don't change our minds",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "The economist J. K. Galbraith once wrote, \"Faced with a choice between changing one's mind and proving there is no need to do so, almost everyone gets busy with the proof.\"", "zh": "经济学家 J. K. 加尔布雷斯曾写道：“面对改变想法还是证明无需改变这一选择，几乎所有人都会忙着去证明。”"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Leo Tolstoy was even bolder: \"The most difficult subjects can be explained to the most slow-witted man if he has not formed any idea of them already; but the simplest thing cannot be made clear to the most intelligent man if he is firmly persuaded that he knows already, without a shadow of a doubt, what is laid before him.\"", "zh": "列夫·托尔斯泰说得更大胆：“最难的题目，只要一个最迟钝的人尚未对它形成任何看法，也能向他解释清楚；但最简单的事情，如果他坚信自己早已知道摆在他面前的是什么，而且没有一丝怀疑，就无法向最聪明的人讲明白。”"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "What's going on here?", "zh": "这是怎么回事？"},
+          {"en": "Why don't facts change our minds?", "zh": "为什么事实不能改变我们的想法？"},
+          {"en": "And why would someone continue to believe a false or inaccurate idea anyway?", "zh": "而且，为什么有人会继续相信一个虚假或不准确的观点呢？"},
+          {"en": "How do such behaviors serve us?", "zh": "这类行为对我们有什么好处？"},
+          {"en": "Humans need a reasonably accurate view of the world in order to survive.", "zh": "人类需要对世界有相当准确的看法才能生存。"},
+          {"en": "If your model of reality is wildly different from the actual world, then you struggle to take effective actions each day.", "zh": "如果你的现实模型与实际世界大相径庭，那么你每天都难以采取有效行动。"},
+          {"en": "However, truth and accuracy are not the only things that matter to the human mind.", "zh": "然而，对人类的头脑来说，真实和准确并不是唯一重要的东西。"},
+          {"en": "Humans also seem to have a deep desire to belong.", "zh": "人类似乎还有一种深切的归属渴望。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "In Atomic Habits, I wrote, \"Humans are herd animals.", "zh": "我在《掌控习惯》中写道：“人类是群居动物。"},
+          {"en": "We want to fit in, to bond with others, and to earn the respect and approval of our peers.", "zh": "我们想要融入群体、与他人建立联系，并赢得同辈的尊重和认可。"},
+          {"en": "Such inclinations are essential to our survival.", "zh": "这类倾向对我们的生存至关重要。"},
+          {"en": "For most of our evolutionary history, our ancestors lived in tribes.", "zh": "在我们进化史的绝大部分时间里，祖先都生活在部落中。"},
+          {"en": "Becoming separated from the tribe-or worse, being cast out-was a death sentence.\"", "zh": "与部落分离——更糟的是，被逐出部落——就等于被判死刑。”"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Understanding the truth of a situation is important, but so is remaining part of a tribe.", "zh": "理解一种情况的真相很重要，但留在部落中同样重要。"},
+          {"en": "While these two desires often work well together, they occasionally come into conflict.", "zh": "这两种愿望常常相辅相成，但偶尔也会发生冲突。"},
+          {"en": "In many circumstances, social connection is actually more helpful to your daily life than understanding the truth of a particular fact or idea.", "zh": "在许多情况下，社会联系实际上比理解某个具体事实或观点的真相更有助于你的日常生活。"},
+          {"en": "The Harvard psychologist Steven Pinker put it this way, \"People are embraced or condemned according to their beliefs, so one function of the mind may be to hold beliefs that bring the belief-holder the greatest number of allies, protectors, or disciples, rather than beliefs that are most likely to be true.\"", "zh": "哈佛心理学家史蒂文·平克这样说道：“人们会因自己的信念而受到接纳或谴责，因此，心智的一项功能也许就是持有这样的信念：它们能给信念持有者带来数量最多的盟友、保护者或追随者，而不是最有可能为真的信念。”"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "We don't always believe things because they are correct.", "zh": "我们相信某些事情，并不总是因为它们正确。"},
+          {"en": "Sometimes we believe things because they make us look good to the people we care about.", "zh": "有时我们相信某些事情，是因为它们让我们在我们在乎的人面前显得体面。"},
+          {"en": "I thought Kevin Simler put it well when he wrote, \"If a brain anticipates that it will be rewarded for adopting a particular belief, it's perfectly happy to do so, and doesn't much care where the reward comes from—whether it's pragmatic (better outcomes resulting from better decisions), social (better treatment from one's peers), or some mix of the two.\"", "zh": "我觉得凯文·西姆勒说得很到位，他写道：“如果大脑预料到采纳某个特定信念会得到回报，它就会非常乐意这样做，而且不太在乎回报来自哪里——是实用层面的（更好的决策带来更好的结果）、社会层面的（同辈给予更好的对待），还是两者的某种混合。”"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "False beliefs can be useful in a social sense even if they are not useful in a factual sense.", "zh": "虚假的信念即使在事实层面没有用，在社会层面也可能有用。"},
+          {"en": "For lack of a better phrase, we might call this approach \"factually false, but socially accurate.\"", "zh": "由于找不到更好的说法，我们不妨把这种做法称为“事实层面虚假，但社会层面准确”。"},
+          {"en": "When we have to choose between the two, people often select friends and family over facts.", "zh": "当我们不得不在两者之间做选择时，人们往往选择朋友和家人，而不是事实。"},
+          {"en": "This insight not only explains why we might hold our tongue at a dinner party or look the other way when our parents say something offensive, but also reveals a better way to change the minds of others.", "zh": "这一洞见不仅解释了为什么我们可能在晚宴上闭口不言，或在父母说了冒犯的话时假装没看见，还揭示了改变他人想法的更好方法。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Convincing someone to change their mind is really the process of convincing them to change their tribe.", "zh": "说服某人改变想法，其实就是说服他们更换所属部落的过程。"},
+          {"en": "If they abandon their beliefs, they run the risk of losing social ties.", "zh": "如果他们放弃自己的信念，就会冒着失去社会关系的风险。"},
+          {"en": "You can't expect someone to change their mind if you take away their community too.", "zh": "如果你同时也夺走他们的社群，就不能指望他们改变想法。"},
+          {"en": "You have to give them somewhere to go.", "zh": "你得给他们一个去处。"},
+          {"en": "Nobody wants their worldview torn apart if loneliness is the outcome.", "zh": "如果结果是孤独，没人愿意让自己的世界观被撕碎。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "The way to change people's minds is to become friends with them, to integrate them into your tribe, to bring them into your circle.", "zh": "改变他人想法的方法，就是与他们成为朋友，把他们融入你的部落，把他们带进你的圈子。"},
+          {"en": "Now, they can change their beliefs without the risk of being abandoned socially.", "zh": "这样一来，他们就能改变自己的信念，而不必冒被社会抛弃的风险。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "Perhaps it is not difference, but distance, that breeds tribalism and hostility.", "zh": "也许滋生部落主义和敌意的不是差异，而是距离。"},
+          {"en": "As proximity increases, so does understanding.", "zh": "随着彼此越靠越近，理解也会随之加深。"},
+          {"en": "I am reminded of Abraham Lincoln's quote, \"I don't like that man.", "zh": "这让我想起亚伯拉罕·林肯的一句话：“我不喜欢那个人。"},
+          {"en": "I must get to know him better.\"", "zh": "我必须更好地了解他。”"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Facts don't change our minds.", "zh": "事实改变不了我们的想法。"},
+          {"en": "Friendship does.", "zh": "友谊却能。"},
+          {"en": "Years ago, Ben Casnocha mentioned an idea to me that I haven't been able to shake: The people who are most likely to change our minds are the ones we agree with on 98 percent of topics.", "zh": "多年前，本·卡斯诺查向我提过一个我一直无法摆脱的想法：最有可能改变我们想法的人，是那些我们在 98% 的话题上都赞同的人。"},
+          {"en": "If someone you know, like, and trust believes a radical idea, you are more likely to give it merit, weight, or consideration.", "zh": "如果你认识、喜欢并信任的人相信某个激进观点，你就更可能认为它有价值、有分量，或愿意加以考虑。"},
+          {"en": "You already agree with them in most areas of life.", "zh": "在生活的大多数领域，你已经与他们意见一致。"},
+          {"en": "Maybe you should change your mind on this one too.", "zh": "也许在这个问题上，你也应该改变想法。"},
+          {"en": "But if someone wildly different than you proposes the same radical idea, well, it's easy to dismiss them as nuts.", "zh": "但如果一个与你截然不同的人提出同样的激进观点，那么，很容易把他当作疯子而不予理会。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "One way to visualize this distinction is by mapping beliefs on a spectrum.", "zh": "要把这种区别直观地表现出来，一种方法是将各种信念排列在一个光谱上。"},
+          {"en": "If you divide this spectrum into 10 units and you find yourself at Position 7, then there is little sense in trying to convince someone at Position 1.", "zh": "如果你把这个光谱分成 10 个单位，而你发现自己处在第 7 位，那么试图说服处在第 1 位的人就没有多大意义。"},
+          {"en": "The gap is too wide.", "zh": "差距太大了。"},
+          {"en": "When you're at Position 7, your time is better spent connecting with people who are at Positions 6 and 8, gradually pulling them in your direction.", "zh": "当你处在第 7 位时，你的时间最好花在与处在第 6 位和第 8 位的人建立联系上，逐渐把他们拉向你的方向。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "The most heated arguments often occur between people on opposite ends of the spectrum, but the most frequent learning occurs from people who are nearby.", "zh": "最激烈的争论往往发生在光谱两端的人之间，但最频繁的学习却来自离你较近的人。"},
+          {"en": "The closer you are to someone, the more likely it becomes that the one or two beliefs you don't share will bleed over into your own mind and shape your thinking.", "zh": "你与某人越亲近，你与其不一致的一两个信念就越可能渗入你自己的头脑，并塑造你的思维。"},
+          {"en": "The further away an idea is from your current position, the more likely you are to reject it outright.", "zh": "一个观点离你当前的立场越远，你就越可能直接拒绝它。"},
+          {"en": "When it comes to changing people's minds, it is very difficult to jump from one side to another.", "zh": "说到改变人们的想法，从一端跳到另一端是非常困难的。"},
+          {"en": "You can't jump down the spectrum.", "zh": "你不能沿着光谱直接跳过去。"},
+          {"en": "You have to slide down it.", "zh": "你必须沿着它滑过去。"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Any idea that is sufficiently different from your current worldview will feel threatening.", "zh": "任何与你当前世界观差异足够大的观点都会令人感到有威胁。"},
+          {"en": "And the best place to ponder a threatening idea is in a non-threatening environment.", "zh": "而思考一个有威胁性的观点，最好的地方是一个没有威胁的环境。"},
+          {"en": "As a result, books are often a better vehicle for transforming beliefs than conversations or debates.", "zh": "因此，书籍往往比对话或辩论更适合作为转变信念的载体。"},
+          {"en": "In conversation, people have to carefully consider their status and appearance.", "zh": "在对话中，人们必须仔细考虑自己的地位和形象。"},
+          {"en": "They want to save face and avoid looking stupid.", "zh": "他们想保全面子，避免显得愚蠢。"},
+          {"en": "When confronted with an uncomfortable set of facts, the tendency is often to double down on their current position rather than publicly admit to being wrong.", "zh": "当面对一组令人不安的事实时，人们往往倾向于更加固守当前立场，而不是公开承认自己错了。"},
+          {"en": "Books resolve this tension.", "zh": "书籍能化解这种紧张局面。"},
+          {"en": "With a book, the conversation takes place inside someone's head and without the risk of being judged by others.", "zh": "读书时，对话发生在人的头脑内部，而且没有被人评判的风险。"},
+          {"en": "It's easier to be open-minded when you aren't feeling defensive.", "zh": "当你不觉得需要防备时，就更容易保持开放的心态。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "There is another reason bad ideas continue to live on, which is that people continue to talk about them.", "zh": "坏观念继续存在还有另一个原因，那就是人们继续谈论它们。"},
+          {"en": "Silence is death for any idea.", "zh": "沉默对任何观念而言都是死亡。"},
+          {"en": "An idea that is never spoken or written down dies with the person who conceived it.", "zh": "一个从未被说出或写下的观念，会随着构想它的人一起消亡。"},
+          {"en": "Ideas can only be remembered when they are repeated.", "zh": "观念只有被重复，才能被记住。"},
+          {"en": "They can only be believed when they are repeated.", "zh": "它们只有被重复，才能被相信。"},
+          {"en": "I have already pointed out that people repeat ideas to signal they are part of the same social group.", "zh": "我已经指出，人们重复某些观念是为了表明自己属于同一个社会群体。"},
+          {"en": "But here's a crucial point most people miss: People also repeat bad ideas when they complain about them.", "zh": "但这里有一个大多数人忽略的关键点：人们在抱怨坏观念时，也会重复这些坏观念。"},
+          {"en": "Before you can criticize an idea, you have to reference that idea.", "zh": "在你批评一个观念之前，必须先提及那个观念。"},
+          {"en": "You end up repeating the ideas you're hoping people will forget—but, of course, people can't forget them because you keep talking about them.", "zh": "结果你反而重复了那些你希望人们忘记的观念——但当然，人们无法忘记它们，因为你一直在谈论它们。"},
+          {"en": "The more you repeat a bad idea, the more likely people are to believe it.", "zh": "你越重复一个坏观念，人们就越可能相信它。"}
+        ]},
+        {"label": "P", "sentences": [
+          {"en": "Let's call this phenomenon Clear's Law of Recurrence: The number of people who believe an idea is directly proportional to the number of times it has been repeated during the last year—even if the idea is false.", "zh": "我们不妨把这一现象称为“克利尔重复定律”：相信某个观念的人数，与过去一年里该观念被重复的次数成正比——即使这个观念是假的。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "The subject of automation and its role in our economy has taken hold in American public discourse.", "zh": "自动化及其在我们经济中所扮演的角色这一话题，已在美国的公共讨论中站稳了脚跟。"},
+          {"en": "Technology broadly and automation specifically are dramatically reshaping the way we work.", "zh": "广义上的技术，以及具体而言的自动化，正在急剧重塑我们的工作方式。"},
+          {"en": "And we need to have a plan for what's still to come.", "zh": "而且我们需要为尚未到来的一切制定计划。"},
+          {"en": "We don't have to look further than our own communities to see the devastating impact of automation.", "zh": "要看到自动化造成的破坏性影响，我们不必往远处看，看看自己所在的社区就够了。"},
+          {"en": "From automated warehouses to cashierless grocery stores to neighborhood libraries that offer self-checkout lanes instead of employing real people-automation is increasingly replacing jobs and leaving too few good new jobs behind.", "zh": "从自动化仓库到无人收银的杂货店，再到用自助结账通道取代真人雇员的社区图书馆——自动化正在越来越多地取代工作岗位，留下的好的新工作岗位却寥寥无几。"}
+        ]},
+        {"sentences": [
+          {"en": "The statistics in manufacturing are staggering.", "zh": "制造业的统计数据令人震惊。"},
+          {"en": "Despite the widespread fears about trade, a recent report showed that just 13 percent of jobs lost in manufacturing are due to trade-the rest of the losses have been due to advances in technology.", "zh": "尽管人们对贸易普遍心存担忧，但最近的一份报告显示，制造业流失的岗位中只有 13% 是贸易造成的——其余岗位的流失则归因于技术进步。"}
+        ]},
+        {"sentences": [
+          {"en": "That is why more people are criticizing the ever-increasing role of technology in our economy.", "zh": "这就是为什么越来越多的人在批评技术在我们经济中日益扩大的作用。"},
+          {"en": "Our country is manufacturing more than ever before, but we are doing it with fewer workers.", "zh": "我国的制造业产出比以往任何时候都多，但我们是用更少的工人做到的。"},
+          {"en": "However, it's not just factories that are seeing losses-software and information technology are also having a dramatic impact on jobs most people think are secure from the forces of a rapidly-changing economy.", "zh": "然而，遭受损失的并不只是工厂——软件和信息技术也在对大多数人认为不受快速变化的经济力量影响的工作岗位造成巨大冲击。"},
+          {"en": "Something transformative is happening in America that is having an adverse effect on American families.", "zh": "美国正在发生某种具有变革性的事情，它对美国家庭产生了不利影响。"},
+          {"en": "Whether policymakers and politicians admit it or not, workers have made clear their feelings about their economic insecurity and desire to keep good jobs in America.", "zh": "无论决策者和政客是否承认，工人们都已经明确表达了他们对自身经济不安全的感受，以及把好工作留在美国的愿望。"}
+        ]},
+        {"sentences": [
+          {"en": "So why are people so insistent on ignoring the perils of automation?", "zh": "那么，为什么人们如此执意要无视自动化的危险呢？"},
+          {"en": "They are failing to look ahead at a time when planning for the future is more important than ever.", "zh": "在为未来做规划比以往任何时候都更重要的时候，他们却没有向前看。"},
+          {"en": "Resisting automation is futile: it is as inevitable as industrialization was before it.", "zh": "抵制自动化是徒劳的：它就像此前的工业化一样不可避免。"},
+          {"en": "I sincerely hope that those who assert that automation will make us more effective and pave the way for new occupations are right, but the reality of automation's detrimental effects on workers makes me skeptical.", "zh": "我真诚地希望，那些断言自动化会让我们更有成效、并为新职业铺平道路的人是对的，但自动化对工人造成有害影响的现实让我心存怀疑。"},
+          {"en": "No one can currently say where the new jobs are coming from or when, and any sensible company or country should prepare for all alternatives.", "zh": "目前没有人能说清新工作将从哪里来、何时来，任何明智的公司或国家都应当为各种可能做好准备。"},
+          {"en": "I'm not overstating the danger: look at what's happened to the labor force.", "zh": "我并没有夸大危险：看看劳动力队伍遭遇了什么吧。"},
+          {"en": "According to economic research, one in six working-age men, 25 - 54, doesn't have a job.", "zh": "根据经济研究，25 至 54 岁处于工作年龄的男性中，每六人就有一人没有工作。"}
+        ]},
+        {"sentences": [
+          {"en": "Fifty years ago, nearly 100 percent of men that age were working.", "zh": "五十年前，这个年龄段的男性几乎 100% 都有工作。"},
+          {"en": "Women's labor force participation, meanwhile, has slipped back to the level it was at in the late 1980s.", "zh": "与此同时，女性的劳动参与率已回落到 20 世纪 80 年代末的水平。"},
+          {"en": "American families and prominent business leaders are aware that there's a big problem with automation.", "zh": "美国家庭和知名商界领袖都意识到，自动化存在一个大问题。"},
+          {"en": "The value of a college degree is diminishing, and our upward mobility is declining.", "zh": "大学文凭的价值正在缩水，我们的向上流动性也在下降。"},
+          {"en": "If we want an economy that allows everyone to be economically secure, we need to start thinking about how we can rightfully address automation.", "zh": "如果我们想要一个让每个人都能获得经济保障的经济体，我们就需要开始思考如何恰当地应对自动化。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Look at the people around you.", "zh": "看看你周围的人。"},
+          {"en": "Some are passive, others more aggressive.", "zh": "有些人被动，有些人则更好斗。"},
+          {"en": "Some work best alone, others crave companionship.", "zh": "有些人独自工作效果最好，有些人则渴望有伴。"},
+          {"en": "We easily recognize that there is great variation among the individuals who live near us.", "zh": "我们很容易看出，住在我们附近的个体之间存在很大差异。"},
+          {"en": "Yet, when we speak of people from elsewhere, we seem to inevitably characterize them based on their country of origin.", "zh": "然而，当我们谈到来自其他地方的人时，似乎总不免根据他们的原籍国来给他们定性。"}
+        ]},
+        {"sentences": [
+          {"en": "Statistics specialists, when they speak of national averages, often make the same mistake.", "zh": "统计专家在谈到全国平均水平时，也常常犯同样的错误。"}
+        ]},
+        {"sentences": [
+          {"en": "Newly published research shows how erroneous such overviews are.", "zh": "最新发表的研究表明，这类笼统的概括错得有多离谱。"},
+          {"en": "Three researchers analyzed decades of values-based surveys and found that only between 16% and 21 % of the variation in cultural values could be explained by differences between countries.", "zh": "三位研究人员分析了几十年来基于价值观的调查，发现文化价值观的差异中只有 16% 到 21% 可以用国家之间的差异来解释。"},
+          {"en": "In other words, the vast majority of what makes us culturally distinct from one another has nothing to do with our homeland.", "zh": "换句话说，使我们在文化上彼此不同的绝大部分因素，与我们的祖国并无关系。"}
+        ]},
+        {"sentences": [
+          {"en": "To determine what factors really are associated with culture, the authors combined data from 558 prior surveys that each measured one or more of Hofstede's cultural dimensions.", "zh": "为了确定哪些因素才真正与文化相关，几位作者整合了 558 项以往调查的数据，这些调查每项都测量了霍夫斯泰德文化维度中的一个或多个。"},
+          {"en": "These are traits, such as individualism and masculinity, that describe work-related cultural values.", "zh": "这些是个人主义、男性气质之类的特质，描述的是与工作相关的文化价值观。"},
+          {"en": "(They are not a measure of visible cultural traits, such as food or dress.)", "zh": "它们衡量的并不是饮食或服饰之类可见的文化特征。"},
+          {"en": "Though the validity of Hofstede's dimensions has been questioned, they have the singular benefit of having been in use for decades, which allows for historical and international comparisons.", "zh": "尽管霍夫斯泰德各维度的有效性一直受到质疑，但它们有一个独特的好处：已经沿用了几十年，因而可以进行历史比较和国际比较。"}
+        ]},
+        {"sentences": [
+          {"en": "The researchers found that both demographic factors, such as age, and environmental factors, such as long-term unemployment rates, were more correlated with cultural values than nationality.", "zh": "研究人员发现，年龄等人口因素和长期失业率等环境因素，与文化价值观的相关性都高于国籍。"},
+          {"en": "Occupation and social economic status were the most strongly correlated, suggesting that our values are more economically driven than we usually give them credit for.", "zh": "职业和社会经济地位的相关性最强，这表明我们的价值观受经济驱动的程度比我们通常以为的更高。"}
+        ]},
+        {"sentences": [
+          {"en": "The evidence implies that people with similar jobs and incomes are more culturally alike, regardless of where they live.", "zh": "这些证据表明，工作和收入相似的人在文化上更为相近，无论他们住在哪里。"},
+          {"en": "Vas Taras, the lead author of the study, puts it this way: \"Tell me how much you make and I will make a pretty accurate prediction about your cultural values.", "zh": "该研究的第一作者瓦斯·塔拉斯是这样说的：“告诉我你挣多少钱，我就能对你的文化价值观作出相当准确的预测。"},
+          {"en": "Tell me what your nationality is and I probably will make a wrong prediction.\"", "zh": "告诉我你的国籍，我多半会作出错误的预测。”"}
+        ]},
+        {"sentences": [
+          {"en": "Taras says our erroneous belief that countries are cultures has caused businesses to teach their employees useless or even harmful ways of interacting with their international peers.", "zh": "塔拉斯说，我们错误地认为国家就是文化，这使企业在教员工如何与国外同行打交道时，教给他们一些无用甚至有害的做法。"},
+          {"en": "Chinese and American lawyers might be trained to interact based on the assumption that the Chinese person is less individualistic, even though their similar social economic situations make it probable they are actually quite alike in that regard.", "zh": "中美两国的律师在受训时，可能会按照“中国人个人主义倾向较弱”这一假设去交往，尽管相似的社会经济状况使他们在这一点上实际上很可能相当相似。"},
+          {"en": "The country, as the unit of authority, is often a convenient way of generalizing about a population.", "zh": "国家作为分析单位，往往是对某个群体进行笼统概括的一种便捷方式。"}
+        ]},
+        {"sentences": [
+          {"en": "However, our focus on countries can mask broad variations within them.", "zh": "然而，我们把目光聚焦于国家，可能会掩盖各国内部的巨大差异。"},
+          {"en": "In the majority of cases we would be better off identifying people by the factors that constrain their lives, like income, rather than by the lines surrounding them on a map.", "zh": "在大多数情况下，我们最好按收入等制约人们生活的因素来认识人，而不是按地图上把他们圈起来的那些界线来认识人。"}
+        ]}
+      ]
+    }
+  ]
+}

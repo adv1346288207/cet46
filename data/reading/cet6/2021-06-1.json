@@ -1,0 +1,168 @@
+{
+  "id": "cet6-2021-06-1",
+  "title": "2021年6月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2021-06",
+  "source": "2021年6月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · How Marconi Gave Us the Wireless World",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "A hundred years before iconic figures like Bill Gates and Steve Jobs permeated our lives, an Irish-Italian inventor laid the foundation of the communication explosion of the 21st century.", "zh": "在比尔·盖茨和史蒂夫·乔布斯这类标志性人物渗入我们生活的一百年前，一位爱尔兰裔意大利发明家为 21 世纪的通信大爆发奠定了基础。"},
+          {"en": "Guglielmo Marconi was arguably the first truly global figure in modern communication.", "zh": "古列尔莫·马可尼可以说是现代通信领域第一位真正具有全球影响的人物。"},
+          {"en": "Not only was he the first to communicate globally, he was the first to think globally about communication.", "zh": "他不仅是第一个实现全球通信的人，也是第一个从全球角度思考通信的人。"},
+          {"en": "Marconi may not have been the greatest inventor of his time, but more than anyone else, he brought about a fundamental shift in the way we communicate.", "zh": "马可尼也许不是他那个时代最伟大的发明家，但他比任何人都更促成了我们交流方式的根本转变。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Today's globally networked media and communication system has its origins in the 19th century, when, for the first time, messages were sent electronically across great distances.", "zh": "当今全球联网的媒体与通信系统起源于 19 世纪，那时人们第一次用电子方式远距离传送信息。"},
+          {"en": "The telegraph, the telephone, and radio were the obvious predecessors of the Internet, iPods, and mobile phones.", "zh": "电报、电话和无线电显然是互联网、iPod 和手机的前身。"},
+          {"en": "What made the link from then to now was the development of wireless communication.", "zh": "把那时和现在连接起来的，是无线通信的发展。"},
+          {"en": "Marconi was the first to develop and perfect this system, using the recently-discovered \"air waves\" that make up the electromagnetic spectrum.", "zh": "马可尼是第一个开发并完善这一系统的人，他利用的是当时刚发现的、构成电磁波谱的“无线电波”。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Between 1896, when he applied for his first patent in England at the age of 22, and his death in Italy in 1937, Marconi was at the center of every major innovation in electronic communication.", "zh": "从 1896 年他 22 岁在英国申请第一项专利，到 1937 年在意大利去世，这期间马可尼始终处于电子通信每一项重大创新的中心。"},
+          {"en": "He was also a skilled and sophisticated organizer, an entrepreneurial innovator, who mastered the use of corporate strategy, media relations, government lobbying, international diplomacy, patents, and prosecution.", "zh": "他还是一位老练精明的组织者和具有创业精神的创新者，精通企业战略、媒体关系、政府游说、国际外交、专利和诉讼的运用。"},
+          {"en": "Marconi was really interested in only one thing: the extension of mobile, personal, long-distance communication to the ends of the earth (and beyond, if we can believe some reports).", "zh": "马可尼真正感兴趣的只有一件事：把移动的、个人的远距离通信延伸到地球的尽头（如果我们相信某些报道的话，还要延伸到地球之外）。"},
+          {"en": "Some like to refer to him as a genius, but if there was any genius to Marconi it was this vision.", "zh": "有些人喜欢称他为天才，但如果说马可尼身上真有天才之处，那就是这种远见。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "In 1901 he succeeded in signaling across the Atlantic, from the west coast of England to Newfoundland in the USA, despite the claims of science that it could not be done.", "zh": "1901 年，他成功地将信号传过大西洋，从英格兰西海岸发送到加拿大的纽芬兰，尽管科学界声称这是不可能做到的。"},
+          {"en": "In 1924 he convinced the British government to encircle the world with a chain of wireless stations using the latest technology that he had devised, shortwave radio.", "zh": "1924 年，他说服英国政府用一连串无线电站把世界环绕起来，用的是他设计的最新技术——短波无线电。"},
+          {"en": "There are some who say Marconi lost his edge when commercial broadcasting came along; he didn't see that radio could or should be used to frivolous ends.", "zh": "有人说，商业广播出现之后，马可尼就失去了锋芒；他没有看出广播可以、或者说应该被用于轻浮无聊的目的。"},
+          {"en": "In one of his last public speeches, a radio broadcast to the United States in March 1937, he deplored that broadcasting had become a one-way means of communication and foresaw it moving in another secondary direction, toward communication as a means of exchange.", "zh": "在他最后几次公开演讲之一——1937 年 3 月对美国的广播讲话——中，他痛惜广播已成为一种单向的通信手段，并预见它将朝另一个次要方向发展，即走向作为交流手段的通信。"},
+          {"en": "That was visionary genius.", "zh": "那才是富有远见的天才。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Marconi's career was devoted to making wireless communication happen cheaply, efficiently, smoothly, and with an elegance that would appear to be intuitive and uncomplicated to the user-user-friendly, if you will.", "zh": "马可尼的职业生涯致力于让无线通信变得廉价、高效、顺畅，并具有一种优雅——对使用者来说显得直观、简单，也就是所谓的“用户友好”。"},
+          {"en": "There is a direct connection from Marconi to today's social media, search engines, and program streaming that can best be summed up by an admittedly provocative exclamation: the 20th century did not exist.", "zh": "从马可尼到今天的社交媒体、搜索引擎和节目流媒体之间存在着直接的联系，这种联系最好用一句不可否认地带有挑衅意味的感叹来概括：20 世纪并不存在。"},
+          {"en": "In a sense, Marconi's vision jumped from his time to our own.", "zh": "从某种意义上说，马可尼的远见从他那个时代直接跳到了我们的时代。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Marconi invented the idea of global communication-or, more straightforwardly, globally networked, mobile, wireless communication.", "zh": "马可尼开创了全球通信这一理念——或者更直白地说，全球联网的、移动的、无线通信。"},
+          {"en": "Initially, this was wireless Morse code telegraphy, the principal communication technology of his day.", "zh": "起初，这就是无线摩尔斯电码电报，即他那个时代的主要通信技术。"},
+          {"en": "Marconi was the first to develop a practical method for wireless telegraphy using radio waves.", "zh": "马可尼第一个开发出利用无线电波进行无线电报的实用方法。"},
+          {"en": "He borrowed technical details from many sources, but what set him apart was a self-confident vision of the power of communication technology on the one hand, and, on the other, of the steps that needed to be taken to consolidate his own position as a player in that field.", "zh": "他从许多来源借鉴了技术细节，但使他与众不同的是：一方面，他对通信技术的力量有着自信的远见；另一方面，他也清楚需要采取哪些步骤来巩固自己在该领域作为参与者的地位。"},
+          {"en": "Tracing Marconi's lifeline leads us into the story of modern communication itself.", "zh": "追溯马可尼一生的轨迹，会让我们走进现代通信本身的故事。"},
+          {"en": "There were other important figures, but Marconi towered over them all in reach, power, and influence, as well as in the grip he had on the popular imagination of his time.", "zh": "还有其他重要人物，但无论在覆盖范围、实力和影响力上，还是在他对当时公众想象力的掌控上，马可尼都远远高于他们所有人。"},
+          {"en": "Marconi was quite simply the central figure in the emergence of a modern understanding of communication.", "zh": "马可尼简直就是现代通信观念形成过程中的核心人物。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "In his lifetime, Marconi foresaw the development of television and the fax machine, GPS, radar, and the portable hand-held telephone.", "zh": "在他有生之年，马可尼预见到了电视、传真机、GPS、雷达以及便携式手持电话的发展。"},
+          {"en": "Two months before he died, newspapers were reporting that he was working on a \"death ray,\" and that he had \"killed a rat with an intricate device at a distance of three feet.\"", "zh": "在他去世前两个月，报纸报道说他正在研制一种“死亡射线”，还说他“用一台复杂的装置在三英尺的距离上杀死了一只老鼠”。"},
+          {"en": "By then, anything Marconi said or did was newsworthy.", "zh": "到那时，马可尼说的或做的任何事都具有新闻价值。"},
+          {"en": "Stock prices rose or sank according to his pronouncements.", "zh": "股票价格随着他的言论涨落。"},
+          {"en": "If Marconi said he thought it might rain, there was likely to be a run on umbrellas.", "zh": "如果马可尼说他觉得可能会下雨，雨伞很可能就会被抢购一空。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Marconi's biography is also a story about choices and the motivations behind them.", "zh": "马可尼的传记也是一个关于选择以及选择背后动机的故事。"},
+          {"en": "At one level, Marconi could be fiercely autonomous and independent of the constraints of his own social class.", "zh": "在某个层面上，马可尼可以极其自主，不受自己所属社会阶层的束缚。"},
+          {"en": "On another scale, he was a perpetual outsider.", "zh": "在另一个层面上，他永远是个局外人。"},
+          {"en": "Wherever he went, he was never \"of\" the group; he was always the \"other,\" considered foreign in Britain, British in Italy, and \"not American\" in the United States.", "zh": "无论走到哪里，他都从不“属于”某个群体；他永远是“他者”——在英国被视为外国人，在意大利被视为英国人，在美国则“不算美国人”。"},
+          {"en": "At the same time, he also suffered tremendously from a need for acceptance that drove, and sometimes stained, every one of his relationships.", "zh": "与此同时，他也因渴望被接纳而备受煎熬，这种渴望驱动了他的每一段关系，有时也玷污了这些关系。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "Marconi placed a permanent stamp on the way we live.", "zh": "马可尼在我们的生活方式上留下了永久的印记。"},
+          {"en": "He was the first person to imagine a practical application for the wireless spectrum, and to develop it successfully into a global communication system-in both terms of the word; that is, worldwide and all-inclusive.", "zh": "他是第一个想到将无线频谱付诸实际应用，并成功将其发展成全球通信系统的人——这里的“全球”一词兼具两层含义，即遍及全世界和无所不包。"},
+          {"en": "He was able to do this because of a combination of factors-most important, timing and opportunity-but the single-mindedness and determination with which he carried out his self-imposed mission was fundamentally character-based; millions of Marconi's contemporaries had the same class, gender, race, and colonial privilege as he, but only a handful did anything with it.", "zh": "他之所以能做到这一点，是多种因素共同作用的结果——最重要的是时机和机遇——但他执行自己赋予的使命时那种专一和决心，从根本上源于他的性格；与他同时代的有数百万人和他一样拥有相同的阶级、性别、种族和殖民特权，但只有少数人利用这些做出了成绩。"},
+          {"en": "Marconi needed to achieve the goal that was set in his mind as an adolescent; by the time he reached adulthood, he understood, intuitively, that in order to have an impact he had to both develop an independent economic base and align himself with political power.", "zh": "马可尼需要实现他少年时代就在心中确立的目标；到成年时，他直觉地明白，要想产生影响，他既必须建立独立的经济基础，又必须与政治权力结盟。"},
+          {"en": "Disciplined, uncritical loyalty to political power became his compass for the choices he had to make.", "zh": "对政治权力保持守纪律、不加批判的忠诚，成了他做出各种选择时的指南针。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "At the same time, Marconi was uncompromisingly independent intellectually.", "zh": "与此同时，马可尼在思想上毫不妥协地保持独立。"},
+          {"en": "Shortly after Marconi's death, the nuclear physicist Enrico Fermi-soon to be the developer of the Manhattan Project-wrote that Marconi proved that theory and experimentation were complementary features of progress.", "zh": "马可尼去世后不久，核物理学家恩里科·费米——他不久后成为曼哈顿计划的研发者——写道，马可尼证明了理论与实验是进步中相辅相成的两个方面。"},
+          {"en": "\"Experience can rarely, unless guided by a theoretical concept, arrive at results of any great significance ... on the other hand, an excessive trust in theoretical conviction would have prevented Marconi from persisting in experiments which were destined to bring about a revolution in the technique of radio-communications.\"", "zh": "“经验除非以理论概念为指导，否则很少能得出任何具有重大意义的结果……另一方面，对理论信念的过度信任，本来会使马可尼无法坚持进行那些注定要带来无线电通信技术革命的实验。”"},
+          {"en": "In other words, Marconi had the advantage of not being burdened by preconceived assumptions.", "zh": "换句话说，马可尼的优势在于不受先入为主的假定的束缚。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "The most controversial aspect of Marconi's life-and the reason why there has been no satisfying biography of Marconi until now-was his uncritical embrace of Benito Mussolini.", "zh": "马可尼一生中最具争议的一点——也是至今没有一部令人满意的马可尼传记的原因——是他不加批判地拥戴贝尼托·墨索里尼。"},
+          {"en": "At first this was not problematic for him.", "zh": "起初，这对他来说并不成问题。"},
+          {"en": "But as the regressive nature of Mussolini's regime became clear, he began to suffer a crisis of conscience.", "zh": "但随着墨索里尼政权的倒退本质日益明显，他开始经历一场良心危机。"},
+          {"en": "However, after a lifetime of moving within the circles of power, he was unable to break with authority, and served Mussolini faithfully (as president of Italy's national research council and royal academy, as well as a member of the Fascist Grand Council) until the day he died-conveniently-in 1937, shortly before he would have had to take a stand in the conflict that consumed a world that he had, in part, created.", "zh": "然而，在权力圈子里活动了一辈子之后，他已无法与权威决裂，于是忠实地为墨索里尼效力（担任意大利国家研究委员会主席和皇家学院院长，同时还是法西斯大议会成员），直到 1937 年他去世那天——他死得正是时候——就在他本来将不得不在那场吞噬了一个他部分亲手创造的世界的冲突中表明立场之前不久。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Humans are fascinated by the source of their failings and virtues.", "zh": "人类对自己缺点的来源和优点的来源都深感兴趣。"},
+          {"en": "This preoccupation inevitably leads to an old debate: whether nature or nurture moulds us more.", "zh": "这种关注不可避免地引出一个由来已久的争论：究竟是先天还是后天更多地塑造了我们。"},
+          {"en": "A revolution in genetics has posed this as a modern political question about the character of our society: personalities are hard-wired into our genes what can governments do to help us?", "zh": "遗传学领域的一场革命使这成为一个关于我们社会特性的现代政治问题：性格已硬编码在基因里，政府能做些什么来帮助我们呢？"},
+          {"en": "It feels morally questionable, yet claims of genetic selection by intelligence are making headlines.", "zh": "这在道德上让人觉得可疑，但有关按智力进行基因筛选的说法正登上新闻头条。"}
+        ]},
+        {"sentences": [
+          {"en": "This is down to “hereditarian” (遗传论的) science and a recent paper claimed “differences in exam performance between pupils attending selective and non-selective schools mirror the genetic differences between them”.", "zh": "这要归因于“遗传论的”科学，而最近一篇论文声称，“就读于选拔性学校和非选拔性学校的学生在考试表现上的差异，反映了他们之间的基因差异”。"},
+          {"en": "With such an assertion, the work was predictably greeted by a lot of absurd claims about “genetics determining academic success”.", "zh": "有了这样的论断，这项研究如人们所预料的那样，招来了许多关于“基因决定学业成功”的荒谬说法。"},
+          {"en": "What the research revealed was the rather less surprising result: the educational benefits of selective schools largely disappear once pupils' inborn ability and socio-economic background were taken into account.", "zh": "这项研究揭示的结果其实并不那么令人意外：一旦把学生的先天能力和社会经济背景考虑在内，选拔性学校带来的教育优势就基本消失了。"},
+          {"en": "It is a glimpse of the blindingly obvious-and there's nothing to back strongly either a hereditary or environmental argument.", "zh": "这不过是瞥见了显而易见的事实——而且没有任何东西能有力支持遗传论或环境论中的任何一方。"}
+        ]},
+        {"sentences": [
+          {"en": "Yet the paper does say children are “unintentionally genetically selected” by the school system.", "zh": "不过，这篇论文确实说，学校体制“无意中”对孩子进行了基因筛选。"},
+          {"en": "Central to hereditarian science is a tall claim: that identifiable variations in genetic sequences can predict an individual's aptness to learn, reason and solve problems.", "zh": "遗传论科学的核心是一个大胆的论断：基因序列中可识别的变异能够预测一个人学习、推理和解决问题的资质。"},
+          {"en": "This is problematic on many levels.", "zh": "这在许多层面上都有问题。"},
+          {"en": "A teacher could not seriously tell a parent their child has a low genetic tendency to study when external factors clearly exist.", "zh": "在明显存在外部因素的情况下，老师不可能一本正经地告诉家长，他们的孩子学习方面的基因倾向偏低。"},
+          {"en": "Unlike-minded academics say the inheritability of human traits is scientifically unsound.", "zh": "持不同看法的学者说，人类特征的遗传性在科学上是站不住脚的。"},
+          {"en": "At best there is a weak statistical association and not a causal link between DNA and intelligence.", "zh": "DNA 与智力之间充其量只有微弱的统计关联，而非因果关系。"},
+          {"en": "Yet sophisticated statistics are used to create an intimidatory atmosphere of scientific certainty.", "zh": "然而，复杂的统计方法却被用来营造一种令人畏惧的科学确定性的氛围。"}
+        ]},
+        {"sentences": [
+          {"en": "While there's an undoubted genetic basis to individual difference, it is wrong to think that socially defined groups can be genetically accounted for.", "zh": "虽然个体差异无疑有其遗传基础，但认为由社会定义的群体可以用遗传来解释，则是错误的。"},
+          {"en": "The fixation on genes as destiny is surely false too.", "zh": "把基因视为命运的执念，也肯定是错误的。"},
+          {"en": "Medical predictability can rarely be based on DNA alone; the environment matters too.", "zh": "医学上的可预测性很少能仅凭 DNA 得出；环境同样重要。"},
+          {"en": "Something as complex as intellect is likely to be affected by many factors beyond genes.", "zh": "像智力这样复杂的东西，很可能受到基因之外的许多因素影响。"},
+          {"en": "If hereditarians want to advance their cause it will require more balanced interpretation and not just acts of advocacy.", "zh": "遗传论者如果想推进他们的事业，就需要更均衡的解读，而不只是做些鼓吹之举。"}
+        ]},
+        {"sentences": [
+          {"en": "Genetic selection is a way of exerting influence over others, \"the ultimate collective control of human destinies,\" as writer H. G. Wells put it.", "zh": "基因筛选是一种对他人施加影响的方式，正如作家 H. G. 威尔斯所说，是“对人类命运的终极集体控制”。"},
+          {"en": "Knowledge becomes power and power requires a sense of responsibility.", "zh": "知识变成权力，而权力需要责任感。"},
+          {"en": "In understanding cognitive ability, we must not elevate discrimination to a science; allowing people to climb the ladder of life only as far as their cells might suggest.", "zh": "在理解认知能力时，我们绝不能把歧视拔高为一门科学，绝不能允许人们攀登人生阶梯时只能达到其细胞所暗示的程度。"},
+          {"en": "This will need a more sceptical eye on the science.", "zh": "这就需要我们对这门科学持更具怀疑的眼光。"},
+          {"en": "As technology progresses, we all have a duty to make sure that we shape a future that we would want to find ourselves in.", "zh": "随着技术不断进步，我们所有人都有责任确保塑造出一个我们自己愿意置身其中的未来。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Nicola Sturgeon's speech last Tuesday setting out the Scottish government's legislative programme for the year ahead confirmed what was already pretty clear.", "zh": "尼古拉·斯特金上周二发表讲话，阐述了苏格兰政府未来一年的立法计划，这印证了本就相当明显的一点。"},
+          {"en": "Scottish councils are set to be the first in the UK with the power to levy charges on visitors, with Edinburgh likely to lead the way.", "zh": "苏格兰各地方议会将成为英国首批有权向游客收费的机构，爱丁堡很可能率先行动。"}
+        ]},
+        {"sentences": [
+          {"en": "Tourist taxes are not new.", "zh": "游客税并不新鲜。"},
+          {"en": "The Himalayan kingdom of Bhutan has a longstanding policy of charging visitors a daily fee.", "zh": "喜马拉雅王国不丹长期以来一直实行向游客按日收费的政策。"},
+          {"en": "France's tax on overnight stays was introduced to assist thermal spa towns to develop, and around half of French local authorities use it today.", "zh": "法国对过夜住宿征税，起初是为了帮助温泉疗养城镇发展，如今约有一半的法国地方政府都在征收这项税。"}
+        ]},
+        {"sentences": [
+          {"en": "But such levies are on the rise.", "zh": "但这类税费正在不断增加。"},
+          {"en": "Moves by Barcelona and Venice to deal with the phenomenon of \"over-tourism\" through the use of charges have recently gained prominence.", "zh": "巴塞罗那和威尼斯通过收费应对“过度旅游”现象的举措近来备受关注。"},
+          {"en": "Japan and Greece are among the countries to have recently introduced tourist taxes.", "zh": "日本和希腊是最近开征游客税的国家中的两个。"}
+        ]},
+        {"sentences": [
+          {"en": "That the UK lags behind is due to our weak, by international standards, local government, as well as the opposition to taxes and regulation of our aggressively pro-market ruling party.", "zh": "英国之所以落后，是因为按国际标准衡量我国地方政府较为弱势，同时也因为我国极力亲市场的执政党反对征税和监管。"},
+          {"en": "Some UK cities have lobbied without success for the power to levy a charge on visitors.", "zh": "英国一些城市曾为争取向游客收费的权力而游说，但没有成功。"},
+          {"en": "Such levies are no universal remedy as the amounts raised would be tiny compared with what has been taken away by central government since 2010.", "zh": "这类收费并非万能良方，因为与中央政府自 2010 年以来削减的拨款相比，筹到的金额微不足道。"},
+          {"en": "Still, it is to be hoped that the Scottish government's bold move will prompt others to act.", "zh": "尽管如此，人们仍希望苏格兰政府这一大胆举措能促使其他方面采取行动。"},
+          {"en": "There is no reason why visitors to the UK, or domestic tourists on holiday in hotspots such as Cornwall, should be exempt from taxation-particularly when vital local services including waste collection, park maintenance and arts and culture spending are under unprecedented strain.", "zh": "没有理由让来英国的游客，或到康沃尔等热门景点度假的国内游客免于纳税——尤其是在垃圾收集、公园维护以及艺术与文化支出等关键地方服务正承受空前压力的时候。"}
+        ]},
+        {"sentences": [
+          {"en": "On the contrary, compelling tourists to make a financial contribution to the places they visit beyond their personal consumption should be part of a wider cultural shift.", "zh": "恰恰相反，迫使游客在其个人消费之外，为他们所到之处做出经济贡献，应当成为更广泛文化转变的一部分。"},
+          {"en": "Westerners with disposable incomes have often behaved as if they have a right to go wherever they choose with little regard for the consequences.", "zh": "有可支配收入的西方人常常表现得好像自己有权想去哪儿就去哪儿，而很少顾及后果。"},
+          {"en": "Just as the environmental harm caused by aviation and other transport must come under far greater scrutiny, the social cost of tourism must also be confronted.", "zh": "正如航空和其他交通方式造成的环境损害必须受到严格得多的审视一样，旅游的社会成本也必须正视。"},
+          {"en": "This includes the impact of short-term lets on housing costs and quality of life for residents.", "zh": "这包括短租对住房成本和居民生活质量的影响。"},
+          {"en": "Several European capitals, including Paris and Berlin, are leading a campaign for tougher regulation by the European Union.", "zh": "包括巴黎和柏林在内的几个欧洲首都正在牵头推动欧盟实施更严格的监管。"},
+          {"en": "It also includes the impact of overcrowding, litter and the kinds of behaviour associated with noisy parties.", "zh": "这还包括过度拥挤、乱扔垃圾以及与喧闹聚会相关的种种行为所带来的影响。"}
+        ]},
+        {"sentences": [
+          {"en": "There is no \"one size fits all\" solution to this problem.", "zh": "这个问题没有“放之四海而皆准”的解决办法。"},
+          {"en": "The existence of new revenue streams for some but not all councils is complicated, and businesses are often opposed, fearing higher costs will make them uncompetitive.", "zh": "一些地方议会有了新的收入来源、另一些却没有，这种局面很复杂；而且企业往往表示反对，担心成本上升会使自己失去竞争力。"},
+          {"en": "But those places that want them must be given the chance to make tourist taxes work.", "zh": "但那些想要征收游客税的地方，必须获得让游客税行之有效的机会。"}
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "cet6-2018-06-1",
+  "title": "2018年6月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2018-06",
+  "source": "2018年6月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Peer Pressure Has a Positive Side",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Parents of teenagers often view their children‘s friends with something like suspicion.", "zh": "青少年的父母往往带着几分怀疑的眼光看待孩子的朋友。"},
+          {"en": "They worry that the adolescent peer group has the power to push its members into behavior that is foolish and even dangerous.", "zh": "他们担心，青少年同伴群体有能力促使成员做出愚蠢甚至危险的行为。"},
+          {"en": "Such wariness is well founded: statistics show, for example, that a teenage driver with a same-age passenger in the car is at higher risk of a fatal crash than an adolescent driving alone or with an adult.", "zh": "这种警惕是有充分依据的：例如统计数据显示，十几岁的司机车上载有同龄乘客时，发生致命车祸的风险高于独自驾驶或与成年人同车的时候。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "In a 2005 study, psychologist Laurence Steinberg of Temple University and his co-author, psychologist Margo Gardner, then at Temple, divided 306 people into three age groups: young adolescents, with a mean age of 14; older adolescents, with a mean age of 19; and adults, aged 24 and older.", "zh": "在 2005 年的一项研究中，天普大学的心理学家劳伦斯·斯坦伯格与他的合著者、当时也在天普大学的心理学家玛戈·加德纳把 306 人分为三个年龄组：平均年龄 14 岁的低龄青少年、平均年龄 19 岁的年长青少年，以及 24 岁及以上的成年人。"},
+          {"en": "Subjects played a computerized driving game in which the player must avoid crashing into a wall that materializes, without warning, on the roadway.", "zh": "受试者玩一款电脑驾驶游戏，玩家必须避免撞上无预警地出现在车道上的墙。"},
+          {"en": "Steinberg and Gardner randomly assigned some participants to play alone or with two same-age peers looking on.", "zh": "斯坦伯格和加德纳随机安排部分参与者单独玩，或是在两名同龄同伴的注视下玩。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Older adolescents scored about 50 percent higher on an index of risky driving when their peers were in the room—and the driving of early adolescents was fully twice as reckless when other young teens were around.", "zh": "当同伴在房间里时，年长青少年在危险驾驶指数上的得分高出约 50%；而当其他少年在场时，低龄青少年的驾驶鲁莽程度足足翻了一倍。"},
+          {"en": "In contrast, adults behaved in similar ways regardless of whether they were on their own or observed by others.", "zh": "相比之下，成年人的表现大同小异，不论他们是独自一人还是被别人观察。"},
+          {"en": "“The presence of peers makes adolescents and youth, but not adults, more likely to take risks,” Steinberg and Gardner concluded.", "zh": "斯坦伯格和加德纳总结道：“同伴在场会让青少年更容易冒险，而成年人则不会。”"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Yet in the years following the publication of this study, Steinberg began to believe that this interpretation did not capture the whole picture.", "zh": "然而在这项研究发表后的几年里，斯坦伯格开始认为，这一解释并没有呈现出全貌。"},
+          {"en": "As he and other researchers examined the question of why teens were more apt to take risks in the company of other teenagers, they came to suspect that a crowd‘s influence need not always be negative.", "zh": "在他和其他研究者探讨青少年为何在同龄人陪伴下更易冒险这一问题时，他们逐渐怀疑，群体的影响未必总是负面的。"},
+          {"en": "Now some experts are proposing that we should take advantage of the teen brain’s keen sensitivity to the presence of friends and leverage it to improve education.", "zh": "如今一些专家提出，我们应该利用青少年大脑对朋友在场的高度敏感，并借助这一点来改进教育。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "In a 2011 study, Steinberg and his colleagues turned to functional MRI (磁共振) to investigate how the presence of peers affects the activity in the adolescent brain.", "zh": "在 2011 年的一项研究中，斯坦伯格和同事借助功能性磁共振成像来考察同伴在场如何影响青少年大脑的活动。"},
+          {"en": "They scanned the brains of 40 teens and adults who were playing a virtual driving game designed to test whether players would brake at a yellow light or speed on through the crossroad.", "zh": "他们扫描了 40 名青少年和成年人的大脑，这些人正在玩一款虚拟驾驶游戏，该游戏旨在测试玩家遇到黄灯时是会刹车还是加速冲过路口。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "The brains of teenagers, but not adults, showed greater activity in two regions associated with rewards when they were being observed by same-age peers than when alone.", "zh": "青少年（而非成年人）在被同龄同伴观察时，其大脑中两个与奖励相关的区域的活动比独自一人时更活跃。"},
+          {"en": "In other words, rewards are more intense for teens when they are with peers, which motivates them to pursue higher-risk experiences that might bring a big payoff (such as the thrill of just making the light before it turns red).", "zh": "换句话说，青少年与同伴在一起时，奖励感更强烈，这促使他们去追求可能带来巨大回报的高风险体验（比如在红灯亮起前恰好抢过路口的刺激感）。"},
+          {"en": "But Steinberg suspected this tendency could also have its advantages.", "zh": "但斯坦伯格怀疑，这种倾向也可能有它的好处。"},
+          {"en": "In his latest experiment, published online in August, Steinberg and his colleagues used a computerized version of a card game called the Iowa Gambling Task to investigate how the presence of peers affects the way young people gather and apply information.", "zh": "在 8 月在线发表的最新实验中，斯坦伯格和同事使用一款名为“爱荷华赌博任务”的纸牌游戏的电脑版，来考察同伴在场如何影响年轻人收集和运用信息的方式。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "The results: Teens who played the Iowa Gambling Task under the eyes of fellow adolescents engaged in more exploratory behavior, learned faster from both positive and negative outcomes, and achieved better performance on the task than those who played in solitude.", "zh": "结果是：在同龄人注视下玩爱荷华赌博任务的青少年，比独自玩的青少年表现出更多探索行为，从正面和负面结果中都学得更快，任务成绩也更好。"},
+          {"en": "“What our study suggests is that teenagers learn more quickly and more effectively when their peers are present than when they‘re on their own,” Steinberg says.", "zh": "斯坦伯格说：“我们的研究表明，同伴在场时，青少年比独自一人时学得更快、更有效。”"},
+          {"en": "And this finding could have important implications for how we think about educating adolescents.", "zh": "而这一发现可能对我们如何看待青少年教育产生重要启示。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Matthew D. Lieberman, a social cognitive neuroscientist at the University of California, Los Angeles, and author of the 2013 book Social: Why Our Brains Are Wired to Connect, suspects that the human brain is especially adept at learning socially salient information.", "zh": "加州大学洛杉矶分校社会认知神经科学家、2013 年《社交：为什么我们的大脑天生渴望连接》一书的作者马修·D. 利伯曼猜测，人脑尤其擅长学习具有社会显著性的信息。"},
+          {"en": "He points to a classic 2004 study in which psychologists at Dartmouth College and Harvard University used functional MRI to track brain activity in 17 young men as they listened to descriptions of people while concentrating on either socially relevant cues (for example, trying to form an impression of a person based on the description) or more socially neutral information (such as noting the order of details in the description).The descriptions were the same in each condition, but people could better remember these statements when given a social motivation.", "zh": "他提到 2004 年的一项经典研究：达特茅斯学院和哈佛大学的心理学家用功能性磁共振成像追踪 17 名年轻男子的大脑活动，他们一边听别人对某些人的描述，一边把注意力集中在与社会相关的线索上（例如根据描述努力形成对某人的印象），或是集中在更与社会无关的信息上（比如记住描述中细节的先后顺序）。两种条件下的描述内容相同，但人们在有社会动机时能更好地记住这些陈述。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "The study also found that when subjects thought about and later recalled descriptions in terms of their informational content, regions associated with factual memory, such as the medial temporal lobe, became active.", "zh": "研究还发现，当受试者从信息内容的角度思考并随后回忆这些描述时，与事实记忆相关的区域（如内侧颞叶）会变得活跃。"},
+          {"en": "But thinking about or remembering descriptions in terms of their social meaning activated the dorsomedial prefrontal cortex—part of the brain‘s social network—even as traditional memory regions registered low levels of activity.", "zh": "但从社会意义的角度思考或记忆这些描述，会激活背内侧前额叶皮层——大脑社交网络的一部分——与此同时，传统记忆区域则活动水平很低。"},
+          {"en": "More recently, as he reported in a 2012 review, Lieberman has discovered that this region may be part of a distinct network involved in socially motivated learning and memory.", "zh": "利伯曼在 2012 年的一篇综述中报告说，他后来发现，这一区域可能属于一个参与社会动机性学习与记忆的独立网络。"},
+          {"en": "Such findings, he says, suggest that “this network can be called on to process and store the kind of information taught in school—potentially giving students access to a range of untapped mental powers.”", "zh": "他说，这些发现表明，“这一网络可以被调动起来，处理和储存学校所教的那类信息——这有可能让学生获得一系列尚未开发的心智能力”。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "If humans are generally geared to recall details about one another, this pattern is probably even more powerful among teenagers who are very attentive to social details: who is in, who is out, who likes whom, who is mad at whom.", "zh": "如果人类普遍倾向于记住关于彼此的各种细节，那么这种模式在青少年身上可能更为强大，因为他们非常留意社交细节：谁在圈内，谁被排斥，谁喜欢谁，谁在生谁的气。"},
+          {"en": "Their penchant for social drama is not—or not only—a way of distracting themselves from their schoolwork or of driving adults crazy.", "zh": "他们热衷于社交戏码，这并不是——或者说并不仅仅是——一种转移对学业的注意力或把大人逼疯的方式。"},
+          {"en": "It is actually a neurological (神经的) sensitivity, initiated by hormonal changes.", "zh": "实际上，这是一种由激素变化引发的神经敏感性。"},
+          {"en": "Evolutionarily speaking, people in this age group are at a stage in which they can prepare to find a mate and start their own family while separating from parents and striking out on their own.", "zh": "从进化角度讲，这一年龄段的人正处于这样的阶段：他们可以准备寻找伴侣、组建自己的家庭，同时脱离父母、独立闯荡。"},
+          {"en": "To do this successfully, their brain prompts them to think and even obsess about others.", "zh": "为了成功地做到这一点，他们的大脑促使他们去思考他人，甚至对他人念念不忘。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Yet our schools focus primarily on students as individual entities.", "zh": "然而我们的学校主要把学生当作独立的个体来看待。"},
+          {"en": "What would happen if educators instead took advantage of the fact that teens are powerfully compelled to think in social terms?", "zh": "如果教育者转而利用这样一个事实——青少年会受到强烈驱使，从社交角度思考问题——会怎样呢？"},
+          {"en": "In Social, Lieberman lays out a number of ways to do so.", "zh": "在《社交》一书中，利伯曼列出了若干种做法。"},
+          {"en": "History and English could be presented through the lens of the psychological drives of the people involved.", "zh": "历史和英语可以从相关人物的心理驱动力这一视角来讲授。"},
+          {"en": "One could therefore present Napoleon in terms of his desire to impress or Churchill in terms of his lonely melancholy.", "zh": "因此，可以从拿破仑渴望给人留下深刻印象的角度来讲他，也可以从丘吉尔孤独忧郁的角度来讲他。"},
+          {"en": "Less inherently interpersonal subjects, such as math, could acquire a social aspect through team problem solving and peer tutoring.", "zh": "本身不那么具有人际性的科目，比如数学，可以通过小组解题和同伴辅导获得社交的一面。"},
+          {"en": "Research shows that when we absorb information in order to teach it to someone else, we learn it more accurately and deeply, perhaps in part because we are engaging our social cognition.", "zh": "研究表明，当我们为了把信息教给别人而吸收信息时，会学得更准确、更深入，部分原因也许是我们调动了自己的社会认知。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "And although anxious parents may not welcome the notion, educators could turn adolescent recklessness to academic ends.", "zh": "尽管忧心忡忡的父母可能并不欢迎这个想法，但教育者可以把青少年的鲁莽用在学业目的上。"},
+          {"en": "“Risk taking in an educational context is a vital skill that enables progress and creativity,” wrote Sarah-Jayne Blakemore, a cognitive neuroscientist at University College London, in a review published last year.", "zh": "伦敦大学学院的认知神经科学家莎拉-杰恩·布莱克莫尔在去年发表的一篇综述中写道：“在教育情境中，冒险是一项至关重要的能力，它推动进步与创造。”"},
+          {"en": "Yet, she noted, many young people are especially risk averse at school—afraid that one low test score or mediocre grade could cost them a spot at a selective university.", "zh": "但她指出，许多年轻人在学校里格外不愿冒险——害怕一次低分或一个平庸的成绩就会让他们失去被一所择优录取的大学录取的机会。"},
+          {"en": "We should assure such students that risk, and even peer pressure, can be a good thing—as long as it happens in the classroom and not the car.", "zh": "我们应该让这些学生放心：冒险，甚至同伴压力，都可能是好事——只要它发生在教室里，而不是车里。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "The Ebro Delta, in Spain, famous as a battleground during the Spanish Civil War, is now the setting for a different contest, one that is pitting rice farmers against two enemies: the rice-eating giant apple snail, and rising sea levels.", "zh": "位于西班牙的埃布罗三角洲因曾是西班牙内战时期的战场而闻名，如今又成了另一场角逐的舞台：这场角逐让稻农与两个敌人对垒——以水稻为食的巨型苹果螺，以及不断上升的海平面。"},
+          {"en": "What happens here will have a bearing on the future of European rice production and the overall health of southern European wetlands.", "zh": "这里发生的一切将关系到欧洲水稻生产的未来，也关系到南欧湿地整体的健康状况。"}
+        ]},
+        {"sentences": [
+          {"en": "Located on the Mediterranean just two hours south of Barcelona, the Ebro Delta produces 120 million kilograms of rice a year, making it one of the continent’s most important rice-growing areas.", "zh": "埃布罗三角洲位于地中海沿岸，距巴塞罗那以南仅两小时车程，每年出产 1.2 亿公斤稻米，是欧洲大陆最重要的水稻产区之一。"},
+          {"en": "As the sea creeps into these freshwater marshes, however, rising salinity (盐分) is hampering rice production.", "zh": "然而，随着海水慢慢侵入这些淡水沼泽，不断升高的盐分正在阻碍水稻生产。"},
+          {"en": "At the same time, this sea-water also kills off the greedy giant apple snail, an introduced pest that feeds on young rice plants.", "zh": "与此同时，海水也会杀死贪吃的巨型苹果螺——这是一种以水稻幼苗为食的外来害虫。"},
+          {"en": "The most promising strategy has become to harness one foe against the other.", "zh": "最有希望的策略已经变成利用一个敌人来对付另一个敌人。"}
+        ]},
+        {"sentences": [
+          {"en": "The battle is currently being waged on land, in greenhouses at the University of Barcelona.", "zh": "目前，这场战斗正在陆地上进行，地点是巴塞罗那大学的温室。"},
+          {"en": "Scientists working under the banner “Project Neurice” are seeking varieties of rice that can withstand the increasing salinity without losing the absorbency that makes European rice ideal for traditional Spanish and Italian dishes.", "zh": "参与“Neurice 项目”的科学家们正在寻找这样的水稻品种：它们既能耐受越来越高的盐分，又不会失去吸水性，而正是这种吸水性使欧洲稻米成为制作西班牙和意大利传统菜肴的理想食材。"}
+        ]},
+        {"sentences": [
+          {"en": "“The project has two sides,” says Xavier Serrat, Neurice project manager and researcher at the University of Barcelona.", "zh": "“这个项目有两方面，”Neurice 项目经理、巴塞罗那大学研究员哈维尔·塞拉特说，"},
+          {"en": "“The short-term fight against the snail, and a mid- to long-term fight against climate change.", "zh": "“短期是抗击这种螺，中长期是抗击气候变化。"},
+          {"en": "But the snail has given the project greater urgency.”", "zh": "但这种螺让这个项目变得更加紧迫。”"}
+        ]},
+        {"sentences": [
+          {"en": "Originally from South America, the snails were accidentally introduced into the Ebro Delta by Global Aquatic Technologies, a company that raised the snails for fresh-water aquariums (水族馆), but failed to prevent their escape.", "zh": "这种螺原产于南美洲，是由 Global Aquatic Technologies 公司意外引入埃布罗三角洲的。这家公司为淡水水族馆饲养这种螺，却没能防止它们逃逸。"},
+          {"en": "For now, the giant apple snail’s foothold in Europe is limited to the Ebro Delta.", "zh": "目前，巨型苹果螺在欧洲的立足之地仅限于埃布罗三角洲。"},
+          {"en": "But the snail continues its march to new territory, says Serrat.", "zh": "但塞拉特说，这种螺仍在继续向新的地域进军。"},
+          {"en": "“The question is not if it will reach other rice-growing areas of Europe, but when.”", "zh": "“问题不在于它是否会蔓延到欧洲其他水稻产区，而在于什么时候。”"}
+        ]},
+        {"sentences": [
+          {"en": "Over the next year and a half investigators will test the various strains of saline-tolerant rice they’ve concocted.", "zh": "在接下来的一年半里，研究人员将测试他们培育出的各种耐盐水稻品系。"},
+          {"en": "In 2018, farmers will plant the varieties with the most promise in the Ebro Delta and Europe’s other two main rice-growing regions—along the Po in Italy, and France’s Rhône.", "zh": "2018 年，农民将在埃布罗三角洲以及欧洲另外两个主要水稻产区——意大利的波河沿岸和法国的罗讷河沿岸——种植最有希望的品种。"},
+          {"en": "A season in the field will help determine which, if any, of the varieties are ready for commercialization.", "zh": "在田间种植一季将有助于确定这些品种中哪些（如果有的话）已具备商业化条件。"}
+        ]},
+        {"sentences": [
+          {"en": "As an EU-funded effort, the search for salt-tolerant varieties of rice is taking place in all three countries.", "zh": "这项寻找耐盐水稻品种的工作由欧盟资助，正在这三个国家开展。"},
+          {"en": "Each team is crossbreeding a local European short-grain rice with a long-grain Asian variety that carries the salt-resistant gene.", "zh": "每个团队都在把当地的一种欧洲短粒稻与一种携带抗盐基因的亚洲长粒稻进行杂交。"},
+          {"en": "The scientists are breeding successive generations to arrive at varieties that incorporate salt tolerance but retain about 97 percent of the European rice genome (基因组).", "zh": "科学家们正在一代又一代地繁育，以培育出既具有耐盐性、又保留约 97% 欧洲水稻基因组的品种。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Photography was once an expensive, laborious ordeal reserved for life’s greatest milestones.", "zh": "摄影曾经是一件昂贵、费力的苦差事，只留给人生中最重要的里程碑时刻。"},
+          {"en": "Now, the only apparent cost to taking infinite photos of something as common as a meal is the space on your hard drive and your dining companion’s patience.", "zh": "如今，对一顿饭这样寻常的事物拍下无数张照片，唯一明显的代价，就是你硬盘上的空间，以及同桌用餐者的耐心。"}
+        ]},
+        {"sentences": [
+          {"en": "But is there another cost, a deeper cost, to documenting a life experience instead of simply enjoying it?", "zh": "但是，用影像记录一段生活经历、而不是单纯享受它，是否还有另一种代价，一种更深层的代价呢？"},
+          {"en": "“You hear that you shouldn’t take all these photos and interrupt the experience, and it’s bad for you, and we’re not living in the present moment,” says Kristin Diehl, associate professor of marketing at the University of Southern California Marshall School of Business.", "zh": "南加州大学马歇尔商学院市场营销学副教授克里斯汀·迪尔说：“你会听到有人说，不该拍这么多照片、打断体验，这对你有害，还说我们没有活在当下。”"}
+        ]},
+        {"sentences": [
+          {"en": "Diehl and her fellow researchers wanted to find out if that was true, so they embarked on a series of nine experiments in the lab and in the field testing people’s enjoyment in the presence or absence of a camera.", "zh": "迪尔和她的研究同行想弄清这是不是真的，于是他们在实验室和实地开展了一系列共九项实验，测试人们在有相机和没有相机时的享受程度。"},
+          {"en": "The results, published in the Journal of Personality and Social Psychology, surprised them.", "zh": "研究结果发表在《人格与社会心理学杂志》上，令他们感到意外。"},
+          {"en": "Taking photos actually makes people enjoy what they’re doing more, not less.", "zh": "拍照实际上让人们更享受自己正在做的事，而不是更少。"}
+        ]},
+        {"sentences": [
+          {"en": "“What we find is you actually look at the world slightly differently, because you’re looking for things you want to capture, that you may want to hang onto,” Diehl explains.", "zh": "迪尔解释说：“我们发现，你其实会以略微不同的方式看世界，因为你在寻找你想拍下的东西，那些你可能想留住的东西。”"},
+          {"en": "“That gets people more engaged in the experience, and they tend to enjoy it more.”", "zh": "“这让人更投入这段体验，也往往更享受它。”"}
+        ]},
+        {"sentences": [
+          {"en": "Take sightseeing.", "zh": "以观光为例。"},
+          {"en": "In one experiment, nearly 200 participants boarded a double-decker bus for a tour of Philadelphia.", "zh": "在一项实验中，近 200 名参与者登上一辆双层巴士，游览费城。"},
+          {"en": "Both bus tours forbade the use of cell phones but one tour provided digital cameras and encouraged people to take photos.", "zh": "两次巴士游览都禁止使用手机，但其中一次提供了数码相机，并鼓励人们拍照。"},
+          {"en": "The people who took photos enjoyed the experience significantly more, and said they were more engaged, than those who didn’t.", "zh": "拍照的人比不拍照的人明显更享受这次体验，并表示自己更投入。"}
+        ]},
+        {"sentences": [
+          {"en": "Snapping a photo directs attention, which heightens the pleasure you get from whatever you’re looking at, Diehl says.", "zh": "迪尔说，按下快门拍照会引导注意力，而注意力会提升你从眼前所看之物中获得的愉悦感。"},
+          {"en": "It works for things as boring as archaeological (考古的) museums, where people were given eye-tracking glasses and instructed either to take photos or not.", "zh": "它对像考古博物馆这样无聊的事物也管用——在那里，人们戴上眼动追踪眼镜，并被要求要么拍照、要么不拍照。"},
+          {"en": "“People look longer at things they want to photograph,” Diehl says.", "zh": "迪尔说：“人们看自己想拍的东西时，注视的时间更长。”"},
+          {"en": "They report liking the exhibits more, too.", "zh": "他们还报告说更喜欢那些展品。"}
+        ]},
+        {"sentences": [
+          {"en": "To the relief of Instagrammers (Instagram 用户) everywhere, it can even make meals more enjoyable.", "zh": "让各地 Instagram 用户松了一口气的是，它甚至能让用餐更愉快。"},
+          {"en": "When people were encouraged to take at least three photos while they ate lunch, they were more immersed in their meals than those who weren’t told to take photos.", "zh": "当人们被鼓励在吃午饭时至少拍三张照片时，他们比没有被要求拍照的人更投入这顿饭。"}
+        ]},
+        {"sentences": [
+          {"en": "Was it the satisfying click of the camera?", "zh": "是因为按下相机时那令人满足的咔嚓声吗？"},
+          {"en": "The physical act of the snap?", "zh": "还是按下快门这个身体动作？"},
+          {"en": "No, they found; just the act of planning to take a photo—and not actually taking it—had the same joy-boosting effect.", "zh": "他们发现，都不是；仅仅是打算拍照——而并没有真的去拍——就有同样的提升愉悦感的效果。"},
+          {"en": "“If you want to take mental photos, that works the same way,” Diehl says.", "zh": "迪尔说：“如果你想在脑中拍照，效果也一样。”"},
+          {"en": "“Thinking about what you would want to photograph also gets you more engaged.”", "zh": "“想着你要拍什么，也会让你更投入。”"}
+        ]}
+      ]
+    }
+  ]
+}

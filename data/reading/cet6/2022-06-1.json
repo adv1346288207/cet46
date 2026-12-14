@@ -1,0 +1,165 @@
+{
+  "id": "cet6-2022-06-1",
+  "title": "2022年6月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2022-06",
+  "source": "2022年6月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · The Doctor Will Skype You Now",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Fazila is a young woman that has been dealing with eczema, a common skin condition, for the past five years, but never got it treated.", "zh": "法齐拉是一位年轻女性，过去五年一直在对付湿疹——一种常见的皮肤病——却从未接受过治疗。"},
+          {"en": "The nearest hospital is an hour away, by boat and bus, and her skin condition didn't seem serious enough to make the trek, so she ignored it-until a new technology brought the doctor to her.", "zh": "最近的医院要先坐船再换乘公交，一个小时才能到，而她的皮肤病看起来还没严重到值得跑这一趟，所以她一直没管——直到一项新技术把医生带到了她身边。"},
+          {"en": "Fazila lives on one of the remote river islands in northern Bangladesh.", "zh": "法齐拉住在孟加拉国北部一座偏远的河中岛上。"},
+          {"en": "These islands are low-lying, temporary sand islands that are continuously formed and destroyed through sand buildup and erosion.", "zh": "这些岛屿是低洼的临时性沙岛，在泥沙堆积和侵蚀的作用下不断形成又消失。"},
+          {"en": "They are home to over six million people, who face repeated displacement from flooding and erosion—which may be getting worse because of climate change-and a range of health risks, including poor nutrition, malaria (疟疾) and other water-borne diseases.", "zh": "这些岛上居住着 600 多万人，他们因洪水和侵蚀而反复流离失所——气候变化可能让这种情况愈发严重——还面临一系列健康风险，包括营养不良、疟疾和其他水传播疾病。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "The most dangerous thing for these remote island dwellers is land erosion.", "zh": "对这些偏远岛屿的居民来说，最危险的是土地侵蚀。"},
+          {"en": "The second is lack of access to medical supplies and doctors.", "zh": "其次是难以获得医疗用品和医生。"},
+          {"en": "There are no doctors within miles, and while child mortality and maternal death have gone down in the rest of the country, this is not the case for the islands.", "zh": "方圆数英里内没有医生；虽然该国其他地区的儿童死亡率和孕产妇死亡率已经下降，但这些岛屿的情况却并非如此。"},
+          {"en": "The medical situation is so bad that it really takes away from the quality of their life.", "zh": "医疗状况如此糟糕，确实严重损害了他们的生活质量。"},
+          {"en": "Yet for many island inhabitants—some of Bangladesh's poorest-paying for health care is a costly ordeal.", "zh": "然而对许多岛上居民——孟加拉国最贫困的一些人——来说，支付医疗费用是一件代价高昂的苦事。"},
+          {"en": "Victims of erosion lose their houses, agricultural land and jobs as farmers, fishermen and day laborers.", "zh": "侵蚀的受害者失去房屋、农田，也失去作为农民、渔民和日工的工作。"},
+          {"en": "Though government hospitals are free, many people hesitate to go, citing long commutes, endless lines and questionable diagnoses.", "zh": "虽然政府医院是免费的，但许多人仍不愿去，理由是路途遥远、排队没完没了，诊断也靠不住。"},
+          {"en": "For convenience's sake, one-third of rural households visit unqualified village doctors, who rely on unscientific methods of treatment, according to a 2016 study in the peer-reviewed journal Global Health Action.", "zh": "根据同行评审期刊《全球健康行动》2016 年的一项研究，为了方便，三分之一的农村家庭会去找不合格的乡村医生看病，而这些医生依靠不科学的治疗方法。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "On the islands, there's even a colloquial (口头的) expression for the idea of making medical care your lowest priority: It's known as “rog pushai rakha” in Bengali, which roughly translates to \"stockpiling their diseases”- waiting to seek medical attention until a condition becomes extremely serious.", "zh": "在岛上，甚至有一个口头说法来表达“把就医排在最后一位”这个意思：孟加拉语中称为“rog pushai rakha”，大致意思是“把病攒起来”——等到病情变得极其严重才去就医。"},
+          {"en": "Now, a new virtual medical service called Teledaktar (TD) is trying to make health care more easily accessible.", "zh": "如今，一项名为 Teledaktar（TD）的新型虚拟医疗服务正努力让人们更容易获得医疗保健。"},
+          {"en": "Every week, TD's medical operators travel to the islands by boat, carrying a laptop, a portable printer for prescriptions and tools to run basic medical screenings such as blood pressure, blood sugar, body temperature and weight.", "zh": "每周，TD 的医疗操作员都会乘船前往这些岛屿，带着一台笔记本电脑、一台打印处方的便携式打印机，以及用来做血压、血糖、体温和体重等基本医疗筛查的工具。"},
+          {"en": "They choose an area of the island with the best Internet reception and set up a makeshift (临时凑合的) medical center which consists of plastic stools and small tables borrowed from the locals' homes, a tent in case of rain and a sheet that is strung up to give the patients privacy during their session.", "zh": "他们挑岛上网络信号最好的地方，搭起一个临时医疗中心：塑料凳和小桌子是从当地人家借来的，还有一顶防雨的帐篷，以及一块挂起来的布，在看诊时保护病人隐私。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Launched in October 2018, TD has eight centers in towns and villages across rural Bangladesh and on three islands.", "zh": "TD 于 2018 年 10 月启动，在孟加拉国农村各地的城镇和村庄以及三座岛上共设有 8 个中心。"},
+          {"en": "It is funded by a nonprofit organization founded by Bangladeshi entrepreneurs, finance and technology professionals.", "zh": "它的资金来自一家非营利组织，该组织由孟加拉国的企业家、金融和技术专业人士创办。"},
+          {"en": "Inside the center, the laptop screen lights up to reveal Dr. Tina Mustahid, TD's head physician, live-streamed (网络直播) from the capital city of Dhaka for free remote medical consultations.", "zh": "在中心里，笔记本电脑屏幕亮起，出现 TD 的首席医生蒂娜·穆斯塔希德，她从首都达卡通过网络直播免费提供远程医疗咨询。"},
+          {"en": "Affectionately called Doctor Apa— \"older sister\" in Bengali—by her patients, she is one of three volunteer doctors at TD.", "zh": "病人们亲切地称她为“阿帕医生”——孟加拉语里“姐姐”的意思——她是 TD 的三名志愿医生之一。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "“I diagnose them through conversation, says Dr. Mustahid. '\"Sometimes it's really obvious things that local doctors don't have the patience to talk through with their patients.", "zh": "“我通过交谈来给他们诊断，”穆斯塔希德医生说，“有时候真的是些很明显的毛病，只是当地医生没耐心跟病人好好聊。”"},
+          {"en": "For example, a common complaint mothers come in with is that their children refuse to eat their meals.", "zh": "比如，母亲们来看病时常抱怨的一件事就是孩子不肯吃饭。"},
+          {"en": "The mothers are concerned they are dealing with indigestion, but it's because they are feeding the children packaged chips which are cheap and convenient.", "zh": "母亲们担心孩子是消化不良，但其实是因为她们给孩子吃便宜又方便的袋装薯片。"},
+          {"en": "I tell them it is ruining their appetite and ask them to cut back on unhealthy snacks.\"", "zh": "我告诉她们这会破坏孩子的食欲，让她们少给孩子吃那些不健康的零食。”"},
+          {"en": "Dr. Mustahid says building awareness about health and nutrition is important for island patients who are cut off from mainland resources.", "zh": "穆斯塔希德医生说，对与大陆资源隔绝的岛上病人来说，培养健康和营养方面的意识很重要。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Even off the islands, Bangladesh faces a critical deficit of health services.", "zh": "即使在岛外，孟加拉国也严重缺乏医疗服务。"},
+          {"en": "The country has half the doctors-per-person ratio recommended by the World Health Organization: roughly one doctor per 2,000 people, instead of one doctor per 1,000 people.", "zh": "该国的人均医生比例只有世界卫生组织建议水平的一半：大约每 2000 人有一名医生，而不是每 1000 人有一名医生。"},
+          {"en": "And of those physicians, many are concentrated in cities: 70% of the country's population live in rural areas, yet less than 20% of health workers practice there.", "zh": "而在这些医生中，许多人集中在城市：该国 70% 的人口住在农村，但只有不到 20% 的医务工作者在那里执业。"},
+          {"en": "Over 70% of TD's 3,000 patients are female, in part because many are not comfortable speaking with local doctors who tend to be male.", "zh": "TD 的 3000 名病人中超过 70% 是女性，部分原因是许多人不愿意跟往往是男性的当地医生交谈。"},
+          {"en": "The rural women are mostly not literate or confident enough to travel on their own to the nearest town to visit medical facilities.", "zh": "农村妇女大多不识字，或者没有足够的信心独自前往最近的城镇就医。"},
+          {"en": "Many have spent their entire lives rebuilding their homes when the islands flood.", "zh": "每当岛屿被洪水淹没，许多人就得重建家园，一辈子都在做这件事。"},
+          {"en": "Early marriage and young motherhood, which are prevalent in these parts of Bangladesh, also contribute to the early onset of health problems.", "zh": "在孟加拉国这些地区普遍存在的早婚和过早生育，也导致健康问题出现得更早。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "For most TD patients on the islands, Dr. Mustahid is the first big-city doctor that they've ever consulted.", "zh": "对岛上大多数 TD 病人来说，穆斯塔希德医生是他们看过病的第一位大城市医生。"},
+          {"en": "TD doctors are not meant to treat serious illnesses or conditions that require a doctor to be physically present, such as pregnancy.", "zh": "TD 的医生并不负责治疗重症或需要医生亲自到场的病症，比如怀孕。"},
+          {"en": "But they can write prescriptions, diagnose common ailments—including digestive issues, joint pain, skin diseases, fever and the common cold—and refer patients to doctors at local hospitals.", "zh": "但他们可以开处方，诊断常见小病——包括消化问题、关节痛、皮肤病、发烧和普通感冒——并把病人转诊给当地医院的医生。"},
+          {"en": "The visit is also an opportunity for the patients, especially women, to air their concerns about aging, motherhood and reproductive health according to Dr. Mustahid.", "zh": "据穆斯塔希德医生说，这种问诊也是病人、尤其是女性，表达自己对衰老、为人母和生殖健康担忧的机会。"},
+          {"en": "The doctors also offer health, dietary and lifestyle advice where necessary, including insight on everything from recognizing postnatal (产后的) depression to daily exercise.", "zh": "医生们还会在必要时提供健康、饮食和生活方式方面的建议，从识别产后抑郁到日常锻炼，都有涉及。"},
+          {"en": "Dr. Mustahid regularly recommends her patients to take a daily thirty-minute morning walk before the sun gets too intense.", "zh": "穆斯塔希德医生经常建议病人每天在太阳变得太烈之前晨走 30 分钟。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "After a few sessions about general health issues Fazila finally opened up about something else that was bothering her: her persistent skin condition.", "zh": "在几次关于一般健康问题的问诊之后，法齐拉终于说出了另一件困扰她的事：她那久治不愈的皮肤病。"},
+          {"en": "It can get expensive to travel to the doctor, so usually the women living on the islands describe their illness to their husbands.", "zh": "去看医生可能会很贵，所以岛上的妇女通常把病情讲给丈夫听。"},
+          {"en": "The husbands then go to the pharmacy, try to describe the issue and return home with some random medicines.", "zh": "丈夫们随后去药店，试着描述一下病情，然后带着一些随便买的药回家。"},
+          {"en": "Nothing worked for Fazila until she started seeing Dr. Apa.", "zh": "在法齐拉开始找阿帕医生看病之前，什么都没有效果。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "Other nonprofits are also starting to provide health services on the islands.", "zh": "其他非营利组织也开始在岛上提供医疗服务。"},
+          {"en": "A local non-governmental organization called Friendship operates floating boat hospitals that provide health services to islands all over Bangladesh, docking at each for two months at a time.", "zh": "一家名为 Friendship 的当地非政府组织运营着水上流动船医院，为孟加拉国各地的岛屿提供医疗服务，每次在一个岛停靠两个月。"},
+          {"en": "Friendship also runs satellite clinics in which one doctor and one clinic aide who are residents of the community disperse health and hygiene information.", "zh": "Friendship 还开设卫星诊所，由一名医生和一名诊所助理负责传播健康和卫生信息，二人都是该社区居民。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "TD still has a few major challenges.", "zh": "TD 仍面临几个重大挑战。"},
+          {"en": "Many residents complain the medicines they are prescribed are sometimes unaffordable, but the government isn't doing enough for them.", "zh": "许多居民抱怨给他们开的药有时买不起，但政府为他们做得不够。"},
+          {"en": "Patients often ask why the medicine isn't free along with the consultation from the doctors.", "zh": "病人常问，为什么医生的咨询免费，药却不免费。"},
+          {"en": "The organizations are linked to local pharmacies and offer discounts to the patients and make sure to prescribe the most cost-effective brands, but still many residents can't afford even that.", "zh": "这些组织与当地药店有联系，为病人提供折扣，并确保开具性价比最高的品牌药，但许多居民仍然连这些也负担不起。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Nevertheless, TD's remote consultations seem to be popular: Of 3,000 patients, at least 200 have returned for follow-ups, according to TD.", "zh": "尽管如此，TD 的远程问诊似乎很受欢迎：据 TD 称，3000 名病人中至少有 200 人回来复诊。"},
+          {"en": "The reason, explains one resident, might be the simple gesture of treating the island inhabitants with respect.", "zh": "一位居民解释说，原因也许就是尊重岛上居民这一简单举动。"},
+          {"en": "Apa is patient,“ he says, “At government hospitals, the doctors treat us very badly, but here they listen to us, I can repeat myself many times and no one gets annoyed.”", "zh": "“阿帕很有耐心，”他说，“在政府医院，医生对我们态度很差，但在这里他们愿意听我们说，我可以反复讲很多遍，也没人烦。”"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Selective colleges and universities in the U.S. are under fire for being too elite and too expensive, and for not training graduates for the world of work.", "zh": "美国的选拔性大学正受到抨击，原因是它们过于精英化、学费过于高昂，而且没有培养毕业生适应职场。"},
+          {"en": "Such charges ignore the fact that these institutions continue to prepare students for success in their work, for thoughtful engagement in civic life, for lifelong learning, and for understanding the world and those with whom they live.", "zh": "这类指责忽视了一个事实：这些院校一直以来都在培养学生，使他们能够在工作中取得成功，能够审慎地参与公共生活，能够终身学习，也能够理解世界以及与自己共同生活的人们。"}
+        ]},
+        {"sentences": [
+          {"en": "These colleges and universities must be doing something right.", "zh": "这些高校必定在某些方面做对了。"},
+          {"en": "Applications are at record highs, and their financial aid programs make them more accessible than ever.", "zh": "申请人数创下历史新高，而它们的助学金项目也使这些学校比以往任何时候都更易于就读。"},
+          {"en": "This model of education has long played a central role in creating opportunity, driving economic growth, and spurring innovation.", "zh": "这种教育模式长期以来在创造机会、推动经济增长和激发创新方面发挥着核心作用。"}
+        ]},
+        {"sentences": [
+          {"en": "Yet, there is growing skepticism about the value of this model.", "zh": "然而，对这种模式价值的怀疑正日益加深。"},
+          {"en": "The recent tax reform bill is a wake-up call that our strongest colleges and universities are under assault by some in government.", "zh": "最近的税改法案敲响了警钟：我们最顶尖的高校正遭到政府中一些人的攻击。"},
+          {"en": "The initial proposals would have made education unaffordable for many by taxing tuition waivers for graduate students and ending deductions for student loan interest.", "zh": "最初的提案原本要对研究生的学费减免征税，并取消学生贷款利息的抵扣，这本会使许多人无力负担教育。"},
+          {"en": "Thankfully, these provisions were ultimately stripped from the bill, but lawmakers let stand a new tax on the investment income of some colleges and universities.", "zh": "所幸这些条款最终从法案中被删除，但立法者却保留了一项对部分高校投资收益征收的新税。"}
+        ]},
+        {"sentences": [
+          {"en": "While these attacks are motivated by misguided ideas, we need to do a better job of explaining why these claims are false and why what we do is valuable.", "zh": "尽管这些攻击出于错误的观念，我们仍需要更好地说明这些说法为何站不住脚，以及我们所做的工作为何有价值。"},
+          {"en": "We cannot take for granted that any of this is obvious.", "zh": "我们不能想当然地认为这其中任何一点是不言自明的。"}
+        ]},
+        {"sentences": [
+          {"en": "It is often said that elite colleges and universities do not train students, particularly those who study the liberal arts, for the workforce.", "zh": "人们常说，精英高等院校并没有为学生——尤其是文科学生——进入职场做好准备。"},
+          {"en": "But this can be refuted by scholarly research.", "zh": "但学术研究可以驳倒这种说法。"},
+          {"en": "The data are clear: a liberal arts education is great career preparation, both for excellent lifetime earnings and for satisfaction with the work.", "zh": "数据清楚地表明：文科教育是极好的职业准备，既能带来丰厚的终身收入，也能带来对工作的满足感。"},
+          {"en": "This education develops the skills of critical thinking, rigorous analysis of data and facts, communication with the written and spoken word, understanding of cultural differences and issues, and the ability to keep learning.", "zh": "这种教育培养批判性思维能力、严谨分析数据和事实的能力、用书面和口头语言沟通的能力、理解文化差异与问题的能力，以及持续学习的能力。"},
+          {"en": "In fact, liberal arts graduates do extremely well in every imaginable field.", "zh": "事实上，文科毕业生在你能想到的各个领域都表现得极为出色。"},
+          {"en": "Access to an education at selective colleges and universities is now more available than ever to low-and middle-income families.", "zh": "如今，中低收入家庭比以往任何时候都更有机会接受选拔性高等院校的教育。"},
+          {"en": "We have built endowments from donations by alumni (校友) and parents who understand and appreciate our mission to provide access and opportunity, and a significant portion of the returns from these endowments is used to fund financial aid.", "zh": "我们依靠校友和家长的捐赠建立了捐赠基金，他们理解并认同我们提供入学机会与机遇的使命；这些基金收益中有相当大一部分用于为助学金提供资金。"}
+        ]},
+        {"sentences": [
+          {"en": "Ironically, the new tax on endowments drains financial aid funds from the very schools most able to offer opportunity to those who have earned a spot but cannot otherwise afford this education.", "zh": "具有讽刺意味的是，对捐赠基金征收的新税，恰恰从这样一些学校抽走了助学金资金：这些学校最有能力为那些凭实力获得录取名额、否则无力负担这种教育的学生提供机会。"},
+          {"en": "Beyond the virtue of access to those who have earned a place at these schools, the diversity of economic backgrounds enhances the education and experience of all of our students.", "zh": "除了让那些凭实力在这些学校赢得一席之地的学生得以入学这一好处之外，经济背景的多样性还提升了我们所有学生的教育和体验。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "When a group of Australians was asked why they believed climate change was not happening, about 36% said it was “common sense”, according to a report published last year by the Commonwealth Scientific and Industrial Research Organization.", "zh": "澳大利亚联邦科学与工业研究组织去年发布的一份报告显示，当一群澳大利亚人被问及为什么认为气候变化并未发生时，约 36% 的人说这是“常识”。"},
+          {"en": "This was the most popular reason for their opinion, with only 11% saying their belief that climate change was not happening was based on scientific research.", "zh": "这是支持他们观点最常见的理由，只有 11% 的人表示，他们认为气候变化并未发生的看法是基于科学研究的。"}
+        ]},
+        {"sentences": [
+          {"en": "But what do we mean by an appeal to common sense?", "zh": "但我们所说的“诉诸常识”，究竟是什么意思呢？"},
+          {"en": "Presumably it's an appeal to rationality of some sort that forms the basis of more complex reasoning.", "zh": "想必它指的是诉诸某种理性，而这种理性构成了更复杂推理的基础。"},
+          {"en": "The appeal to common sense, however, is usually nothing more than an appeal to thinking that just feels right, but what feels right to one person may not feel right to another.", "zh": "然而，诉诸常识通常不过是诉诸那种“感觉对”的思维方式，但对一个人来说感觉对的东西，对另一个人来说未必感觉对。"},
+          {"en": "Whether it feels right is usually a reflection of the world view and ideologies we have internalised, and that frames how we interact with new ideas.", "zh": "它是否感觉对，通常反映了我们已经内化的世界观和意识形态，而这些又框定了我们如何与新的观念互动。"},
+          {"en": "When new ideas are in accord with what we already believe, they are more readily accepted.", "zh": "当新观念与我们已有的信念一致时，它们就更容易被接受。"},
+          {"en": "When they are not, they, and the arguments that lead to them, are more readily rejected.", "zh": "当二者不一致时，这些观念以及导向它们的论证就更容易被拒绝。"}
+        ]},
+        {"sentences": [
+          {"en": "We often mistake this automatic compatibility testing of new ideas with existing beliefs as an application of common sense, but, in reality, it is more about judging than thinking.", "zh": "我们常常把这种将新观念与既有信念自动进行相容性检验的做法，误认为是在运用常识，但实际上，这更像是在评判，而不是在思考。"},
+          {"en": "As Nobelist Daniel Kahneman notes in Thinking, Fast and Slow, when we arrive at conclusions in this way, the outcomes also feel true, regardless of whether they are.", "zh": "正如诺贝尔奖得主丹尼尔·卡尼曼在《思考，快与慢》一书中所指出的，当我们以这种方式得出结论时，这些结论在感觉上也是真的，无论它们是否属实。"},
+          {"en": "We are not psychologically well equipped to judge our own thinking.", "zh": "从心理上说，我们并不具备良好的条件来评判自己的思维。"}
+        ]},
+        {"sentences": [
+          {"en": "We are also highly susceptible to a range of cognitive biases such as giving preference to the first things that come to mind when making decisions or giving weight to evidence.", "zh": "我们还极易受到一系列认知偏见的影响，比如在做决定时偏爱最先想到的东西，或者偏重证据。"},
+          {"en": "One way we can check our internal biases and inconsistencies is through the social verification of knowledge, in which we test our ideas in a rigorous and systematic way to see if they make sense not just to us, but to other people.", "zh": "我们检验自身偏见和前后不一致的一种方式，是通过对知识进行社会性验证，也就是以严谨而系统的方式检验我们的想法，看它们是否不仅对我们自己说得通，对其他人也说得通。"},
+          {"en": "The outstanding example of this socially shared cognition is science.", "zh": "这种社会共享认知的突出典范就是科学。"}
+        ]},
+        {"sentences": [
+          {"en": "That does not mean that individuals are not capable of excellent thinking, nor does it mean no individual is rational.", "zh": "这并不意味着个人无法进行卓越的思考，也不意味着没有哪个人是理性的。"},
+          {"en": "But the extent to which individuals can do this on their own is a function of how well integrated they are with communities of systematic inquiry in the first place.", "zh": "但个人能在多大程度上独自做到这一点，首先取决于他们与系统性探究共同体的融合程度有多高。"},
+          {"en": "You can't learn to think well by yourself.", "zh": "你无法仅靠自己学会好好思考。"}
+        ]},
+        {"sentences": [
+          {"en": "In matters of science at least, those who value their common sense over methodological, collaborative investigation imagine themselves to be more free in their thinking, unbound by involvement with the group, but in reality they are tightly bound by their capabilities and perspectives.", "zh": "至少在科学问题上，那些把常识看得比讲方法、重协作的探究更重要的人，会以为自己思想上更自由，不受与群体牵连的束缚，但实际上，他们紧紧受限于自身的能力和视角。"},
+          {"en": "We are smarter together than we are individually, and perhaps that's just common sense.", "zh": "我们合在一起比各自单独时更聪明，也许这本身就是常识。"}
+        ]}
+      ]
+    }
+  ]
+}

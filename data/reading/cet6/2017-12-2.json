@@ -1,0 +1,167 @@
+{
+  "id": "cet6-2017-12-2",
+  "title": "2017年12月 六级真题 第2套",
+  "category": "CET-6",
+  "date": "2017-12",
+  "source": "2017年12月六级真题(第2套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Data sharing: An open mind on open data",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "It is a movement building steady momentum: a call to make research data, software code and experimental methods publicly available and transparent.", "zh": "这是一场势头稳步增强的运动：呼吁让研究数据、软件代码和实验方法公开可获取、透明。"},
+          {"en": "A spirit of openness is gaining acceptance in the science community, and is the only way, say advocates, to address a 'crisis' in science whereby too few findings are successfully reproduced.", "zh": "开放精神正在科学界赢得认同；倡导者说，这是解决科学界一场“危机”的唯一途径——成功重复出来的研究发现太少了。"},
+          {"en": "Furthermore, they say, it is the best way for researchers to gather the range of observations that are necessary to speed up discoveries or to identify large-scale trends.", "zh": "他们还表示，对于研究人员来说，这是收集各类观察数据的最佳方式，而这些数据是加快发现或识别大趋势所必需的。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "The open-data shift poses a confusing problem for junior researchers.", "zh": "数据开放的转变给年轻研究人员带来了一个令人困惑的问题。"},
+          {"en": "On the one hand, the drive to share is gathering official steam.", "zh": "一方面，共享的推动力正得到官方越来越多的支持。"},
+          {"en": "Since 2013, global scientific bodies have begun to back policies that support increased public access to research.", "zh": "自 2013 年以来，全球科学机构已开始支持那些主张让公众更多获取研究内容的政策。"},
+          {"en": "On the other hand, scientists disagree about how much and when they should share data, and they debate whether sharing it is more likely to accelerate science and make it more robust, or to introduce vulnerabilities and problems.", "zh": "另一方面，科学家们在应共享多少数据、何时共享上存在分歧，他们还在争论：共享更可能加速科学并使科学更稳健，还是会带来脆弱性和问题。"},
+          {"en": "As more journals and funders adopt data-sharing requirements, and as a growing number of enthusiasts call for more openness, junior researchers must find their place between adopters and those who continue to hold out, even as they strive to launch their own careers.", "zh": "随着越来越多的期刊和资助机构采用数据共享要求，随着越来越多的热心人士呼吁更高的开放度，年轻研究人员必须在采纳者与仍坚持不共享的人之间找到自己的位置，而与此同时他们还要努力开启自己的职业生涯。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "One key challenge facing young scientists is how to be open without becoming scientifically vulnerable.", "zh": "年轻科学家面临的一个关键挑战是：如何做到开放，又不因此在科研上变得脆弱。"},
+          {"en": "They must determine the risk of jeopardizing a job offer or a collaboration proposal from those who are wary of-or unfamiliar with—open science.", "zh": "他们必须权衡风险：会不会危及那些对开放科学心存戒备或不熟悉的人提供的工作机会或合作提议。"},
+          {"en": "And they must learn how to capitalize on the movement's benefits, such as opportunities for more citations and a way to build a reputation without the need for conventional metrics, such as publication in high-impact journals.", "zh": "他们还必须学会如何利用这场运动的好处，例如获得更多被引用的机会，以及一条无需依赖传统衡量指标（如在高影响力期刊上发表论文）就能建立声誉的途径。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Some fields have embraced open data more than others.", "zh": "有些领域对数据开放的接受程度高于其他领域。"},
+          {"en": "Researchers in psychology, a field rocked by findings of irreproducibility in the past few years, have been especially vocal supporters of the drive for more-open science.", "zh": "心理学领域在过去几年里因不可重复性问题的发现而受到震动，该领域的研究人员尤其直言不讳地支持推动更开放的科学。"},
+          {"en": "A few psychology journals have created incentives to increase interest in reproducible science — for example, by affixing an ‘open-data’ badge to articles that clearly state where data are available.", "zh": "少数心理学期刊设立了激励措施，以提高人们对可重复科学的兴趣——例如，给明确说明数据获取位置的文章贴上“开放数据”徽章。"},
+          {"en": "According to social psychologist Brian Nosek, executive director of the Center for Open Science, the average data-sharing rate for the journal Psychological Science, which uses the badges, increased tenfold to 38% from 2013 to 2015.", "zh": "据开放科学中心执行主任、社会心理学家布莱恩·诺塞克介绍，采用这种徽章的《心理科学》期刊，其平均数据共享率从 2013 年到 2015 年增长到原来的 10 倍，达到 38%。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Funders, too, are increasingly adopting an open-data policy.", "zh": "资助机构也越来越多地采用数据开放政策。"},
+          {"en": "Several strongly encourage, and some require, a data-management plan that makes data available.", "zh": "有几家机构大力鼓励、有些则要求提交数据管理计划，以确保数据可获取。"},
+          {"en": "The US National Science Foundation is among these, Some philanthropic (慈善的) funders, including the Bill &Melinda Gates Foundation in Seattle, Washington, and the Wellcome Trust in London, also mandate open data from their grant recipients.", "zh": "美国国家科学基金会就是其中之一。一些慈善资助机构，包括位于华盛顿州西雅图的比尔及梅琳达·盖茨基金会和位于伦敦的惠康基金会，也要求获得其资助的人开放数据。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "But many young researchers, especially those who have not been mentored in open science, are uncertain about whether to share or to stay private.", "zh": "但许多年轻研究人员，尤其是那些在开放科学方面没有受过指导的人，不确定该共享还是该保持不公开。"},
+          {"en": "Graduate students and postdocs, who often are working on their lab head's grant, may have no choice if their supervisor or another senior opposes sharing.", "zh": "研究生和博士后往往依靠本实验室负责人的项目经费开展工作，如果导师或其他资深人员反对共享，他们也许别无选择。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "Some fear that the potential impact of sharing is too high, especially at the early stages of a career.\"", "zh": "有些人担心共享的潜在影响太大，尤其是在职业生涯的早期。"},
+          {"en": "Everybody has a scary story about someone getting scooped (被抢先),” says New York University astronomer David Hogg.", "zh": "纽约大学天文学家戴维·霍格说：“每个人都能讲出一个关于某人被抢先的可怕故事。”"},
+          {"en": "Those fears may be a factor in a lingering hesitation to share data even when publishing in journals that mandate it.", "zh": "这些担忧可能是研究人员迟迟不愿共享数据的一个原因，即使他们是在要求共享数据的期刊上发表论文。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Researchers at small labs or at institutions focused on teaching arguably have the most to lose when sharing hard-won data. \"\"With my institution and teaching load, I don't have postdocs and grad students\", says Terry McGlynn, a tropical biologist at California State University, Dominguez Hills.", "zh": "可以说，小型实验室或以教学为主的机构的研究人员，在共享来之不易的数据时损失可能最大。加州州立大学多明格斯山分校的热带生物学家特里·麦格琳说：“以我所在的机构和我的教学负担而言，我没有博士后和研究生。”"},
+          {"en": "“The stakes are higher to share data because it's a bigger fraction of what’s happening in my lab.”", "zh": "“共享数据的风险更大，因为数据占我实验室工作内容的比重更大。”"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "Researchers also point to the time sink that is involved in preparing data for others to view.", "zh": "研究人员还指出，整理数据供他人查看会占用大量时间。"},
+          {"en": "Once the data and associated materials appear in a repository (存储库), answering questions and handling complaints can take many hours.", "zh": "一旦数据和相关材料出现在存储库中，回答问题和处理投诉就可能花上许多小时。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "The time investment can present other problems.", "zh": "这种时间投入还可能带来其他问题。"},
+          {"en": "In some cases, says data scientist Karthik Ram, it may be difficult for junior researchers to embrace openness when senior colleagues— many of whom head selection and promotion committees —might ridicule what they may view as misplaced energies.", "zh": "数据科学家卡尔蒂克·拉姆说，在某些情况下，年轻研究人员很难拥抱开放，因为资深同事——其中许多人领导着遴选和晋升委员会——可能会嘲笑他们眼中用错了地方的精力。"},
+          {"en": "\"I've heard this recently—that embracing the idea of open data and code makes traditional academics uncomfortable, \"says Ram.", "zh": "拉姆说：“我最近听到这样一种说法：接受数据与代码开放的理念会让传统学者感到不自在。”"},
+          {"en": "\"The concern seems to be that open advocates don't spend their time being as productive as possible.\"", "zh": "“这种担忧似乎是，开放倡导者没有把时间花在尽可能高产上。”"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "An open-science stance can also add complexity to a collaboration.", "zh": "开放科学的立场也可能使合作变得更加复杂。"},
+          {"en": "Kate Ratliff, who studies social attitudes at the University of Florida, Gainesville, says that it can seem as if there are two camps in a field-those who care about open science and those who don't.", "zh": "在位于盖恩斯维尔的佛罗里达大学研究社会态度的凯特·拉特利夫说，一个领域里似乎存在两个阵营——关心开放科学的人和不在意的人。"},
+          {"en": "\"There’s a new area to navigate-‘Are you cool with the fact that I'll want to make the data open?'-when talking with somebody about an interesting research idea, \"she says.", "zh": "她说：“当你和别人谈论一个有趣的研究想法时，多了一块需要周旋的新领域——‘我想把数据公开，你能接受吗？’”"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "Despite complications and concerns, the upsides of sharing can be significant.", "zh": "尽管存在复杂情况和种种担忧，共享的好处可能相当可观。"},
+          {"en": "For example, when information is uploaded to a repository, a digital object identifier(DOI) is assigned.", "zh": "例如，信息上传到存储库后，会被分配一个数字对象标识符（DOI）。"},
+          {"en": "Scientists can use a DOI to publish each step of the research life cycle, not just the final paper.", "zh": "科学家可以用 DOI 发布研究生命周期中的每一个步骤，而不只是最终论文。"},
+          {"en": "In so doing, they can potentially get three citations—one each for the data and software. in addition to the paper itself.", "zh": "这样一来，他们有可能总共获得三项引用——数据、软件和论文本身各一项。"},
+          {"en": "And although some say that citations for software or data have little currency in academia, they can have other benefits.", "zh": "尽管有人说软件或数据的引用在学术界没什么价值，但它们可以带来其他好处。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "Many advocates think that transparent data procedures with a date and time stamp will protect scientists from being scooped.", "zh": "许多倡导者认为，带有日期和时间戳的透明数据处理流程将使科学家免于被抢先。"},
+          {"en": "\"This is the sweet spot between sharing and getting credit for it. while discouraging plagiarism (剽窃). \"says Ivo Grigorov, a project coordinator at the National Institute of Aquatic Resources Research Secretariat in Charlottenlund, Denmark.", "zh": "丹麦夏洛滕隆德国家水产资源研究所秘书处的项目协调员伊沃·格里戈罗夫说：“这是在共享与获得认可之间的最佳平衡点，同时还能抑制剽窃。”"},
+          {"en": "Hogg says that scooping is less of a problem than many think.", "zh": "霍格说，被抢先的问题并没有许多人想的那么严重。"},
+          {"en": "\"The two cases I'm familiar with didn't involve open data or code, \"he says.", "zh": "他说：“我所熟悉的两起案例都不涉及开放数据或代码。”"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Open science also offers junior researchers the chance to level the playing field by gaining better access to crucial data.", "zh": "开放科学还为年轻研究人员提供了机会，让他们通过更好地获取关键数据来营造公平的竞争环境。"},
+          {"en": "Ross Mounce, a postdoc studying evolutionary biology at the University of Cambridge, UK, is a vocal champion of open science, partly because his fossil based research on access to others' data.", "zh": "在英国剑桥大学研究进化生物学的博士后罗斯·蒙斯是开放科学的积极拥护者，部分原因是他的化石研究依赖于获取他人的数据。"},
+          {"en": "He says that more openness in science could help to discourage what some perceive as a common practice of shutting out early-career scientists' requests for data.", "zh": "他说，科学上更高的开放度有助于遏制一种被一些人视为常见做法的行为，即把早期职业科学家索取数据的请求拒之门外。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "Communication also helps for those who worry about jeopardizing a collaboration, he says, Concerns about open science should be discussed at the outset of a study.", "zh": "他说，对于那些担心危及合作的人来说，沟通也有帮助。对开放科学的顾虑应该在一项研究开始时就讨论清楚。"},
+          {"en": "“Whenever you start a project with someone, you have to establish a clear understanding of expectations for who owns the data, at what point they go public and who can do what with them,” he says.", "zh": "他说：“每当你和别人一起启动一个项目时，都必须就以下期望达成明确的共识：数据归谁所有、什么时候公开、谁能对数据做什么。”"}
+        ]},
+        {"label": "P", "sentences": [
+          {"en": "In the end, sharing data, software and materials with colleagues can help an early-career researcher to gain recognition--a crucial component of success.", "zh": "归根结底，与同事共享数据、软件和材料有助于职业生涯早期的研究人员获得认可——这是成功的关键要素。"},
+          {"en": "\"The thing you are searching for is reputation\" says Titus Brown, a genomics (基因组学) researcher at the University of California, Davis.", "zh": "加州大学戴维斯分校的基因组学研究员泰特斯·布朗说：“你追求的东西就是声誉。”"},
+          {"en": "\"To get grants and jobs you have to be relevant and achieve some level of public recognition.", "zh": "“要获得资助和工作，你必须具有现实意义，并获得一定程度的公众认可。"},
+          {"en": "Anything you do that advances your presence—especially in a larger sphere, outside the communities you know—is a net win.\"", "zh": "你所做的任何能提升你知名度的事——尤其是在你所熟悉的圈子之外的更大范围内——都是净收益。”"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "In the beginning of the movie I, Robot, a robot has to decide whom to save after two cars plunge into the water-Del Spooner or a child.", "zh": "电影《我，机器人》开头，两辆汽车冲入水中，一个机器人必须决定救谁——是德尔·斯普纳，还是一个孩子。"},
+          {"en": "Even though Spooner screams “Save her Save her!” the robot rescues him because it calculates that he has a 45 percent chance of survival compared to Sarah's 11 percent.", "zh": "尽管斯普纳尖叫着“救她！救她！”，机器人还是把他救了出来，因为它算出的生还几率是：他 45%，而萨拉只有 11%。"},
+          {"en": "The robot's decision and its calculated approach raise an important question: would humans make the same choice?", "zh": "机器人的决定及其经过计算的处理方式引出一个重要问题：人类会做出同样的选择吗？"},
+          {"en": "And which choice would we want our robotic counterparts to make?", "zh": "而我们又希望我们的机器人替身做出哪一种选择呢？"}
+        ]},
+        {"sentences": [
+          {"en": "Isaac Asimov evaded the whole notion of morality in devising his three laws of robotics, which hold that 1.", "zh": "艾萨克·阿西莫夫在设计他的机器人三定律时，回避了整个道德概念；这三条定律认为：1."},
+          {"en": "Robots cannot harm humans or allow humans to come to harm; 2.", "zh": "机器人不得伤害人类，也不得坐视人类受到伤害；2."},
+          {"en": "Robots must obey humans, except where the order would conflict with law 1; and 3.", "zh": "机器人必须服从人类，除非这条命令会与第一定律相冲突；以及 3."},
+          {"en": "Robots must act in self-preservation, unless doing so conflicts with laws 1 or 2.", "zh": "机器人必须自我保全，除非这样做会与第一定律或第二定律相冲突。"},
+          {"en": "These laws are programmed into Asimov's robots-they don' t have to think, judge, or value.", "zh": "这些定律被编入阿西莫夫的机器人程序中——它们不必思考、判断或权衡价值。"},
+          {"en": "They don't have to like humans or believe that hurting them is wrong or bad.", "zh": "它们不必喜欢人类，也不必相信伤害人类是错误或坏事。"},
+          {"en": "They simply don't do it.", "zh": "它们只是不去做而已。"}
+        ]},
+        {"sentences": [
+          {"en": "The robot who rescues Spooner’s life in I, Robot follows Asimov's zeroth law: robots cannot harm humanity(as opposed to individual humans) or allow humanity to come to harm--an expansion of the first law that allows robots to determine what's in the greater good.", "zh": "在《我，机器人》中救了斯普纳性命的那台机器人遵循的是阿西莫夫的第零定律：机器人不得伤害人类整体（而非个体的人），也不得坐视人类整体受到伤害——这是对第一定律的扩展，使机器人可以自行判断怎样才符合更大的善。"},
+          {"en": "Under the first law, a robot could not harm a dangerous gunman, but under the zeroth law, a robot could kill the gunman to save others.", "zh": "按照第一定律，机器人不能伤害一个危险的持枪歹徒；但按照第零定律，机器人可以杀死这个歹徒来救别人。"}
+        ]},
+        {"sentences": [
+          {"en": "Whether it's possible to program a robot with safeguards such as Asimov's laws is debatable A word such as \"harm\" is vague (what about emotional harm?", "zh": "能否给机器人编入阿西莫夫定律这样的防护措施，是有争议的。“伤害”这样的词含义模糊（情感上的伤害算不算？"},
+          {"en": "Is replacing a human employee harm?), and abstract concepts present coding problems.", "zh": "取代一名人类员工算不算伤害？），而抽象概念会给编程带来问题。"},
+          {"en": "The robots in Asimov's fiction expose complications and loopholes in the three laws, and even when the laws work, robots still have to assess situations.", "zh": "阿西莫夫小说中的机器人暴露了这三条定律中的复杂问题和漏洞；而且即便定律行之有效，机器人仍然必须对具体情境做出评估。"}
+        ]},
+        {"sentences": [
+          {"en": "Assessing situations can be complicated.", "zh": "评估情境可能很复杂。"},
+          {"en": "A robot has to identify the players, conditions, and possible outcomes for various scenarios, It’s doubtful that a computer program can do that-at least, not without some undesirable results.", "zh": "机器人必须针对各种情形辨明其中的参与者、条件以及可能的结果。计算机程序能否做到这一点很值得怀疑——至少，难免会出现一些不良后果。"},
+          {"en": "A roboticist at the Bristol Robotics Laboratory programmed a robot to save human proxies (替身) called \"H-bots\" from danger.", "zh": "布里斯托机器人实验室的一位机器人专家给一台机器人编程，让它把称为“H-bot”的人类替身从危险中救出来。"},
+          {"en": "When one H-bot headed for danger, the robot successfully pushed it out of the way.", "zh": "当一个 H-bot 走向危险时，这台机器人成功地把它推开了。"},
+          {"en": "But when two H-bots became imperiled, the robot choked 42 percent of the time, unable to decide which to save and letting them both \"die.", "zh": "但当两个 H-bot 都陷入危险时，这台机器人有 42% 的时候会卡住，无法决定该救哪一个，结果让两个都“死”了。"},
+          {"en": "\"The experiment highlights the importance of morality: without it, how can a robot decide whom to save or what's best for humanity, especially if it can't calculate survival odds?", "zh": "这个实验凸显了道德的重要性：没有道德，机器人如何决定该救谁、或什么对人类最有利，尤其是在它无法计算生还几率的时候？"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Our world now moves so fast that we seldom stop to see just how far we have come in just a few years.", "zh": "如今我们的世界运转得如此之快，以至于我们很少停下来看看，短短几年间我们已经走出了多远。"},
+          {"en": "The latest iPhone 6s, for example, has a dual-core processor and fits nicely into your pocket.", "zh": "例如，最新的 iPhone 6s 配有双核处理器，还能妥帖地装进你的口袋。"},
+          {"en": "By comparison, you would expect to find a technological specification like this on your standard laptop in an office anywhere in the world.", "zh": "相比之下，你会以为能在世界任何一间办公室里的标准笔记本电脑上找到这样的技术规格。"},
+          {"en": "It’s no wonder that new applications for the Internet of Things are moving ahead fast when almost every new device we buy has a plug on the end of it or a wireless connection to the internet.", "zh": "难怪物联网的新应用发展得如此迅速——我们买回的几乎每一件新设备，末端都带有一个插头，或者能无线连接互联网。"},
+          {"en": "Soon, our current smartphone lifestyle will expand to create our own smart home lifestyle too.", "zh": "不久，我们如今的智能手机生活方式也将扩展，进而打造出我们自己的智能家居生活方式。"}
+        ]},
+        {"sentences": [
+          {"en": "All researchers agree that close to 25 billion devices, things and sensors will be connected by 2020 which incidentally is also the moment that Millennials (千禧一代) are expected to make up 75 percent of our overall workforce, and the fully connected home will become a reality for large numbers of people worldwide.", "zh": "所有研究都认为，到 2020 年将有近 250 亿台设备、物品和传感器接入网络；而这一年恰好也是千禧一代预计将占整体劳动力 75% 的时候，对世界各地的许多人来说，全互联住宅也将成为现实。"}
+        ]},
+        {"sentences": [
+          {"en": "However, this is just the tip of the proverbial iceberg as smart buildings and even cities increasingly become the norm as leaders and business owners begin to wake up to the massive savings that technology can deliver through connected sensors and new forms of automation coupled with intelligent energy and facilities management.", "zh": "然而，这不过是那句老话所说的“冰山一角”，因为随着领导者和企业主开始意识到，技术通过联网传感器、新型自动化，再加上智能化的能源与设施管理，能够带来巨额的成本节约，智能建筑乃至智能城市正日益成为常态。"}
+        ]},
+        {"sentences": [
+          {"en": "Online security cameras, intelligent lighting and a wealth of sensors that control both temperature and air quality are offering an unprecedented level of control, efficiency, and improvements to what were once classed necessary costs when running a business or managing a large building.", "zh": "联网安防摄像头、智能照明，以及大量可同时控制温度和空气质量的传感器，正为那些过去在经营企业或管理大型楼宇时被归为必要成本的事项，带来前所未有的控制水平、效率和改善。"}
+        ]},
+        {"sentences": [
+          {"en": "We can expect that the ever-growing list of devices, systems and environments remain connected, always online and talking to each other.", "zh": "我们可以预见，越来越多的设备、系统和环境将保持连接、始终在线，并彼此通信。"},
+          {"en": "The big benefit will not only be in the housing of this enormous and rapidly growing amount of data, but will also be in the ability to run real time data analytics to extract actionable and ongoing knowledge.", "zh": "巨大的好处不仅在于存放这些数量庞大且快速增长的数据，还在于能够进行实时数据分析，从中提取可付诸行动、并持续更新的知识。"},
+          {"en": "The biggest and most exciting challenge of this technology is how to creatively leverage this ever-growing amount of data to deliver cost savings, improvements and tangible benefits to both businesses and citizens of these smart cities.", "zh": "这项技术最大也最令人兴奋的挑战在于，如何创造性地利用这些不断增长的数据，为这些智能城市中的企业和市民带来成本节约、改进和实实在在的好处。"},
+          {"en": "The good news is that most of this technology is already invented.", "zh": "好消息是，这些技术大部分已经发明出来了。"},
+          {"en": "Let's face it, it wasn't too long ago that the idea of working from anywhere and at anytime was some form of a distant utopian (乌托邦式的) dream, and yet now we can perform almost any office-based task from any location in the world as long as we have access to the internet.", "zh": "面对现实吧，就在不久之前，“随时随地工作”的想法还像是某种遥远的乌托邦之梦，而如今，只要我们能上网，就几乎可以在世界任何地方完成任何办公室里的工作。"},
+          {"en": "It's time to wake up to the fact that making smart buildings, cities and homes will dramatically improve our quality of life in the years ahead.", "zh": "是时候认清这一事实了：打造智能建筑、智能城市和智能住宅，将在未来几年大幅提升我们的生活质量。"}
+        ]}
+      ]
+    }
+  ]
+}

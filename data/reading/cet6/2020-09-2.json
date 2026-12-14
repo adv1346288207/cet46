@@ -1,0 +1,182 @@
+{
+  "id": "cet6-2020-09-2",
+  "title": "2020年9月 六级真题 第2套",
+  "category": "CET-6",
+  "date": "2020-09",
+  "source": "2020年9月六级真题(第2套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · How Telemedicine Is Transforming Healthcare",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "After years of big promises, telemedicine is finally living up to its potential.", "zh": "经过多年的大肆承诺，远程医疗终于开始兑现它的潜力。"},
+          {"en": "Driven by faster internet connections, ubiquitous smartphones and changing insurance standards, more health providers are turning to electronic communications to do their jobs-and it's dramatically changing the delivery of healthcare.", "zh": "在更快的网络连接、无处不在的智能手机和不断变化的保险标准的推动下，越来越多的医疗服务提供者转而借助电子通信来完成工作——这正在极大地改变医疗服务的提供方式。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Doctors are linking up with patients by phone, email and webcam.", "zh": "医生通过电话、电子邮件和网络摄像头与患者建立联系。"},
+          {"en": "They're also consulting with each other electronically-sometimes to make split-second decisions on heart attacks and strokes.", "zh": "他们之间也通过电子方式相互会诊——有时是为了就心脏病发作和中风做出瞬间决断。"},
+          {"en": "Patients, meanwhile, are using new devices to relay their blood pressure, heart rate and other vital signs to their doctors so they can manage chronic conditions at home.", "zh": "与此同时，患者正使用新设备把血压、心率和其他生命体征传送给医生，以便在家中管理慢性病。"},
+          {"en": "Telemedicine also allows for better care in places where medical expertise is hard to come by.", "zh": "在难以获得专业医疗资源的地方，远程医疗也能带来更好的诊疗。"},
+          {"en": "Five to 10 times a day, Doctors Without Borders relays questions about tough cases from its physicians in Niger, South Sudan and elsewhere to its network of 280 experts around the world, and back again via internet.", "zh": "无国界医生组织每天有五到十次，把尼日尔、南苏丹等地医生提出的疑难病例问题，通过互联网转给其遍布全球的 280 名专家组成的网络，再把答复传回去。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "As a measure of how rapidly telemedicine is spreading, consider: More than 15 million Americans received some kind of medical care remotely last year, according to the American Telemedicine Association, a trade group, which expects those numbers to grow by 30% this year.", "zh": "要衡量远程医疗的普及速度有多快，不妨看看这个数据：据行业组织美国远程医疗协会统计，去年有超过 1500 万美国人接受了某种形式的远程医疗服务，该协会预计今年这些数字将增长 30%。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "None of this is to say that telemedicine has found its way into all corners of medicine.", "zh": "这一切并不是说远程医疗已经进入了医学的所有领域。"},
+          {"en": "A recent survey of 500 tech-savvy consumers found that 39% hadn't heard of telemedicine, and of those who haven't used it, 42% said they preferred in-person doctor visits.", "zh": "最近一项针对 500 名熟悉技术的消费者的调查发现，39% 的人没听说过远程医疗；而在尚未使用过远程医疗的人当中，42% 表示自己更愿意亲自到医生那里就诊。"},
+          {"en": "In a poll of 1 ,500 family physicians, only 15% had used it in their practices-but 90% said they would if it were appropriately reimbursed.", "zh": "在一项对 1500 名家庭医生的调查中，只有 15% 的人在自己的执业中使用过远程医疗——但有 90% 的人表示，如果能得到适当的报销，他们就会使用。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "What's more, for all the rapid growth, significant questions and challenges remain.", "zh": "此外，尽管增长迅速，重大的问题和挑战依然存在。"},
+          {"en": "Rules defining and regulating telemedicine differ widely from state to state.", "zh": "各州对远程医疗的界定和监管规则差异很大。"},
+          {"en": "Physicians groups are issuing different guidelines about what care they consider appropriate to deliver and in what form.", "zh": "各医生团体也在发布不同的指南，说明它们认为适宜提供哪些医疗服务、以什么形式提供。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Some critics also question whether the quality of care is keeping up with the rapid expansion of telemedicine.", "zh": "一些批评者还质疑，医疗质量是否跟得上远程医疗的快速扩张。"},
+          {"en": "And there's the question of what services physicians should be paid for: Insurance coverage varies from health plan to health plan, and a big federal plan covers only a narrow range of services.", "zh": "还有一个问题是医生应当为哪些服务获得报酬：保险覆盖范围因不同的健康保险计划而异，而一项大型联邦计划只覆盖范围很窄的服务。"},
+          {"en": "Telemedicine's future will depend on how-and whether-regulators, providers, payers and patients can address these challenges.", "zh": "远程医疗的未来将取决于监管者、医疗服务提供者、支付方和患者如何——以及是否——能够应对这些挑战。"},
+          {"en": "Here's a closer look at some of these issues:", "zh": "下面更仔细地看看其中一些问题："}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "Do patients trade quality for convenience?", "zh": "患者是否在用质量换便利？"},
+          {"en": "The fastest-growing services in telemedicine connect consumers with clinicians they've never met for a phone, video or email visit-on-demand, 24/7.", "zh": "远程医疗中增长最快的服务，是把消费者与他们从未谋面的临床医生连接起来，随时按需进行电话、视频或电子邮件的问诊，全天候 24 小时可用。"},
+          {"en": "Typically, these are for nonemergency issues such as colds, flu, ear-aches and skin rashes, and they cost around $45, compared with approximately $ 100 at a doctor's office, $ 160 at an urgent-care clinic or $ 750 and up at an emergency room.", "zh": "这类问诊通常针对感冒、流感、耳痛和皮疹等非急症，费用约为 45 美元，而在医生诊室约为 100 美元，在紧急护理诊所约为 160 美元，在急诊室则要 750 美元及以上。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Many health plans and employers have rushed to offer the services and promote them as a convenient way for plan members to get medical care without leaving home or work.", "zh": "许多健康保险计划和雇主纷纷提供这类服务，并将其宣传为参保成员无需离开家或工作单位就能看病的便捷方式。"},
+          {"en": "Nearly three-quarters of large employers will offer virtual doctor visits as a benefit to employees this year, up from 48% last year.", "zh": "今年将有近四分之三的大型雇主把虚拟就诊作为员工福利提供，高于去年的 48%。"},
+          {"en": "Web companies such as Teladoc and American Well are expected to host some 1.2 million such virtual doctor visits this year, up 20% from last year, according to the American Telemedicine Association.", "zh": "据美国远程医疗协会称，Teladoc 和 American Well 等网络公司今年预计将承接约 120 万次此类虚拟就诊，比去年增长 20%。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "But critics worry that such services may be sacrificing quality for convenience.", "zh": "但批评者担心，这类服务可能为了便利而牺牲质量。"},
+          {"en": "Consulting a random doctor patients will never meet, they say, further fragments the health-care system, and even minor issues such as upper respiratory infections can't be thoroughly evaluated by a doctor who can't listen to your heart or feel your swollen glands.", "zh": "他们说，向一位患者永远不会见面的随机医生问诊，会进一步割裂医疗体系；而且，如果医生既不能听诊你的心脏，也摸不到你肿大的腺体，就连上呼吸道感染这样的小问题也无法得到全面评估。"},
+          {"en": "In a recent study, researchers posing as patients with skin problems sought help from 16 telemedicine sites-with unsettling results.", "zh": "在最近一项研究中，研究人员假扮成有皮肤问题的患者，向 16 个远程医疗网站求助——结果令人不安。"},
+          {"en": "In 62 encounters, fewer than one-third disclosed clinicians' credential or let patients choose; only 32% discussed potential side effects of prescribed medications.", "zh": "在 62 次问诊中，不到三分之一披露了临床医生的资质，或让患者自行选择；只有 32% 讨论了所开药物的潜在副作用。"},
+          {"en": "Several sites misdiagnosed serious conditions, largely because they failed to ask basic follow-up questions, the researchers said.", "zh": "研究人员说，有几个网站误诊了严重疾病，主要原因是它们没有提出基本的追问问题。"},
+          {"en": "\"Telemedicine holds enormous promise, but these sites are just not ready for prime time,\" says Jack Resneck, the study's lead author.", "zh": "该研究的第一作者杰克·雷斯尼克说：“远程医疗前景广阔，但这些网站还没准备好成为主流。”"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "The American Telemedicine Association and other organizations have started accreditation programs to identify top-quality telemedicine sites.", "zh": "美国远程医疗协会和其他组织已经启动了认证项目，以甄别高质量的远程医疗网站。"},
+          {"en": "The American Medical Association this month approved new ethical guidelines for telemedicine, calling for participating doctors to recognize the limitations of such services and ensure that they have sufficient information to make clinical recommendations.", "zh": "美国医学会本月通过了针对远程医疗的新的伦理准则，呼吁参与的医生认识到这类服务的局限性，并确保自己掌握足够的信息来作出临床建议。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Who pays for the services?", "zh": "这些服务由谁来付费？"},
+          {"en": "While employers and health plans have been eager to cover virtual urgent-care visits, insurers have been far less willing to pay for telemedicine when doctors use phone, email or video to consult with existing patients about continuing issues.", "zh": "尽管雇主和健康保险计划一直乐于覆盖虚拟紧急护理就诊，但当医生通过电话、电子邮件或视频与现有患者就持续存在的问题进行咨询时，保险公司付费的意愿就低得多。"},
+          {"en": "\"It's very hard to get paid unless you physically see the patient,\" says Peter Rasmussen, medical director of distance health at the Cleveland Clinic.", "zh": "克利夫兰诊所远程健康医疗主任彼得·拉斯穆森说：“除非你亲自见到患者，否则很难拿到报酬。”"},
+          {"en": "Some 32 states have passed \"parity\" laws requiring private insurers to reimburse doctors for services delivered remotely if the same service would be covered in person, though not necessarily at the same rate or frequency.", "zh": "大约 32 个州已通过“等同”法律，规定如果同样的服务当面提供也在承保范围内，私人保险公司就必须对医生远程提供的服务予以报销，不过报销的费率和频率不一定相同。"},
+          {"en": "Medicare lags further behind.", "zh": "联邦医疗保险则更加滞后。"},
+          {"en": "The federal health plan for the elderly covers a small number of telemedicine services-only for beneficiaries in rural areas and only when the services are received in a hospital, doctor's office or clinic.", "zh": "这项面向老年人的联邦医疗保险计划只覆盖少数几项远程医疗服务——而且仅限农村地区的受益人，且只有在医院、医生诊室或诊所接受这些服务时才予以覆盖。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "Bills to expand Medicare coverage of telemedicine have bipartisan support in Congress.", "zh": "扩大联邦医疗保险对远程医疗覆盖范围的多个议案在国会获得了两党支持。"},
+          {"en": "Opponents worry that such expansion would be costly for taxpayers, but advocates say it would save money in the long run.", "zh": "反对者担心这种扩大会让纳税人付出高昂代价，但支持者说，从长远看这会省钱。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "Experts say more hospitals are likely to invest in telemedicine systems as they move away from fee-for-service payments and into managed-care-type contracts that give them a set fee to provide care for patients and allow them to keep any savings they achieve.", "zh": "专家说，随着医院摆脱按服务付费的模式、转向管理式医疗类合同——这类合同给医院一笔固定费用，用于为患者提供医疗服务，并允许它们保留所节省下来的费用——可能会有更多医院投资于远程医疗系统。"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Is the state-by-state regulatory system outdated?", "zh": "各州分别监管的体系是否已经过时？"},
+          {"en": "Historically, regulation of medicine has been left to individual states.", "zh": "从历史上看，医疗监管一直交由各州负责。"},
+          {"en": "But some industry members contend that having 50 different sets of rules, licensing fees and even definitions of \"medical practice \"makes less sense in the era of telemedicine and is hampering its growth.", "zh": "但一些业内人士认为，在远程医疗时代，存在 50 套不同的规则、执照费标准乃至对“医疗执业”的不同定义，已经不那么合理，而且正在阻碍远程医疗的发展。"},
+          {"en": "Currently, doctors must have a valid license in the state where the patient is located to provide medical care, which means virtual-visit companies can match users only with locally licensed clinicians.", "zh": "目前，医生必须在患者所在州持有有效执照才能提供医疗服务，这意味着虚拟问诊公司只能把用户与在当地持有执照的临床医生匹配起来。"},
+          {"en": "It also causes administrative hassles for world-class medical centers that attract patients from across the country.", "zh": "这也给吸引全美各地患者的世界一流医疗中心带来了行政上的麻烦。"},
+          {"en": "At the Mayo Clinic, doctors who treat out-of-state patients can follow up with them via phone, email or web chats when they return home, but they can only discuss the conditions they treated in person.", "zh": "在梅奥诊所，为外州患者诊治的医生可以在患者回家后通过电话、电子邮件或网络聊天进行随访，但只能讨论他们当面治疗过的病症。"},
+          {"en": "\"If the patient wants to talk about a new problem, the doctor has to be licensed in that state to discuss it.", "zh": "“如果患者想谈一个新问题，医生必须在该州持有执照才能讨论。"},
+          {"en": "If not, the patient should talk to his primary-care physician about it,\" says Steve Ommen, who runs Mayo's Connected Care program.", "zh": "否则，患者应该就此事去和他的初级保健医生谈，”负责梅奥 Connected Care 项目的史蒂夫·奥门说。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "To date, 17 states have joined a compact that will allow a doctor licensed in one member state to quickly obtain a license in another.", "zh": "迄今为止，已有 17 个州加入了一项协定，该协定将允许在某一成员州取得执照的医生快速获得另一州的执照。"},
+          {"en": "While welcoming the move, some telemedicine advocates would prefer states to automatically honor one another's licenses, as they do with drivers' licenses.", "zh": "一些远程医疗倡导者虽然欢迎这一举措，但更希望各州自动承认彼此的执照，就像承认驾照那样。"},
+          {"en": "But states aren't likely to surrender control of medical practice, and most are considering new regulations.", "zh": "但各州不太可能放弃对医疗执业的管控，而且大多数州都在考虑出台新规。"},
+          {"en": "This year, more than 200 telemedicine-related bills have been introduced in 42 states, many regarding what services Medicaid will cover and whether payers should reimburse for remote patient monitoring.", "zh": "今年，42 个州已提出 200 多项与远程医疗相关的议案，其中许多涉及医疗补助计划将覆盖哪些服务，以及支付方是否应为远程患者监测付费。"},
+          {"en": "\"A lot of states are still trying to define telemedicine,\" says Lisa Robbin, chief advocacy officer for the Federation of State Medical Boards.", "zh": "州医学委员会联合会首席倡导官莉萨·罗宾说：“许多州仍在试图界定远程医疗。”"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Danielle Steel, the 71-year-old romance novelist is notoriously productive, having published 179 books at a rate of up to seven a year.", "zh": "丹妮尔·斯蒂尔这位 71 岁的言情小说家以高产闻名，已出版 179 本书，速度最快时一年能出七本。"},
+          {"en": "But a passing reference in a recent profile by Glamour magazine to her 20-hour workdays prompted an outpouring of admiration.", "zh": "但《魅力》杂志最近一篇人物特写中顺带提到她每天工作 20 小时，引发了一片赞叹之声。"}
+        ]},
+        {"sentences": [
+          {"en": "Steel has given that 20-hour figure when describing her \"exhausting\" process in the past: \"I start the book and don't leave my desk until the first draft is finished.\"", "zh": "斯蒂尔过去在描述自己那套“累人”的流程时，曾给出过每天工作 20 小时这个数字：“我一开始写书就不离开书桌，直到初稿完成。”"},
+          {"en": "She goes from bed, to desk, to bath, to bed, avoiding all contact aside from phone calls with her nine children.", "zh": "她的活动路线就是从床到书桌，再到浴室，再回到床上，除了和九个孩子通电话，不与任何人接触。"},
+          {"en": "\"I don't comb my hair for weeks,\" she says.", "zh": "“我好几周都不梳头，”她说。"},
+          {"en": "Meals are brought to her desk, where she types until her fingers swell and her nails bleed.", "zh": "饭菜送到她桌上，她就在那儿一直打字，直到手指肿胀、指甲出血。"},
+          {"en": "The business news website Quartz held Steel up as an inspiration, writing that if only we all followed her \"actually extremely liberating\" example of industrious sleeplessness, we would be quick to see results.", "zh": "商业新闻网站 Quartz 把斯蒂尔奉为励志榜样，写道：只要我们大家都效仿她那“其实极具解放意义”的勤奋不眠的范例，很快就能看到成效。"}
+        ]},
+        {"sentences": [
+          {"en": "Well, indeed.", "zh": "嗯，确实如此。"},
+          {"en": "With research results showing the cumulative effects of sleep loss and its impact on productivity, doubt has been voiced about the accuracy of Steel's self-assessment.", "zh": "研究结果显示，睡眠不足具有累积效应，并会影响工作效率，因此有人对斯蒂尔自我评估的准确性提出了质疑。"},
+          {"en": "Her output may be undeniable, but sceptics have suggested that she is guilty of erasing the role of ghostwriters at worst, gross exaggeration at best.", "zh": "她的作品产量或许无可否认，但持怀疑态度的人认为，往坏里说，她抹杀了代笔者的作用；往好里说，她也严重夸大了事实。"}
+        ]},
+        {"sentences": [
+          {"en": "Steel says working 20 hours a day is \"pretty brutal physically.\"", "zh": "斯蒂尔说，每天工作 20 小时“在体力上相当残酷”。"},
+          {"en": "But is it even possible?", "zh": "但这真的可能吗？"},
+          {"en": "\"No,\" says Maryanne Taylor of the Sleep Works.", "zh": "“不可能，”Sleep Works 的玛丽安·泰勒说。"},
+          {"en": "While you could work that long, the impact on productivity would make it hardly worthwhile.", "zh": "虽然你或许能工作那么长时间，但这对工作效率的影响会使这么做几乎不值得。"},
+          {"en": "If Steel was routinely sleeping for four hours a night, she would be drastically underestimating the negative impact, says Alison Gardiner, founder of the sleep improvement programme Sleepstation.", "zh": "睡眠改善项目 Sleepstation 的创始人艾莉森·加德纳说，如果斯蒂尔经常每晚只睡四小时，那她就是严重低估了负面影响。"},
+          {"en": "\"It's akin to being drunk.\"", "zh": "“这跟喝醉了差不多。”"}
+        ]},
+        {"sentences": [
+          {"en": "It's possible that Steel is exaggerating the demands of her schedule.", "zh": "有可能斯蒂尔夸大了自己日程的紧张程度。"},
+          {"en": "Self-imposed sleeplessness has \"become a bit of a status symbol\", says Taylor, a misguided measure to prove how powerful and productive you are.", "zh": "泰勒说，自我强加的睡眠不足“已经有点像一种身份象征”，这是一种被误导的做法，用来证明你多么有权势、多么高效。"},
+          {"en": "Margaret Thatcher was also said to get by on four hours a night, while the 130-hour work weeks endured by tech heads has been held up as key to their success.", "zh": "据说玛格丽特·撒切尔也是每晚只睡四小时就应付过来了，而科技公司老板们每周工作 130 小时的经历，则一直被奉为他们成功的关键。"}
+        ]},
+        {"sentences": [
+          {"en": "That is starting to change with increased awareness of the importance of sleep for mental health.", "zh": "随着人们越来越意识到睡眠对心理健康的重要性，这种情况正开始改变。"},
+          {"en": "\"People are starting to realise that sleep should not be something that you fit in between everything else,\" says Taylor.", "zh": "“人们开始意识到，睡眠不该是你在其他所有事情之间挤时间安排的东西，”泰勒说。"}
+        ]},
+        {"sentences": [
+          {"en": "But it is possible-if statistically extremely unlikely-that Steel could be born a \"short sleeper\" with an unusual body clock, says sleep expert Dr. Sophie Bostock.", "zh": "但睡眠专家索菲·博斯托克博士说，斯蒂尔也有可能是天生的“短睡眠者”，生物钟异于常人——尽管从统计上看这极不可能。"},
+          {"en": "\"It's probably present in fewer than 1 % of the population.\"", "zh": "“这种情况可能存在于不到 1% 的人群中。”"}
+        ]},
+        {"sentences": [
+          {"en": "Even if Steel does happen to be among that tiny minority, says Bostock, it's \"pretty irresponsible\" to suggest that 20-hour days are simply a question of discipline for the rest of us.", "zh": "博斯托克说，即便斯蒂尔恰好属于那极少数人，但若认为对我们其他人来说，每天工作 20 小时只是个自律问题，那就“相当不负责任”了。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Organic agriculture is a relatively untapped resource for feeding the Earth's population, especially in the face of climate change and other global challenges.", "zh": "有机农业是养活地球人口的一项相对尚未被充分利用的资源，在面临气候变化和其他全球性挑战时尤其如此。"},
+          {"en": "That's the conclusion I reached in reviewing 40 years of science comparing the long-term prospects of organic and conventional farming.", "zh": "这是我在梳理 40 年科学研究后得出的结论，这些研究比较了有机农业和常规农业的长期前景。"},
+          {"en": "The review study, \"Organic Agriculture in the 21 st Century,\" is featured as the cover story for the February issue of the journal Nature Plants.", "zh": "这项综述性研究《21 世纪的有机农业》成为《自然·植物》杂志 2 月刊的封面文章。"},
+          {"en": "It is the first to compare organic and conventional agriculture across the main goals of sustainability identified by the National Academy of Sciences: productivity, economics and environment.", "zh": "它是首个按照美国国家科学院确定的可持续发展主要目标——生产力、经济与环境——来比较有机农业和常规农业的研究。"}
+        ]},
+        {"sentences": [
+          {"en": "Critics have long argued that organic agriculture is inefficient, requiring more land to yield the same amount of food.", "zh": "批评者长期以来一直认为有机农业效率低下，要产出同样数量的粮食需要更多土地。"},
+          {"en": "It's true that organic farming produces lower yields, averaging 10 to 20 percent less than conventional.", "zh": "有机农业的产量确实较低，平均比常规农业低 10% 到 20%。"},
+          {"en": "Advocates contend that the environmental advantages of organic agriculture far outweigh the lower yields, and that increasing research and breeding resources for organic systems would reduce the yield gap.", "zh": "支持者则主张，有机农业的环境优势远远超过产量较低这一劣势，而且为有机体系增加科研和育种资源将能缩小产量差距。"},
+          {"en": "Sometimes excluded from these arguments is the fact that we already produce enough food to more than feed the world's 7.4 billion people but do not provide adequate access to all individuals.", "zh": "这些争论有时忽略了这样一个事实：我们生产的粮食已经足以养活全世界 74 亿多人口而有余，却没有让所有人都能充分获得这些食物。"}
+        ]},
+        {"sentences": [
+          {"en": "In some cases, organic yields can be higher than conventional.", "zh": "在某些情况下，有机农业的产量可能高于常规农业。"},
+          {"en": "For example, in severe drought conditions, which are expected to increase with climate change in many areas, organic farms can produce as good, if not better, yields because of the higher water-holding capacity of organically farmed soils.", "zh": "例如，在严重干旱的条件下（预计许多地区会因气候变化而出现更多此类情况），由于有机耕作土壤的持水能力更强，有机农场的产量即使不算更高，也能与常规农场相当。"},
+          {"en": "What science does tell us is that mainstream conventional farming systems have provided growing supplies of food and other products but often at the expense of other sustainability goals.", "zh": "科学确实告诉我们的是，主流的常规农业体系提供了不断增长的粮食和其他产品供应，但往往是以牺牲其他可持续发展目标为代价的。"},
+          {"en": "Conventional agriculture may produce more food, but it often comes at a cost to the environment.", "zh": "常规农业可能生产出更多粮食，但往往以损害环境为代价。"},
+          {"en": "Biodiversity loss, environmental degradation, and severe impacts on ecosystem services have not only accompanied conventional farming systems but have often extended well beyond their field boundaries.", "zh": "生物多样性丧失、环境退化以及对生态系统服务的严重影响，不仅伴随着常规农业体系出现，而且往往远远超出农田边界。"},
+          {"en": "With organic agriculture, environmental costs tend to be lower and the benefits greater.", "zh": "采用有机农业，环境成本往往更低，收益则更大。"},
+          {"en": "Overall, organic farms tend to store more soil carbon, have better soil quality and reduce soil erosion compared to their conventional counterparts.", "zh": "总体而言，与常规农场相比，有机农场往往储存更多的土壤碳、土壤质量更好，并能减少水土流失。"},
+          {"en": "Organic agriculture also creates less soil and water pollution and lower greenhouse gas emissions.", "zh": "有机农业造成的水土污染也更少，温室气体排放也更低。"},
+          {"en": "And it's more energy-efficient because it doesn't rely on synthetic fertilizers or pesticides.", "zh": "而且它更节能，因为它不依赖合成化肥或农药。"}
+        ]},
+        {"sentences": [
+          {"en": "Organic agriculture is also associated with greater biodiversity of plants, animals, insects and microorganisms as well as genetic diversity.", "zh": "有机农业还与更丰富的植物、动物、昆虫和微生物多样性以及遗传多样性相关联。"},
+          {"en": "Biodiversity increases the services that nature provides and improves the ability of farming systems to adapt to changing conditions.", "zh": "生物多样性增强了自然界提供的服务，并提高了农业体系适应不断变化的条件的能力。"}
+        ]},
+        {"sentences": [
+          {"en": "Despite lower yields, organic agriculture is more profitable for farmers because consumers are willing to pay more.", "zh": "尽管产量较低，有机农业对农民来说利润更高，因为消费者愿意支付更高的价格。"},
+          {"en": "Higher prices, called price premiums, can be justified as a way to compensate farmers for providing ecosystem services and avoiding environmental damage or external costs.", "zh": "这种更高的价格被称为价格溢价，可以看作是对农民提供生态系统服务、避免环境损害或外部成本的一种补偿，因而是合理的。"}
+        ]}
+      ]
+    }
+  ]
+}

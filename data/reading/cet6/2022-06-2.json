@@ -1,0 +1,151 @@
+{
+  "id": "cet6-2022-06-2",
+  "title": "2022年6月 六级真题 第2套",
+  "category": "CET-6",
+  "date": "2022-06",
+  "source": "2022年6月六级真题(第2套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Saving Our Planet",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "In the long view, the human relationship with forests has been one of brutal destruction, but even it carries elements of slow hope.", "zh": "从长远来看，人类与森林的关系一直是一种残酷的破坏关系，但即便是这种关系也带有缓慢希望的成分。"},
+          {"en": "In the Middle Ages, there was no shortage of timber in most parts of the world, and few saw cutting down forests as a problem.", "zh": "在中世纪，世界上大部分地区都不缺木材，很少有人把砍伐森林视为问题。"},
+          {"en": "Yet in 1548 the people of Venice estimated that an important timber supply would last only 30 years at their current rate of usage—but different forest management would make it possible to meet the demand for many centuries to come.", "zh": "然而在 1548 年，威尼斯人估计，按他们当时的使用速度，一处重要的木材供应地只能再维持 30 年——但若换一种森林管理方式，就有可能满足未来许多个世纪的需求。"},
+          {"en": "The idea of preserving resources came out of a concern for the future: a fear of using up resources faster than they could be replenished (补充).", "zh": "保护资源的想法源于对未来的担忧：担心资源消耗的速度快于其补充的速度。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Economic interests were at the core of this understanding of trees and forests.", "zh": "在这种对树木和森林的理解中，经济利益处于核心位置。"},
+          {"en": "It would take more than three centuries before scientists began to understand that timber production is not the only, and possibly not the most important, function of forests.", "zh": "又过了三个多世纪，科学家才开始认识到，木材生产并不是森林唯一的功能，而且很可能也不是最重要的功能。"},
+          {"en": "The late 19th and early 20th century saw an increasing recognition that forests serve as habitats for countless animal and plant species that all rely on each other.", "zh": "19 世纪末和 20 世纪初，人们日益认识到，森林是无数相互依存的动植物物种的栖息地。"},
+          {"en": "They take over protective functions against soil erosion and landslides (塌方); they make a significant contribution to the water balance as they prevent surface runoff; they filter dirt particles, greenhouse gases and radioactive substances from the air; they produce oxygen; they provide spaces for recreation and they preserve historic and prehistoric remains.", "zh": "森林发挥着防止土壤侵蚀和塌方的保护作用；森林能阻止地表径流，因而对水平衡有重要贡献；森林能过滤空气中的尘埃颗粒、温室气体和放射性物质；森林能产生氧气；森林能提供休闲空间，还能保存历史和史前遗迹。"},
+          {"en": "As a result, forests around the world have been set aside as parks or wilderness areas.", "zh": "因此，世界各地的森林被划为公园或荒野保护区。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Recent years have seen a big change in our view of forests.", "zh": "近年来，我们对森林的看法发生了很大变化。"},
+          {"en": "Peter Wohlleben's book The Hidden Life o f Trees (2015), an international bestseller, suggests that trees can warn each other of danger through a “wood wide web “ of roots and fungi (真菌).They support each other through sharing of nutrients and information, and they even keep ancient stumps alive by feeding them solutions of sugars.", "zh": "彼得·沃雷本的《树木的隐秘生活》（2015）是一本国际畅销书，书中提出，树木可以通过由根和真菌构成的“林中互联网”相互预警危险。它们通过分享养分和信息相互扶持，甚至用糖溶液喂养古老的树桩，使其继续存活。"},
+          {"en": "Such insights have made us aware of deep ecological relationships between humans and the more-than-human world.", "zh": "这些见解让我们意识到人类与人类之外的世界之间存在着深刻的生态联系。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Awareness of ecologies is a recent phenomenon.", "zh": "对生态的认识是晚近才出现的现象。"},
+          {"en": "It was not until the 1940s that the concept of the “environment “ embracing all living and nonliving things developed.", "zh": "直到 20 世纪 40 年代，涵盖一切生物和非生物的“环境”这一概念才发展起来。"},
+          {"en": "In the 1970s, the term “environment\" gained currency, becoming widely adopted in the English and Romance languages, and as “Umwelt” (“surrounding world”) in German.", "zh": "20 世纪 70 年代，“environment”一词开始流行，被英语和罗曼语族各语言广泛采用，德语中则用“Umwelt”（“周围世界”）。"},
+          {"en": "The emergence of the idea led to the rise of environmental agencies, regulations and environmental studies, and to environmental science as new, integrated academic disciplines.", "zh": "这一观念的出现推动了环保机构、环保法规和环境研究的发展，也推动了环境科学成为新的综合性学科。"},
+          {"en": "It was in 1956 that the very first bachelor of science in environmental studies was awarded, at the State University of New York College of Forestry at Syracuse.", "zh": "正是在 1956 年，纽约州立大学锡拉丘兹林业学院授予了第一个环境研究理学学士学位。"},
+          {"en": "Since the 1970s—with the rise of “environmentalism\"- environmental studies programmes have sprung up at hundreds of universities.", "zh": "自 20 世纪 70 年代以来，随着“环保主义”的兴起，环境研究项目在数百所大学里纷纷设立。"},
+          {"en": "There is (slow) hope in the fact that scholars from many different disciplines have adopted the term “environment\" over the past decades.", "zh": "（缓慢的）希望在于，过去几十年来，许多不同学科的学者都采用了“环境”这一术语。"},
+          {"en": "They are exploring intricate connections within and between complex ecologies, as well as the impact that human environment-making (through techno-industrial, economic and other manipulative developments) has had on the biosphere.", "zh": "他们正在探索复杂生态系统内部及彼此之间的错综联系，也在探索人类的环境营造（通过技术工业、经济及其他操控性发展）对生物圈造成的影响。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "The rise of the idea of the environment and a scholarly understanding of ecological processes has influenced new technologies and also politics.", "zh": "环境观念的兴起和学界对生态过程的理解，影响了新技术，也影响了政治。"},
+          {"en": "We have come to ask questions about vulnerability and risk, world ecologies, and the relationship between nature and power.", "zh": "我们开始追问脆弱性与风险、世界生态以及自然与权力之间关系的问题。"},
+          {"en": "The search for an adequate response to climate change occupies centre stage in international diplomacy.", "zh": "寻求应对气候变化的恰当对策在国际外交中占据核心位置。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Social and environmental activists, scientists and indigenous groups have called the Paris Agreement of the United Nations Climate Change Conference in December 2015 insufficient, weak, or compromised.", "zh": "社会与环境活动人士、科学家和原住民团体称，2015 年 12 月联合国气候变化大会达成的《巴黎协定》力度不足、软弱无力或已作出妥协。"},
+          {"en": "To some extent, they are right: climate change has already destroyed tens of thousands of livelihoods, and the situation will worsen in the near future for millions of mostly poorer people, who will join the ranks of those who have already been displaced by climate change and extreme weather events.", "zh": "在某种程度上，他们说得对：气候变化已经毁掉了数万人的生计，而且在不久的将来，情况还会对数百万人——大多是较贫困的人——更加不利，他们将加入那些已经因气候变化和极端天气事件而流离失所者的行列。"},
+          {"en": "But the Paris Conference nevertheless marked a historic step toward the recognition of the need for action on climate change, the cutting of carbon emissions, and world cooperation.", "zh": "但巴黎会议仍然标志着历史性的一步：人们认识到需要就气候变化采取行动、削减碳排放并开展国际合作。"},
+          {"en": "There were 195 nations that came to the table in Paris and agreed to limits on emissions.", "zh": "有 195 个国家在巴黎坐到谈判桌前，同意限制排放。"},
+          {"en": "Historically, nothing comparable had happened prior to this.", "zh": "从历史上看，此前从未有过可与之相比的事情。"},
+          {"en": "Before the 20th century, a handful of scientists had been interested in the theoretical relationship between greenhouse gases and climate change, but only the empirical evidence accumulated since the late 20th century established a clear connection between the burning of fossil fuels and a vastly accelerated rise in global temperatures.", "zh": "20 世纪之前，曾有少数科学家对温室气体与气候变化之间的理论关系感兴趣，但只有 20 世纪末以来积累的实证证据，才确立了化石燃料燃烧与全球气温急剧上升之间的明确联系。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "The current crisis is not the first that humans have encountered, and a look at the struggles with pollution in recent history reveals transformations that once seemed unimaginable.", "zh": "当前的危机并非人类遭遇的第一场危机，而回顾近代历史上的污染治理历程，会发现一些曾经看似难以想象的转变。"},
+          {"en": "The \"London fog\" that came to define the capital through British novels and thrillers is in reality smog or smoke, a legacy of industrialisation.", "zh": "那个通过英国小说和惊悚作品塑造了首都形象的“伦敦雾”，实际上是雾霾或烟尘，是工业化的遗留物。"},
+          {"en": "After a century of ignorance, London was hit by the Great Smog of December 1952—the worst air-pollution event in the history of the United Kingdom which caused the deaths of approximately 12,000 people.", "zh": "在忽视这一问题一个世纪之后，伦敦遭遇了 1952 年 12 月的“大烟雾”——这是英国历史上最严重的空气污染事件，造成约 1.2 万人死亡。"},
+          {"en": "Shortly thereafter, public initiatives and political campaigns led to strict regulations and new laws, including the Clean Air Act (1956).", "zh": "此后不久，公众倡议和政治运动促成了严格的监管和新法律，包括《清洁空气法》（1956）。"},
+          {"en": "Today, London has effectively reduced traffic emissions through the introduction of a Congestion Charge Zone in 2003, and an Ultra Low Emission Zone in 2019.", "zh": "如今，伦敦通过 2003 年设立拥堵收费区和 2019 年设立超低排放区，有效减少了交通排放。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Scientific evidence that we are living in an era of climate change, resource exhaustion and potential ecological disaster is overwhelming.", "zh": "我们正生活在一个气候变化、资源枯竭和潜在生态灾难的时代，这方面的科学证据铺天盖地。"},
+          {"en": "How do we motivate a public exhausted by never-ending scenarios of doom and disaster, when the challenges seem so huge and so impossible to solve?", "zh": "当挑战看起来如此巨大、如此无解时，我们该如何激励一个已被无休止的末日与灾难情景弄得疲惫不堪的公众呢？"},
+          {"en": "Statistics about extinction and the gloom of decline will not in themselves get us out of our often self-created ecological traps: instead, they are more likely to result in paralysis and inaction.", "zh": "关于物种灭绝和衰落阴霾的统计数据本身并不能让我们摆脱那些往往由我们自己造成的生态陷阱：相反，它们更可能造成瘫痪和不作为。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "We need stories and histories of change and transformation: ecological stories that make us confront the fact that human power is potentially destructive, and that the survival of our species on this planet depends on the preservation of soil and water, and the habitats and ecological systems.", "zh": "我们需要关于变化与转变的故事和历史：生态故事能让我们正视这样的事实——人类的力量具有潜在的破坏性，而我们这一物种在这个星球上的存续取决于对土壤和水、对栖息地和生态系统的保护。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "It is time that we showed successes and accelerations in ecological awareness, action and restoration: stories that include past successes and future visions about the rise of urban gardening and of renaturalised riverscapes, of successful protests against polluted air and water, of the rise of regional markets and slow food, and the planting of trees around the globe, of initiatives and enterprises that work towards ecological restoration.", "zh": "现在正是展示生态意识、生态行动和生态修复方面的成功与加速进展的时候：这些故事包括过去的成功，也包括对未来的设想——城市园艺和河流景观再自然化的兴起，对空气和水污染的成功抗议，区域性市场和慢食运动的兴起，全球各地的植树造林，以及致力于生态修复的倡议和企业。"},
+          {"en": "The reality of ecological curses seems far greater than the power of the hopes left at the bottom of Pandora's box.", "zh": "生态诅咒的现实似乎远远大于留在潘多拉盒子底部的那些希望的力量。"},
+          {"en": "But if we believe that nothing can be changed, then we are giving up our opportunity to act.", "zh": "但如果我们相信什么都改变不了，那我们就放弃了行动的机会。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Today's saving powers will not come from a deus ex machina (解围之 4中).In an ever-more complex and synthetic world, our saving powers won't come from a single source, and certainly not from a too-big-to-fail approach or from those who have been drawn into the whirlpool of our age of speed.", "zh": "今天的拯救力量不会来自解围之神。在一个愈发复杂、愈发人工合成的世界里，我们的拯救力量不会来自单一来源，当然也不会来自“大到不能倒”的做法，或来自那些被卷入我们这个速度时代旋涡的人。"},
+          {"en": "Hope can work as a wakeup call.", "zh": "希望可以起到警醒的作用。"},
+          {"en": "It acknowledges setbacks.", "zh": "它承认挫折。"},
+          {"en": "The concept of slow hope suggests that we can't expect things to change overnight.", "zh": "缓慢希望这一概念意味着，我们不能指望事情一夜之间发生变化。"},
+          {"en": "If the ever-faster exhaustion of natural resources (in ecological terms) and the “shrinking of the present” (in social terms) are urgent problems of humans, then cutting down on exhaustive practices and working towards a \"stretching of the present\" will be ways to move forward.", "zh": "如果自然资源的日益加速耗竭（从生态角度说）和“当下的收缩”（从社会角度说）是人类亟待解决的问题，那么减少竭泽而渔的做法、努力实现“当下的延展”，将是前进之道。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Since American idol star Taryn Southern started composing music with AI in 2017, musicians all over the world have begun wondering about the implications of AI and modern technology where music production is concerned.", "zh": "自从《美国偶像》明星塔琳·萨瑟恩 2017 年开始用 AI 作曲以来，世界各地的音乐人便开始思考：就音乐制作而言，AI 和现代技术究竟意味着什么。"},
+          {"en": "Using AI in the creation of music is perceived by some as a helpful tool and by others as almost “the beginning of the end”.", "zh": "在音乐创作中使用 AI，有人视之为有用的工具，也有人视之为近乎“末日的开端”。"},
+          {"en": "In Taryn's case, AI software enabled her to communicate melodies and chords that she didn't know how to put together herself.", "zh": "就塔琳而言，AI 软件让她能够把自己不知道怎么组合的旋律和和弦表达出来。"},
+          {"en": "The end product was therefore a collaborative effort, rather than a piece entirely produced by technology.", "zh": "因此，最终的作品是合作的结果，而不是完全由技术生成的一首曲子。"},
+          {"en": "Taryn's story has a distinctly positive feel that highlights the advantages of using AI in music production.", "zh": "塔琳的经历带有明显的正面色彩，凸显了在音乐制作中使用 AI 的优势。"},
+          {"en": "It can serve as a source of inspiration, and as an ideal jumping-off point should a musician be hit with writer's block (文思枯竭).", "zh": "它可以成为灵感的来源，也可以在音乐人文思枯竭时成为理想的起点。"}
+        ]},
+        {"sentences": [
+          {"en": "Contrary to seeing AI as a tool, some musicians consider it to be hugely detrimental to the music scene.", "zh": "与把 AI 当作工具的看法相反，一些音乐人认为它对音乐界极为有害。"},
+          {"en": "At the moment, because such technology is still so young, the music it's producing is not necessarily what we want to hear.", "zh": "目前，由于这类技术还很年轻，它产出的音乐未必是我们想听的。"},
+          {"en": "In short, it's not of great quality.", "zh": "简而言之，其质量并不高。"},
+          {"en": "Those who have produced their own music, or even fans of authentic, artistic music, will also argue that a computer could never emulate the work (and human touch) of a true musician.", "zh": "那些自己制作过音乐的人，甚至真正有艺术性的音乐的乐迷，也会认为计算机永远无法模仿真正音乐人的作品（以及其中的人情味）。"},
+          {"en": "Music has been an integral part of the story of humans for ages; in fact, the first known piece of music is believed to be around 3,400 years old.", "zh": "长久以来，音乐一直是人类历史不可或缺的一部分；事实上，已知最早的乐曲据信已有约 3400 年的历史。"},
+          {"en": "Songs have long been used as a means of communicating messages and folk stories, covering everything from societal ethics to world history.", "zh": "长期以来，歌曲一直被用作传递信息和民间故事的手段，内容涵盖从社会伦理到世界历史的方方面面。"},
+          {"en": "Since many people see music as such an inherently human expression, it is often considered as too precious to impart to technology.", "zh": "由于许多人认为音乐本质上是一种属于人类的表达，它常常被视为太过珍贵，不宜交给技术。"},
+          {"en": "The thought of a computer generating a “random “ piece of music that hasn't been painstakingly created by an artist is almost seen as sacrilegious (亵渎神圣的).", "zh": "一想到计算机生成一首并非由艺术家苦心创作的“随机”乐曲，这种念头几乎就被视为亵渎神圣。"}
+        ]},
+        {"sentences": [
+          {"en": "Regardless of which side of the argument you fall on, it seems likely that the use of AI in music production will only become more frequent.", "zh": "无论你站在争论的哪一边，AI 在音乐制作中的使用似乎都只会越来越频繁。"},
+          {"en": "Our modern world is preoccupied with technological advancements.", "zh": "我们所在的现代世界满脑子都是技术进步。"},
+          {"en": "Instead of shying away from the idea of this bleak future, the best approach to take is one of optimism and curiosity.", "zh": "与其回避对这种黯淡未来的设想，最好的态度是乐观和好奇。"},
+          {"en": "While there are always bound to be stubborn old-school musicians who refuse to use tech, music producers should consider AI as something to be embraced.", "zh": "虽然总会有固执的老派音乐人拒绝使用技术，但音乐制作人应该把 AI 视为值得接纳的东西。"},
+          {"en": "AI music software is still very much in its infancy, but with more investors interested in the development and outcomes of such technology, and considering the rapid growth rate of other tech advances in recent years, it's only a matter of time before AI-produced music is seen as the new norm.", "zh": "AI 音乐软件仍处于起步阶段，但随着越来越多投资者对这类技术的发展和成果产生兴趣，再考虑到近年来其他技术进步的增长速度，AI 创作的音乐被视为新常态只是时间问题。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "A few weeks ago, a well-meaning professor tried to explain the physiological process behind viruses and the human body in a tweet and was immediately criticized for a mistake in his information.", "zh": "几周前，一位好心的教授在一条推文中试图解释病毒与人体的生理过程，却因所给信息中有一处错误而立刻遭到批评。"},
+          {"en": "He then issued an apology and deleted his erroneous tweet.", "zh": "随后他道了歉，并删除了那条错误的推文。"},
+          {"en": "Communicating science beyond the academic bubble is necessary to augmenting public understanding of health and environmental issues and helping individuals make well-informed personal decisions.", "zh": "在学术圈之外传播科学，对于增进公众对健康和环境问题的理解、帮助个人做出有充分依据的个人决策是必要的。"}
+        ]},
+        {"sentences": [
+          {"en": "However, scientists who engage in science communication must acknowledge that even in their area, their expertise is deep but narrow.", "zh": "然而，从事科学传播的科学家必须承认，即便在自己所在的领域，他们的专业知识虽然精深，却很狭窄。"},
+          {"en": "They need to recognize the constraints in their own knowledge.", "zh": "他们需要认识到自身知识的局限。"},
+          {"en": "That is not to suggest that they only write or present on their own research, but rather, that they consult with an expert if the topic is outside of their discipline.", "zh": "这并不是说他们只能就自己的研究写作或演讲，而是说，如果话题超出了自己的学科范围，就要向相关专家请教。"},
+          {"en": "Fact-checking with a scientist who works in the specialty will prevent the unintentional spread of misinformation, and the process of doing so may yield tiny pieces of interesting new information that can be incorporated.", "zh": "与从事该专业的科学家一起核查事实，可以防止无意中传播错误信息，而且这一过程还可能产生一些有趣的新信息，可以补充进去。"}
+        ]},
+        {"sentences": [
+          {"en": "Some have argued that the public is not educated enough to understand scientific information, especially for any complex phenomena, but this is absurd.", "zh": "有人认为，公众受教育程度不够，无法理解科学信息，尤其是面对任何复杂现象时，但这种说法很荒谬。"},
+          {"en": "Science instruction can be found at all levels of public education with most secondary schools offering classes on biology, physics, and chemistry.", "zh": "公立教育的各个阶段都有科学课程，大多数中学都开设生物、物理和化学课。"},
+          {"en": "If anything, social media has shown that the public craves knowledge based on a solid scientific foundation.", "zh": "恰恰相反，社交媒体表明，公众渴望建立在坚实科学基础上的知识。"},
+          {"en": "Even the public discourse that follows most scientific articles shows that online readers can understand even the most baffling of scientific principles.", "zh": "就连大多数科学文章下面的公众讨论也表明，网络读者甚至能理解最令人费解的科学原理。"}
+        ]},
+        {"sentences": [
+          {"en": "It is equally imperative to emphasize that being an expert on a topic does not automatically make a scholar qualified to communicate it to a nonscientific audience.", "zh": "同样必须强调的是，成为某个话题的专家，并不自动意味着这位学者就有资格向非科学受众传播这一话题。"},
+          {"en": "A number of scientists recently have been offering public-aimed explanations of scientific phenomena.", "zh": "最近，不少科学家面向公众解释科学现象。"},
+          {"en": "Even though they have appropriate credentials, they often do very little in the way of explaining.", "zh": "尽管他们拥有相应的资历，但在解释方面往往做得很少。"},
+          {"en": "One biologist shared an intricate analogy involving a library, books, paper, a recipe, ingredients, and a cake to explain the process behind vaccines.", "zh": "一位生物学家为了解释疫苗背后的过程，分享了一个复杂的类比，涉及图书馆、书、纸、食谱、原料和蛋糕。"},
+          {"en": "Any explanation that requires a written key to keep track of what each item represents is not a clear example for public consumption.", "zh": "任何需要一份书面对照表才能弄清每个事物代表什么的解释，都不是面向公众的清晰范例。"}
+        ]},
+        {"sentences": [
+          {"en": "Science communication is a science in and of itself.", "zh": "科学传播本身就是一门科学。"},
+          {"en": "It requires rigorous training and instruction.", "zh": "它需要严格的训练和指导。"},
+          {"en": "A scientist should take communication courses that can teach a person how to identify and eliminate jargon and how to develop effective analogies to explain complex concepts.", "zh": "科学家应该修读传播类课程，这类课程能教人如何识别并消除行话，以及如何构建有效的类比来解释复杂概念。"},
+          {"en": "One cannot assume communication expertise-imagine if someone just decided that they were a physicist and started trying to contribute to the field without the necessary background.", "zh": "一个人不能自认为具备传播专长——试想，如果有人只是自封为物理学家，在没有必要背景的情况下就开始试图为这一领域做贡献，会是什么情形。"},
+          {"en": "Doing a poor job communicating science to the public will only create confusion and widen the gap between science and society, a gap that scientists are trying to close.", "zh": "向公众传播科学做得不好，只会造成混乱，并加大科学与社会之间的鸿沟，而这道鸿沟正是科学家们努力想要弥合的。"}
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "cet6-2023-12-3",
+  "title": "2023年12月 六级真题 第3套",
+  "category": "CET-6",
+  "date": "2023-12",
+  "source": "2023年12月六级真题(第3套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Can Learning a Foreign Language Prevent Dementia?",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "You may have heard that learning another language is one method for preventing or at least postponing the onset of dementia.", "zh": "你可能听说过，学习另一门语言是预防、或至少推迟痴呆症发作的一种方法。"},
+          {"en": "Dementia refers to the loss of cognitive abilities, and one of its most common forms is Alzheimer’s disease (阿尔茨海默氏病).", "zh": "痴呆症指的是认知能力的丧失，其最常见的形式之一是阿尔茨海默氏病。"},
+          {"en": "At this time, the causes of the disease are not well understood, and consequently, there are no proven steps that people can take to prevent it.", "zh": "目前，这种疾病的病因还没有得到充分了解，因此，也没有经过证实的、人们可以采取的预防措施。"},
+          {"en": "Nonetheless, some researchers have suggested that learning a foreign language might help delay the onset of dementia.", "zh": "尽管如此，一些研究人员提出，学习一门外语可能有助于推迟痴呆症的发作。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "To explore this possibility more deeply, let’s look at some of the common misconceptions about dementia and the aging brain.", "zh": "为了更深入地探讨这种可能性，我们来看看关于痴呆症和衰老大脑的一些常见误解。"},
+          {"en": "First of all, dementia is not an inevitable part of the normal aging process.", "zh": "首先，痴呆症并不是正常衰老过程中不可避免的一部分。"},
+          {"en": "Most older adults do not develop Alzheimer’s disease or other forms of dementia.", "zh": "大多数老年人都不会患上阿尔茨海默氏病或其他形式的痴呆症。"},
+          {"en": "It is also important to remember that dementia is not the same thing as normal forgetfulness.", "zh": "同样重要的是要记住，痴呆症不同于正常的健忘。"},
+          {"en": "At any age, we might experience difficulty finding the exact word we want or have trouble remembering the name of the person we just met.", "zh": "无论多大年纪，我们都可能一时想不起确切的词，或者记不住刚认识的人的名字。"},
+          {"en": "People with dementia have more serious problems, like feeling confused or getting lost in a familiar place.", "zh": "痴呆症患者的问题更严重，比如感到糊涂，或者在熟悉的地方迷路。"},
+          {"en": "Think of it this way: If you forget where you parked your car at the mall, that’s normal; if you forget how to drive a car, that may be a signal that something more serious is going on.", "zh": "可以这样想：如果你忘了自己把车停在商场的哪里，这很正常；如果你忘了怎么开车，那可能预示着有更严重的问题。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "The idea that dementia can be prevented is based on the comparison of the brain to a muscle.", "zh": "痴呆症可以预防这一观点，建立在把大脑比作肌肉的基础上。"},
+          {"en": "When people talk about the brain, they sometimes say things like “It is important to exercise your brain” or “To stay mentally fit, you have to give your brain a workout.”", "zh": "人们谈论大脑时，有时会说“锻炼大脑很重要”，或者说“要保持头脑健康，就得让大脑做做运动”。"},
+          {"en": "Although these are colorful analogies, in reality the brain is not a muscle.", "zh": "这些比喻虽然生动，但实际上大脑并不是肌肉。"},
+          {"en": "Unlike muscles, the brain is always active and works even during periods of rest and sleep.", "zh": "与肌肉不同，大脑始终处于活跃状态，即使在休息和睡眠期间也照常工作。"},
+          {"en": "In addition, although some muscle cells have a lifespan of only a few days, brain cells last a lifetime.", "zh": "此外，虽然有些肌肉细胞只能存活几天，脑细胞却能伴随人一生。"},
+          {"en": "Not only that, but it has been shown that new brain cells are being created throughout one’s lifespan.", "zh": "不仅如此，研究还表明，新的脑细胞在人的一生中一直在不断生成。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "While it makes for a colorful analogy, comparing the brain to a muscle is inaccurate and misleading.", "zh": "把大脑比作肌肉虽然是个生动的比喻，却并不准确，还会产生误导。"},
+          {"en": "So, if the brain is not a muscle, can it still be exercised?", "zh": "那么，如果大脑不是肌肉，它还能被锻炼吗？"},
+          {"en": "Once again, researchers don’t know for sure.", "zh": "对此，研究人员同样没有确定的答案。"},
+          {"en": "There are now many computer, online, and mobile device applications that claim to be able to “train your brain,” and they typically tap into a variety of cognitive abilities.", "zh": "现在有许多电脑、网络和移动设备应用程序声称能够“训练你的大脑”，它们通常会用到多种认知能力。"},
+          {"en": "However, research suggests that although this type of training may improve one’s abilities at the tasks themselves, they don’t seem to improve other abilities.", "zh": "然而，研究表明，这类训练也许能提高人完成这些任务本身的能力，但似乎并不能提高其他能力。"},
+          {"en": "In other words, practicing a letter-detection task will, over time, improve your letter-detection skills, but it will not necessarily enhance your other perceptual abilities.", "zh": "换句话说，练习字母辨认任务，久而久之会提高你的字母辨认能力，但不一定会增强你其他的感知能力。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "However, there is some reason to believe that learning languages might be different.", "zh": "不过，有理由认为学习语言可能有所不同。"},
+          {"en": "The best evidence that foreign language learning confers cognitive benefits comes from research with those who are already bilingual (双语的).", "zh": "外语学习能带来认知益处，这方面最有力的证据来自对已经掌握双语的人所做的研究。"},
+          {"en": "Bilingualism most commonly occurs when children are exposed to two languages, either in the home (mom speaks Dutch, dad speaks Spanish) or more formally in early schooling.", "zh": "双语现象最常见于儿童接触两种语言时：或是在家里（妈妈说荷兰语，爸爸说西班牙语），或是在早期学校教育中以更正式的方式接触这两种语言。"},
+          {"en": "But bilingualism certainly occurs in adulthood as well.", "zh": "但双语现象也肯定会在成年期出现。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Bilingualism and multilingualism are actually more common than you might think.", "zh": "双语现象和多语现象实际上比你想象的更常见。"},
+          {"en": "In fact, it has been estimated that there are fewer monolingual speakers in the world than bilinguals and multilinguals.", "zh": "事实上，据估计，世界上只会说一种语言的人比会说两种或多种语言的人还要少。"},
+          {"en": "Although in many countries most inhabitants share just one language, other countries have several official languages.", "zh": "虽然在许多国家大多数居民只共用一种语言，但另一些国家有好几种官方语言。"},
+          {"en": "Switzerland, for example, has four official languages: German, French, Italian, and Romansh.", "zh": "例如，瑞士有四种官方语言：德语、法语、意大利语和罗曼什语。"},
+          {"en": "Throughout large parts of Africa, Arabic, Swahili, French, and English are often known and used by individuals who speak a different, native language in their home than they do in the marketplace.", "zh": "在非洲的大部分地区，阿拉伯语、斯瓦希里语、法语和英语往往为人们所掌握和使用，而这些人在家里说的母语与他们在市场上说的语言并不相同。"},
+          {"en": "So bilingualism and multilingualism are to be found throughout the world.", "zh": "因此，双语和多语现象在世界各地都能见到。"},
+          {"en": "And with regard to cognitive abilities, the research on those who speak more than one language paints an encouraging picture.", "zh": "而在认知能力方面，对会说一种以上语言的人所做的研究呈现出一幅令人鼓舞的图景。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "For one thing, bilinguals are better at multitasking.", "zh": "一方面，掌握双语的人更擅长同时处理多项任务。"},
+          {"en": "One explanation of this superiority is that speakers of two languages are continually inhibiting one of their languages, and this process of inhibition confers general cognitive benefits to other activities.", "zh": "对这种优势的一种解释是，说两种语言的人不断地抑制其中一种语言，而这种抑制过程会给其他活动带来普遍的认知益处。"},
+          {"en": "In fact, bilingual individuals outperform their monolingual counterparts on a variety of cognitive tasks, such as following complex instructions, and switching to new instructions.", "zh": "事实上，双语者在各种认知任务上的表现都优于单语者，比如执行复杂指令、切换到新指令。"},
+          {"en": "For the sake of completeness, it should be noted that the advantages of being bilingual are not universal across all cognitive domains.", "zh": "为求全面，应当指出，双语的优势并非在所有认知领域都普遍存在。"},
+          {"en": "Bilingual individuals have been shown to have smaller vocabularies and to take longer in retrieving words from memory when compared to monolinguals.", "zh": "研究表明，与单语者相比，双语者的词汇量更小，从记忆中提取词语所花的时间也更长。"},
+          {"en": "In the long run, however, the cognitive and linguistic advantages of being bilingual far outweigh these two drawbacks.", "zh": "然而从长远来看，双语带来的认知和语言优势远远超过这两点不足。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "If the benefits of being bilingual spill over to other aspects of cognition, then we would expect to see a lower incidence of Alzheimer’s disease in bilinguals than in monolinguals, or at least a later onset of Alzheimer’s for bilinguals.", "zh": "如果双语的好处能惠及认知的其他方面，那么我们就会预期双语者的阿尔茨海默氏病发病率低于单语者，或者至少双语者发病更晚。"},
+          {"en": "In fact, there is evidence to support this claim.", "zh": "事实上，有证据支持这一说法。"},
+          {"en": "The psychologist Ellen Bialystok and her colleagues obtained the histories of 184 individuals who had made use of a memory clinic in Toronto.", "zh": "心理学家埃伦·比亚韦斯托克和她的同事获取了 184 位曾到多伦多一家记忆诊所就诊者的病史。"},
+          {"en": "For those who showed signs of dementia, the monolinguals in the sample had an average age of 71.4 years at time of onset.", "zh": "对于那些出现痴呆症迹象的人，样本中单语者发病时的平均年龄为 71.4 岁。"},
+          {"en": "The bilinguals, in contrast, received their diagnosis at 75.5 years, on average.", "zh": "相比之下，双语者平均在 75.5 岁时才被确诊。"},
+          {"en": "In a study of this sort, a difference of four years is highly significant, and could not be explained by other systematic differences between the two groups.", "zh": "在这类研究中，四年的差异具有很高的显著性，无法用两组之间其他系统性差异来解释。"},
+          {"en": "For example, the monolinguals reported, on average, a year and a half more schooling than their bilingual counterparts, so the effect was clearly not due to formal education.", "zh": "例如，单语者报告的受教育年限平均比双语者多一年半，因此这种效应显然不是正规教育造成的。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "A separate study, conducted in India, found strikingly similar results: bilingual patients developed symptoms of dementia 4.5 years later than monolinguals, even after other potential factors, such as gender and occupation, were controlled for.", "zh": "在印度进行的另一项研究得出了惊人相似的结果：即使在控制了性别和职业等其他潜在因素之后，双语患者出现痴呆症症状的时间仍比单语者晚 4.5 年。"},
+          {"en": "In addition, researchers have reported other positive effects of bilingualism for cognitive abilities in later life, even when the person acquired the language in adulthood.", "zh": "此外，研究人员还报告了双语对晚年认知能力的其他积极影响，即使这个人是在成年后才学会这门语言的。"},
+          {"en": "Crucially, Bialystok suggested that the positive benefits of being bilingual were only found in those who used both languages all the time.", "zh": "关键在于，比亚韦斯托克提出，双语的积极益处只出现在那些一直使用两种语言的人身上。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "But encouraging as these kinds of studies are, they still have not established exactly how or why differences between bilinguals and monolinguals exist.", "zh": "但是，这类研究虽然令人鼓舞，却仍未确切说明双语者与单语者之间的差异究竟是如何产生的、又为何会产生。"},
+          {"en": "Because these studies looked back at the histories of people who were already bilingual, the results can only say that a difference between the two groups was found, but not why that difference occurred.", "zh": "由于这些研究回顾的是已经掌握双语的人的过往经历，结果只能说明发现了两组之间的差异，却无法说明这种差异为何出现。"},
+          {"en": "Further research is needed to determine what caused the differences in age of onset between the two groups.", "zh": "还需要进一步研究来确定是什么造成了两组在发病年龄上的差异。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Other studies of successful aging suggest that being connected to one’s community and having plenty of social interaction is also important in delaying or even preventing the onset of dementia.", "zh": "其他关于成功老化的研究表明，与所在社区保持联系、有大量社交互动，对于推迟甚至预防痴呆症发作也很重要。"},
+          {"en": "Once again, however, the results are far less clear than the popular media might lead you to believe.", "zh": "然而，这些结果同样远不像大众媒体可能让你以为的那样明确。"},
+          {"en": "Older individuals who lead active social lives are, almost by definition, healthier than their counterparts who rarely leave their homes or interact with others.", "zh": "社交生活活跃的老年人，几乎按定义来说，就比那些很少出门或很少与人交往的老年人更健康。"},
+          {"en": "So we can’t really say whether being socially active prevents the onset of dementia, or if people who don’t have dementia are more likely to be socially active.", "zh": "所以我们无法真正断定，是社交活跃预防了痴呆症的发作，还是没患痴呆症的人更有可能社交活跃。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "But even if studying a foreign language is not a magical cure-all, there is one thing it will do: It will make you a better speaker of a foreign language.", "zh": "但即使学习外语不是什么神奇的万灵药，它有一件事能做到：让你把一门外语说得更好。"},
+          {"en": "Doing that confers a whole host of advantages we do know about.", "zh": "做到这一点，会带来一系列我们确实了解的好处。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Research is meant to benefit society by raising public awareness and creating products and innovations that enhance development.", "zh": "研究的目的在于通过提高公众意识、创造促进发展的产品和创新来造福社会。"},
+          {"en": "For research to serve its full purpose, the results must leave the confines of research laboratories and academic journals.", "zh": "要让研究充分发挥作用，研究结果就必须走出研究实验室和学术期刊的局限。"}
+        ]},
+        {"sentences": [
+          {"en": "Findings effectively communicated can go a long way to serve the interests of the public.", "zh": "经过有效传播的研究发现，能大大有助于维护公众的利益。"},
+          {"en": "They can help address social injustices or improve treatments offered to patients.", "zh": "它们有助于解决社会不公，或改善为患者提供的治疗。"}
+        ]},
+        {"sentences": [
+          {"en": "Many researchers seem to be content with sharing the results of their studies in academic journals or at conferences.", "zh": "许多研究者似乎满足于在学术期刊上或学术会议上分享自己的研究结果。"},
+          {"en": "But few journals allow everybody to read the findings.", "zh": "但很少有期刊允许所有人都能读到这些研究发现。"},
+          {"en": "Even articles freely available are usually written in academic language incomprehensible to the average reader.", "zh": "即便是可免费获取的文章，通常也是用普通读者看不懂的学术语言写成的。"}
+        ]},
+        {"sentences": [
+          {"en": "For researchers in the tenure-track system, their main goal is winning tenure, which in part can be achieved by getting a number of papers published in prominent journals.", "zh": "对于身处终身教职轨制的研究者来说，主要目标是获得终身教职，而这在一定程度上可以通过在知名期刊上发表若干篇论文来实现。"},
+          {"en": "Pressures like this mean community-level outreach is not prioritised.", "zh": "这样的压力意味着社区层面的推广工作不会被放在优先位置。"}
+        ]},
+        {"sentences": [
+          {"en": "Many researchers lack the writing skills to describe their results to a general audience.", "zh": "许多研究者缺乏向普通读者描述其研究结果的写作技能。"},
+          {"en": "They may also worry about whether the public will understand their findings, or about findings being used to influence controversial policies.", "zh": "他们还可能担心公众能否理解自己的研究发现，或者担心研究结果被用来影响有争议的政策。"},
+          {"en": "These concerns cause some researchers to shy away from communicating their findings outside the academic community.", "zh": "这些顾虑使一些研究者不愿在学术界之外传播自己的研究发现。"}
+        ]},
+        {"sentences": [
+          {"en": "Propagating research findings beyond academic publications is particularly crucial for addressing certain social discrepancies.", "zh": "在学术出版物之外传播研究发现，对于应对某些社会差异尤为关键。"},
+          {"en": "It can help families, communities, healthcare providers, policymakers, government agencies and other stakeholders to understand and respond to crises that plague society.", "zh": "它可以帮助家庭、社区、医疗服务提供者、政策制定者、政府机构和其他利益相关方理解并应对困扰社会的各种危机。"},
+          {"en": "The benefits of sharing findings flow both ways.", "zh": "分享研究结果的好处是双向的。"},
+          {"en": "Engaging with other researchers and the public can lead to unexpected new connections and new ideas that could suggest fruitful new directions for research.", "zh": "与其他研究者和公众交流，可能带来意想不到的新联系和新想法，并可能为研究提示富有成果的新方向。"},
+          {"en": "To benefit both researchers and the communities, the need to find innovative, accessible ways to share the work cannot be overstated.", "zh": "为了让研究者和社区双方都受益，寻找创新且易于获取的方式来分享研究成果，其必要性怎么强调都不为过。"}
+        ]},
+        {"sentences": [
+          {"en": "Institutions and funding organisations should support more researchers to publish in open access journals so that the public doesn’t have to pay to read them.", "zh": "机构和资助组织应当支持更多研究者在开放获取期刊上发表论文，这样公众就不必付费阅读。"},
+          {"en": "Institutions and researchers should invest in partnerships that expand capacity for sharing results more broadly.", "zh": "机构和研究者应当投入建立合作伙伴关系，以增强更广泛分享研究结果的能力。"}
+        ]},
+        {"sentences": [
+          {"en": "Furthermore, ethics committees should make it mandatory for researchers to share their results with the public.", "zh": "此外，伦理委员会应强制要求研究者与公众分享其研究结果。"},
+          {"en": "Every research participant should opt in or out of receiving results, as part of the process of giving informed consent.", "zh": "作为知情同意过程的一部分，每位研究参与者都应选择是否接收研究结果。"}
+        ]},
+        {"sentences": [
+          {"en": "There could be misunderstanding of the findings presented by the researcher because of technical terms.", "zh": "由于专业术语的缘故，人们可能对研究者所呈现的研究发现产生误解。"},
+          {"en": "But this can be resolved by researchers engaging the services of professional writers or communication officers to help with translating their study into more accessible language and share it widely with media outlets and the public.", "zh": "但这个问题可以通过研究者聘请专业写作者或传播专员来解决，由他们帮助把研究转写成更通俗易懂的语言，并与媒体和公众广泛分享。"}
+        ]},
+        {"sentences": [
+          {"en": "Sharing results with the people who are most affected by them makes us better researchers and ensures that our work can be used to improve people’s lives.", "zh": "与受研究结果影响最大的人分享结果，会使我们成为更好的研究者，并确保我们的工作能用于改善人们的生活。"},
+          {"en": "Institutions and collaborators must recognise the value of doing so.", "zh": "机构和合作者必须认识到这样做的价值。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Spiders make their presence felt in late August and through early autumn.", "zh": "蜘蛛在八月下旬到整个初秋都会让人注意到它们的存在。"},
+          {"en": "This is the mating season of some of the most common varieties, when male house spiders come out of hidden corners to look for females, and garden spiders reach adult size and spin their most dazzling webs.", "zh": "这是某些最常见种类的交配季节：此时雄性家蛛从隐蔽的角落里爬出来寻找雌蛛，园蛛则长到成体大小，织出最令人眼花缭乱的蛛网。"}
+        ]},
+        {"sentences": [
+          {"en": "Yet while the spider is a familiar fixture of nursery poems or songs and Halloween decorations, its relationship with humans is complicated.", "zh": "然而，尽管蜘蛛是童谣、儿歌和万圣节装饰中常见的固定角色，它与人类的关系却很复杂。"},
+          {"en": "Fear of spiders is common and has serious impacts on the lives of sufferers.", "zh": "对蜘蛛的恐惧很常见，并对恐惧症患者的生活造成严重影响。"},
+          {"en": "Its prevalence appears unrelated to any rational assessment of risk.", "zh": "这种恐惧的普遍程度似乎与任何对风险的理性评估无关。"},
+          {"en": "Spiders in the UK are almost all harmless.", "zh": "英国的蜘蛛几乎都是无害的。"},
+          {"en": "Farmland species perform valuable ecosystem services, by preying on insects that are our competitors for crops.", "zh": "农田里的种类提供着宝贵的生态系统服务，它们捕食那些与我们争夺农作物的昆虫。"},
+          {"en": "But they are a constant source of human anxieties — with a cultural association with witches and wickedness dating back to the middle ages.", "zh": "但它们始终是人类焦虑的来源——早在中世纪，它们就在文化上与女巫和邪恶联系在一起。"}
+        ]},
+        {"sentences": [
+          {"en": "Does this perhaps explain, in part, the lack of data about how spiders are faring in our age of ecological crisis?", "zh": "这或许可以部分解释，为什么在我们这个生态危机时代，关于蜘蛛境况的数据如此匮乏？"},
+          {"en": "British butterflies are the most studied group of insects in the world, due to the long tradition of collecting and observing them.", "zh": "由于有着收集和观察蝴蝶的悠久传统，英国蝴蝶是世界上研究得最多的昆虫类群。"},
+          {"en": "But spider conservationists point out that it was only in the 1980s that the classification of house spiders was properly sorted out.", "zh": "但蜘蛛保护人士指出，直到 20 世纪 80 年代，家蛛的分类才被真正理清。"},
+          {"en": "And while information about insect populations is gathered by experiments that measure the numbers hitting windscreens or traps, there have been few attempts to count spiders.", "zh": "而且，有关昆虫种群的信息是通过统计撞上挡风玻璃或落入诱捕器的数量这类实验收集的，而统计蜘蛛数量的尝试却寥寥无几。"}
+        ]},
+        {"sentences": [
+          {"en": "The huge reductions in the numbers of flying insects can only mean a reduction in spiders’ food supply.", "zh": "飞虫数量的大幅减少只能意味着蜘蛛食物供应的减少。"},
+          {"en": "A recent landmark study identified a 75% fall in insect populations between 1989 and 2016, with pesticide use thought to be to blame along with the destruction of wild areas for development.", "zh": "最近一项具有里程碑意义的研究发现，1989 年至 2016 年间昆虫种群数量下降了 75%，据认为农药的使用以及为开发而破坏野生区域是罪魁祸首。"},
+          {"en": "This means the overall picture for spiders is worrying, as it is for most creatures.", "zh": "这意味着蜘蛛的总体状况令人担忧，大多数生物也是如此。"},
+          {"en": "But conservationists are most concerned about those varieties that are threatened due to habitat loss and fragmentation, which makes it impossible for them to migrate.", "zh": "但保护人士最担心的是那些因栖息地丧失和碎片化而受到威胁的种类，这使它们无法迁徙。"}
+        ]},
+        {"sentences": [
+          {"en": "Of around 650 spider species regularly recorded in the UK, the majority thrive in marshes and wasteland.", "zh": "在英国定期记录的约 650 种蜘蛛中，大多数在沼泽和荒地里繁衍良好。"},
+          {"en": "Conservation efforts, often led by determined individuals, have helped some species to recover by reintroducing them to new areas.", "zh": "保护工作往往由意志坚定的个人牵头，通过把某些物种重新引入新的地区，帮助它们得以恢复。"},
+          {"en": "With rewilding now firmly on the environmental policy agenda, the hope is that in future, spiders will be enabled to migrate by themselves, adapting to climate change by moving along wildlife corridors.", "zh": "随着再野化如今被牢固地列入环境政策议程，人们希望今后蜘蛛能够自行迁徙，沿着野生动物廊道移动以适应气候变化。"}
+        ]},
+        {"sentences": [
+          {"en": "It seems unlikely that spiders will ever attract the same level of human enthusiasm as bees, birds or butterflies, in spite of their unique status as nature’s spinners.", "zh": "尽管蜘蛛有着“大自然的纺织工”这一独特地位，但它们似乎不太可能像蜜蜂、鸟类或蝴蝶那样赢得人类同等程度的热情。"},
+          {"en": "But as they reveal themselves in all their splendour this autumn, it would be a good thing if more animal lovers recognised the ways in which spiders are simply terrific.", "zh": "但今年秋天，当蜘蛛尽情展现它们的绚丽身姿时，如果有更多动物爱好者认识到蜘蛛种种令人叫绝的地方，那会是件好事。"}
+        ]}
+      ]
+    }
+  ]
+}

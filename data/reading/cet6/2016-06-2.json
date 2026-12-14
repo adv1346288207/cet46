@@ -1,0 +1,186 @@
+{
+  "id": "cet6-2016-06-2",
+  "title": "2016年6月 六级真题 第2套",
+  "category": "CET-6",
+  "date": "2016-06",
+  "source": "2016年6月六级真题(第2套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Reform and Medical Costs",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Americans are deeply concerned about the relentless rise in health care costs and health insurance premiums.", "zh": "美国人对医疗保健费用和医疗保险保费的持续上涨深感担忧。"},
+          {"en": "They need to know if reform will help solve the problem.", "zh": "他们需要知道改革能否有助于解决这一问题。"},
+          {"en": "The answer is that no one has an easy fix for rising medical costs.", "zh": "答案是：对于不断上涨的医疗费用，没有人有简单的解决办法。"},
+          {"en": "The fundamental fix—reshaping how care is delivered and how doctors are paid in a wasteful, abnormal system—is likely to be achieved only through trial and error and incremental (渐进的) gains.", "zh": "根本的解决办法——在一个浪费严重、扭曲的体系中重塑医疗服务的提供方式和医生的薪酬方式——可能只有通过反复试错和渐进式的收益才能实现。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "The good news is that a bill just approved by the House and a bill approved by the Senate Finance Committee would implement or test many reforms that should help slow the rise in medical costs over the long term.", "zh": "好消息是，众议院刚刚通过的一项法案和参议院财政委员会批准的一项法案将实施或试行许多改革，这些改革应有助于在长期内减缓医疗费用的上涨。"},
+          {"en": "As a report in The New England Journal of Medicine concluded, “Pretty much every proposed innovation found in the health policy literature these days is contained in these measures.”", "zh": "正如《新英格兰医学杂志》上的一篇报告所总结的：“如今卫生政策文献中几乎每一项提出的创新都包含在这些措施之中。”"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Medical spending, which typically rises faster than wages and the overall economy, is propelled by two things: the high prices charged for medical services in this country and the volume of unnecessary care delivered by doctors and hospitals, which often perform a lot more tests and treatments than a patient really needs.", "zh": "医疗支出通常比工资和整体经济增长得更快，它由两个因素推动：一是美国医疗服务收费高昂，二是医生和医院提供了大量不必要的医疗服务——它们所做的检查和治疗往往远远超出患者的实际需要。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Here are some of the important proposals in the House and Senate bills to try to address those problems, and why it is hard to know how well they will work.", "zh": "以下是众议院和参议院法案中试图解决这些问题的一些重要提案，以及为什么很难判断它们的效果会有多好。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Both bills would reduce the rate of growth in annual Medicare payments to hospitals, nursing homes and other providers by amounts comparable to the productivity savings routinely made in other industries with the help of new technologies and new ways to organize work.", "zh": "两项法案都将降低联邦医疗保险每年向医院、养老院及其他服务提供者支付的费用的增长率，降幅相当于其他行业借助新技术和新的工作组织方式通常实现的生产率节约。"},
+          {"en": "This proposal could save Medicare more than $100 billion over the next decade.", "zh": "这一提案有望在未来十年为联邦医疗保险节省超过 1000 亿美元。"},
+          {"en": "If private plans demanded similar productivity savings from providers, and refused to let providers shift additional costs to them, the savings could be much larger.", "zh": "如果私营保险计划也向服务提供者要求类似的生产率节约，并拒绝让提供者把额外成本转嫁给它们，节省的金额可能会大得多。"},
+          {"en": "Critics say Congress will give in to lobbyists and let inefficient providers off the hook (放过).", "zh": "批评者说，国会将向游说者屈服，放过效率低下的服务提供者。"},
+          {"en": "That is far less likely to happen if Congress also adopts strong “pay-go” rules requiring that any increase in payments to providers be offset by new taxes or budget cuts.", "zh": "如果国会同时还采取强有力的“现收现付”规则，要求向服务提供者支付的任何增加都必须由新税收或预算削减来抵消，这种情况发生的可能性就会小得多。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "The Senate Finance bill would impose an excise tax (消费税) on health insurance plans that cost more than $8,000 for an individual or $21,000 for a family.", "zh": "参议院财政委员会的法案将对个人费用超过 8000 美元或家庭费用超过 2.1 万美元的医疗保险计划征收消费税。"},
+          {"en": "It would most likely cause insurers to redesign plans to fall beneath the threshold.", "zh": "这很可能会促使保险公司重新设计保险计划，使其费用降到这一门槛以下。"},
+          {"en": "Enrollees would have to pay more money for many services out of their own pockets, and that would encourage them to think twice about whether an expensive or redundant test was worth it.", "zh": "参保人将不得不自掏腰包为许多服务支付更多费用，这会促使他们三思：一项昂贵或多余的检查是否值得。"},
+          {"en": "Economists project that most employers would shift money from expensive health benefits into wages, The House bill has no similar tax.", "zh": "经济学家预计，多数雇主会把原本用于昂贵医疗保险福利的资金转为工资。众议院的法案没有类似的税收。"},
+          {"en": "The final legislation should.", "zh": "最终的立法应当有类似的税收。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "Any doctor who has wrestled with multiple forms from different insurers, or patients who have tried to understand their own parade of statements, know that simplification ought to save money.", "zh": "任何与不同保险公司的一堆表格打过交道的医生，或者试图弄清自己一连串账单的患者，都知道简化应当能省钱。"},
+          {"en": "When the health insurance industry was still cooperating in reform efforts, its trade group offered to provide standardized forms for automated processing.", "zh": "当医疗保险业还在配合改革时，其行业协会主动提出提供标准化表格以便自动处理。"},
+          {"en": "It estimated that step would save hundreds of billions of dollars over the next decade.", "zh": "该协会估计，这一步将在未来十年节省数千亿美元。"},
+          {"en": "The bills would lock that pledge into law.", "zh": "这些法案将把这一承诺写入法律。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "The stimulus package provided money to convert the inefficient, paper-driven medical system to electronic records that can be easily viewed and transmitted.", "zh": "经济刺激方案拨款，把效率低下、以纸质为基础的医疗系统转变为可以方便查看和传输的电子记录。"},
+          {"en": "This requires open investments to help doctors convert.", "zh": "这需要前期投资来帮助医生完成转变。"},
+          {"en": "In time it should help restrain costs by eliminating redundant tests, preventing drug interactions, and helping doctors find the best treatments.", "zh": "假以时日，它应能通过消除重复检查、防止药物相互作用以及帮助医生找到最佳治疗方案来抑制成本。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "Virtually all experts agree that the fee-for-service system—doctors are rewarded for the quantity of care rather than its quality or effectiveness—is a primary reason that the cost of care is so high.", "zh": "几乎所有专家都认为，按服务收费制度——医生因医疗服务的数量而非质量或效果获得报酬——是医疗费用如此高昂的主要原因。"},
+          {"en": "Most agree that the solution is to push doctors to accept fixed payments to care for a particular illness or for a patient’s needs over a year.", "zh": "多数人认为，解决办法是推动医生接受固定报酬，来治疗某种特定疾病或满足患者一年内的医疗需求。"},
+          {"en": "No one knows how to make that happen quickly.", "zh": "没有人知道如何迅速实现这一点。"},
+          {"en": "The bills in both houses would start pilot projects within Medicare.", "zh": "两院的法案都将在联邦医疗保险内部启动试点项目。"},
+          {"en": "They include such measures as accountable care organizations to take charge of a patient’s needs with an eye on both cost and quality, and chronic disease management to make sure the seriously ill, who are responsible for the bulk of all health care costs, are treated properly.", "zh": "这些措施包括：由责任医疗组织负责满足患者的需求，同时兼顾成本和质量；以及慢性病管理，确保重症患者——他们占全部医疗费用的大头——得到恰当治疗。"},
+          {"en": "For the most part, these experiments rely on incentive payments to get doctors to try them.", "zh": "这些试验大多依靠奖励性付费来促使医生尝试。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "Testing innovations do no good unless the good experiments are identified and expanded and the bad ones are dropped.", "zh": "检验创新没有用处，除非能识别并推广好的试验、淘汰不好的试验。"},
+          {"en": "The Senate bill would create an independent commission to monitor the pilot programs and recommend changes in Medicare’s payment policies to urge providers to adopt reforms that work.", "zh": "参议院法案将设立一个独立委员会，监督试点项目，并就联邦医疗保险支付政策的调整提出建议，以促使服务提供者采纳行之有效的改革。"},
+          {"en": "The changes would have to be approved or rejected as a whole by Congress, making it hard for narrow-interest lobbies to bend lawmakers to their will.", "zh": "这些调整必须由国会整体批准或否决，这就使狭隘利益集团的游说难以迫使议员屈从其意愿。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "The bills in both chambers would create health insurance exchanges on which small businesses and individuals could choose from an array of private plans and possibly a public option.", "zh": "两院的法案都将建立医疗保险交易市场，小企业和个人可以在其中从一系列私营保险计划以及可能的公共选项中做选择。"},
+          {"en": "All the plans would have to provide standard benefit packages that would be easy to compare.", "zh": "所有计划都必须提供便于比较的标准化福利方案。"},
+          {"en": "To get access to millions of new customers, insurers would have a strong incentive to sell on the exchange.", "zh": "为了赢得数以百万计的新客户，保险公司将有强烈的动机在交易市场上销售保险。"},
+          {"en": "And the head-to-head competition might give them a strong incentive to lower their prices, perhaps by accepting slimmer profit margins or demanding better deals from providers.", "zh": "而正面竞争可能使它们有强烈的动机降低价格，或许是通过接受更薄的利润率，或向服务提供者争取更优惠的条件。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "The final legislation might throw a public plan into the competition, but thanks to the fierce opposition of the insurance industry and Republican critics, it might not save much money.", "zh": "最终立法可能会把一个公共计划投入竞争，但由于保险业和共和党批评者的强烈反对，它可能省不了多少钱。"},
+          {"en": "The one in the House bill would have to negotiate rates with providers, rather than using Medicare rates, as many reformers wanted.", "zh": "众议院法案中的那个公共计划将不得不与服务提供者协商费率，而不是像许多改革者所希望的那样采用联邦医疗保险的费率。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "The president’s stimulus package is pumping money into research to compare how well various treatments work.", "zh": "总统的经济刺激方案正投入资金，用于比较各种疗法的效果。"},
+          {"en": "Is surgery, radiation or careful monitoring best for prostate (前列腺) cancer?", "zh": "对于前列腺癌，手术、放疗还是密切监测最好？"},
+          {"en": "Is the latest and most expensive cholesterol-lowering drug any better than its common competitors?", "zh": "最新、最昂贵的降胆固醇药物是否比同类普通药物更好？"},
+          {"en": "The pending bills would spend additional money to accelerate this effort.", "zh": "待通过的法案将投入更多资金来加速这项工作。"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Critics have charged that this sensible idea would lead to rationing of care.", "zh": "批评者指责说，这一明智的想法会导致医疗服务配给。"},
+          {"en": "(That would be true only if you believed that patients should have an unrestrained right to treatments proven to be inferior.)", "zh": "（只有当你认为患者应当拥有不受限制的权利去接受已被证明较差的治疗时，这种说法才成立。）"},
+          {"en": "As a result, the bills do not require, as they should, that the results of these studies be used to set payment rates in Medicare.", "zh": "结果，法案没有像本应做到的那样，要求把这些研究的结果用于确定联邦医疗保险的支付费率。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "Congress needs to find the courage to allow Medicare to pay preferentially for treatments proven to be superior.", "zh": "国会需要拿出勇气，允许联邦医疗保险优先为被证明更优的治疗付费。"},
+          {"en": "Sometimes the best treatment might be the most expensive.", "zh": "有时最好的治疗可能最昂贵。"},
+          {"en": "But overall, we suspect that spending would come down through elimination of a lot of unnecessary or even dangerous tests and treatments.", "zh": "但总体而言，我们猜想，通过取消大量不必要甚至危险的检查和治疗，支出会下降。"}
+        ]},
+        {"label": "P", "sentences": [
+          {"en": "The House bill would authorize the secretary of health and human services to negotiate drug prices in Medicare and Medicaid.", "zh": "众议院法案将授权卫生与公众服务部部长就联邦医疗保险和医疗补助计划中的药品价格进行谈判。"},
+          {"en": "Some authoritative analysts doubt that the secretary would get better deals than private insurers already get.", "zh": "一些权威分析人士怀疑，部长能否谈成比私营保险公司已经获得的更优惠的价格。"},
+          {"en": "We believe negotiation could work.", "zh": "我们认为谈判可以奏效。"},
+          {"en": "It does in other countries.", "zh": "在其他国家，谈判确实有效。"}
+        ]},
+        {"label": "Q", "sentences": [
+          {"en": "Missing from these bills is any serious attempt to rein in malpractice costs.", "zh": "这些法案缺少任何认真控制医疗事故成本的尝试。"},
+          {"en": "Malpractice awards do drive up insurance premiums for doctors in high-risk specialties, and there is some evidence that doctors engage in “defensive medicine” by performing tests and treatments primarily to prove they are not negligent should they get sued.", "zh": "医疗事故赔偿确实推高了高风险专科医生的保险费，而且有一些证据表明，医生会采取“防御性医疗”，即做检查和治疗主要是为了证明万一被起诉自己并无过失。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Facing water shortages and escalating fertilizer costs, farmers in developing countries are using raw sewage (下水道污水) to irrigate and fertilize nearly 49 million acres of cropland, according to a new report—and it may not be a bad thing.", "zh": "根据一份新报告，面对水资源短缺和不断上涨的化肥成本，发展中国家的农民正用未经处理的下水道污水灌溉并为近 4900 万英亩农田施肥——而这可能并不是件坏事。"}
+        ]},
+        {"sentences": [
+          {"en": "While the practice carries serious health risks for many, those dangers are outweighed by the social and economic gains for poor urban farmers and consumers who need affordable food.", "zh": "虽然这种做法给许多人带来严重的健康风险，但对贫困的城市农民和需要买得起食物的消费者来说，这些危险抵不过它带来的社会和经济效益。"}
+        ]},
+        {"sentences": [
+          {"en": "“There is a large potential for wastewater agriculture to both help and hurt great numbers of urban consumers,” said Liqa Raschid-Sally, who led the study.", "zh": "主持这项研究的莉卡·拉希德-萨利说：“污水农业既可能帮助也可能伤害大量城市消费者，潜力很大。”"}
+        ]},
+        {"sentences": [
+          {"en": "The report focused on poor urban areas, where farms in or near cities supply relatively inexpensive food.", "zh": "报告聚焦于贫困的城市地区，在这些地区，位于城市内或城市附近的农场供应相对便宜的食物。"},
+          {"en": "Most of these operations draw irrigation water from local rivers or lakes.", "zh": "这些农场大多从当地的河流或湖泊取灌溉水。"},
+          {"en": "Unlike developed cities, however, these areas lack advanced water-treatment facilities, and rivers effectively become sewers (下水道).", "zh": "然而，与发达城市不同，这些地区缺乏先进的污水处理设施，河流实际上变成了下水道。"}
+        ]},
+        {"sentences": [
+          {"en": "When this water is used for agricultural irrigation, farmers risk absorbing disease-causing bacteria, as do consumers who eat the produce raw and unwashed.", "zh": "当这种水被用于农业灌溉时，农民就有感染致病细菌的风险，生吃未清洗农产品的消费者也同样如此。"},
+          {"en": "Nearly 2.2 million people die a year because of diarrhea-related (与腹泻相关的) diseases, according to WHO statistics.", "zh": "据世界卫生组织统计，每年有近 220 万人死于与腹泻相关的疾病。"},
+          {"en": "More than 80% of those cases can be attributed to contact with contaminated water and a lack of proper sanitation.", "zh": "这些病例中 80% 以上可归因于接触受污染的水以及缺乏适当的卫生设施。"},
+          {"en": "But Pay Drechsel, an environmental scientist, argues that the social and economic benefits of using untreated human waste to grow food outweigh the health risks.", "zh": "但环境科学家佩·德雷克塞尔认为，用未经处理的粪便种植食物所带来的社会和经济效益超过了健康风险。"},
+          {"en": "Those dangers can be addressed with farmer and consumer education, he said, while the free water and nutrients from human waste can help urban farmers in developing countries to escape poverty.", "zh": "他说，这些危险可以通过对农民和消费者开展教育来解决，而粪便提供的免费水和养分能帮助发展中国家的城市农民摆脱贫困。"}
+        ]},
+        {"sentences": [
+          {"en": "Agriculture is a water-intensive business, accounting for nearly 70% of global fresh water consumption.", "zh": "农业是耗水型产业，占全球淡水消耗量的近 70%。"},
+          {"en": "In poor, dry regions, untreated wastewater is the only viable irrigation source to keep farmers in business.", "zh": "在贫困干旱地区，未经处理的污水是让农民得以维持经营的唯一可行灌溉水源。"},
+          {"en": "In some cases, water is so scarce that farmers break open sewage pipes transporting waste to local rivers.", "zh": "在某些情况下，水实在太稀缺，农民会凿开把粪便污水输送到当地河流的排污管道。"},
+          {"en": "Irrigation is the primary agricultural use of human waste in the developing world.", "zh": "在发展中国家，灌溉是粪便在农业上的主要用途。"},
+          {"en": "But frequently untreated human waste harvested from lavatories is delivered to farms and spread as fertilizer.", "zh": "但经常的情况是，从厕所收集来的未经处理的粪便被运到农场，当作肥料施用。"}
+        ]},
+        {"sentences": [
+          {"en": "In most cases, the human waste is used on grain crops, which are eventually cooked, minimizing the risk of transmitting water-borne diseases.", "zh": "多数情况下，粪便被用在谷物作物上，而这些作物最终会被煮熟，从而把传播水媒疾病的风险降到最低。"},
+          {"en": "With fertilizer prices jumping nearly 50% per metric ton over the last year in some places, human waste is an attractive, and often necessary, alternative.", "zh": "在有些地方，化肥价格在过去一年里每公吨上涨了近 50%，因此粪便是颇具吸引力、而且往往必不可少的替代品。"}
+        ]},
+        {"sentences": [
+          {"en": "In cases where sewage mud is used, expensive chemical fertilizer use can be avoided.", "zh": "在使用下水道污泥的情况下，就可以避免使用昂贵的化肥。"},
+          {"en": "The mud contains the same critical nutrients.", "zh": "这种污泥含有同样的关键养分。"}
+        ]},
+        {"sentences": [
+          {"en": "“Overly strict standards often fail,” James Bartram, a WHO water-health expert, said.", "zh": "世界卫生组织水与健康专家詹姆斯·巴特拉姆说：“过于严格的标准往往行不通。”"},
+          {"en": "“We need to accept that fact across much of the planet, so waste with little or no treatment will be used in agriculture for good reason.”", "zh": "“我们需要接受这样一个事实：在全球大部分地区，几乎未经处理或完全未经处理的粪便会被用于农业，而且有充分的理由。”"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "These days, nobody needs to cook.", "zh": "如今，谁都不需要做饭了。"},
+          {"en": "Families graze on high-cholesterol take-aways and microwaved ready-meals.", "zh": "一家人东吃一点西吃一点，尽是些高胆固醇的外卖和用微波炉加热的速食。"},
+          {"en": "Cooking is an occasional hobby and a vehicle for celebrity chefs.", "zh": "烹饪成了一种偶尔为之的爱好，也成了明星厨师的表演载体。"},
+          {"en": "Which makes it odd that the kitchen has become the heart of the modern house: what the great hall was to the medieval castle, the kitchen is to the 21st-century home.", "zh": "这就让厨房成为现代住宅的核心显得很奇怪：大厅之于中世纪城堡，正如厨房之于 21 世纪的家。"},
+          {"en": "The money spent on kitchens has risen with their status.", "zh": "花在厨房上的钱随着厨房地位水涨船高。"},
+          {"en": "In America the kitchen market is now worth $170 billion, 5 times the country’s film industry.", "zh": "在美国，厨房市场如今价值 1700 亿美元，是该国电影业的 5 倍。"},
+          {"en": "In the year to August 2007, IKEA, a Swedish furniture chain, sold over one million kitchens worldwide.", "zh": "在截至 2007 年 8 月的一年里，瑞典家具连锁企业宜家在全球卖出了 100 多万套厨房。"},
+          {"en": "The average budget for a “major” kitchen overhaul in 2006, calculates Remodeling magazine, was a staggering $54,000; even a “minor” improvement cost on average $18,000.", "zh": "据《Remodeling》杂志计算，2006 年对厨房进行“大”翻新的平均预算是惊人的 5.4 万美元；即便是“小”改造，平均也要花 1.8 万美元。"}
+        ]},
+        {"sentences": [
+          {"en": "Exclusivity, more familiar in the world of high fashion, has reached the kitchen: Robinson & Cornish, a British manufacturer of custom-made kitchens, offers a Georgian-style one which would cost £145,000–155,000— excluding building, plumbing and electrical work.", "zh": "在高级时装界更为常见的“独此一家”，如今也延伸到了厨房：英国定制厨房制造商 Robinson & Cornish 推出了一款乔治亚风格的厨房，造价为 14.5 万至 15.5 万英镑——还不包括施工、管道和电气工程费用。"},
+          {"en": "Its big selling point is that nobody else will have it: “You won’t see this kitchen anywhere else in the world.”", "zh": "它的一大卖点就是别人都不会拥有：“你在世界上任何其他地方都看不到这样的厨房。”"}
+        ]},
+        {"sentences": [
+          {"en": "The elevation of the room that once belonged only to the servants to that of design showcase for the modern family tells the story of a century of social change.", "zh": "这个曾经只属于仆人的房间，如今被提升为现代家庭的设计展示间，这本身就讲述了一个世纪的社会变迁。"},
+          {"en": "Right into the early 20th century, kitchens were smoky, noisy places, generally located underground, or to the back of the house, and as far from living space as possible.", "zh": "直到 20 世纪初，厨房都是烟熏火燎、嘈杂喧闹的地方，通常位于地下或房子后部，尽可能远离起居空间。"},
+          {"en": "That was as it should be: kitchens were for servants, and the aspiring middle classes wanted nothing to do with them.", "zh": "这本来就理所应当：厨房是给仆人用的，有抱负的中产阶级一点也不想和它沾边。"},
+          {"en": "But as the working classes prospered and the servant shortage set in, housekeeping became a matter of interest to the educated classes.", "zh": "但随着工人阶级富裕起来、佣人开始短缺，持家之道成了受过教育的阶层所关心的事情。"},
+          {"en": "One of the pioneers of a radical new way of thinking about the kitchen was Catharine Esther Beecher, sister of Harriet Beecher Stowe.", "zh": "对厨房持有全新激进想法的先驱之一，是哈丽雅特·比彻·斯托的姐姐凯瑟琳·埃丝特·比彻。"},
+          {"en": "In American Woman’s Home, published in 1869, the Beecher sisters recommended a scientific approach to household management, designed to enhance the efficiency of a woman’s work and promote order.", "zh": "在 1869 年出版的《美国妇女之家》一书中，比彻姐妹提倡用科学的方法管理家务，旨在提高女性工作的效率并增进秩序。"}
+        ]},
+        {"sentences": [
+          {"en": "Many contemporary ideas about kitchen design can be traced back to another American, Christine Frederick, who set about enhancing the efficiency of the housewife.", "zh": "许多当代的厨房设计理念可以追溯到另一位美国人克里斯汀·弗雷德里克，她着手提高家庭主妇的效率。"},
+          {"en": "Her 1919 work, Household Engineering: Scientific Management in the Home, was based on detailed observation of a housewife’s daily routine.", "zh": "她 1919 年的著作《家务工程学：家中的科学管理》基于对一位家庭主妇日常起居的细致观察。"},
+          {"en": "She borrowed the principle of efficiency on the factory floor and applied it to domestic tasks on the kitchen floor.", "zh": "她借用了工厂车间里的效率原则，把它应用到厨房里的家务劳动中。"},
+          {"en": "Frederick’s central idea, that “stove, sink and kitchen table must be placed in such a relation that useless steps are avoided entirely,” inspired the first fully fitted kitchen, designed in the 1920s by Margarete Schütter-Lihotsky.", "zh": "弗雷德里克的核心观点是“炉灶、水槽和厨房餐桌的位置关系必须做到完全避免无用的走动”，这一观点启发了第一套整体厨房的诞生，它由玛格丽特·舒特-利霍茨基在 20 世纪 20 年代设计。"},
+          {"en": "It was a modernist triumph, and many elements remain central features of today’s kitchen.", "zh": "这是现代主义的一次胜利，其中许多元素至今仍是现代厨房的核心特征。"}
+        ]}
+      ]
+    }
+  ]
+}

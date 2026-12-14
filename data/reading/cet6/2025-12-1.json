@@ -1,0 +1,214 @@
+{
+  "id": "cet6-2025-12-1",
+  "title": "2025年12月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2025-12",
+  "source": "2025年12月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Restaurants Are Now Employing Robots — Should Chefs Be Worried?",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Like most chefs, Flippy is not afraid of hard work.", "zh": "和大多数厨师一样，Flippy 不怕辛苦。"},
+          {"en": "Since last summer, that has meant 11 am until 7 pm shifts at Caliburger in Pasadena, California, as well as short assignments at Chick-N-Tots at Dodger Stadium in Los Angeles.", "zh": "从去年夏天起，这意味着它要在加州帕萨迪纳的 Caliburger 餐厅从上午 11 点一直干到晚上 7 点，还要去洛杉矶道奇体育场的 Chick-N-Tots 店干些短期活儿。"},
+          {"en": "These are long hours of repetitive work, where the boss demands absolute consistency.", "zh": "这些都是长时间的重复性工作，而且老板要求做到分毫不差。"},
+          {"en": "But you won’t hear Flippy complain or say anything, in fact.", "zh": "但你不会听到 Flippy 抱怨——事实上，它什么也不会说。"},
+          {"en": "For Flippy is a robot — a cloud-connected mechanical arm with 3D thermal scanners for eyes — that can flip burgers or fry 80 baskets of food an hour, monitor that food and even clean up afterwards.", "zh": "因为 Flippy 是一个机器人——一只联网的机械臂，用 3D 热成像扫描仪当眼睛——它每小时能翻烤汉堡肉饼或炸 80 筐食物，还能盯着食物的状态，甚至事后收拾清理。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Flippy was created by Miso Robotics, part of the Cali Group, which is described by its CEO, John Miller, as: “A technology company that happens to sell cheeseburgers.”", "zh": "Flippy 由 Cali 集团旗下的 Miso Robotics 公司研发。Cali 集团的首席执行官约翰·米勒这样形容自己的公司：“一家碰巧卖芝士汉堡的科技公司。”"},
+          {"en": "Cali creates new machines that it road-tests in its Caliburger restaurants across the world, into which Flippy will be deployed this year.", "zh": "Cali 研发新机器，并在其遍布全球的 Caliburger 餐厅里进行实地测试；今年 Flippy 就将被投放到这些餐厅中。"},
+          {"en": "And Flippy is not alone.", "zh": "而且 Flippy 并非个例。"},
+          {"en": "Also in California, Bear Robotics has developed a self-guiding robot, Penny, which has so far served 40,000 diners.", "zh": "同样在加州，Bear Robotics 公司开发了一款自主导航机器人 Penny，迄今已为 4 万名食客提供过服务。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Ten years ago, robot-chefs and waiters were pure science fiction.", "zh": "十年前，机器人厨师和机器人服务员还纯属科幻。"},
+          {"en": "Today, they are a reality, and at prices that make them a plausible investment.", "zh": "如今它们已成为现实，而且价格也让它们成了一项值得考虑的投资。"},
+          {"en": "From May, Penny will be shipped on a subscription basis that offers “an immediate return”, says Bear Robotics’ chief operating officer, Juan Higueros.", "zh": "Bear Robotics 的首席运营官胡安·伊格罗斯说，从 5 月起，Penny 将以订阅方式发货，能带来“立竿见影的回报”。"},
+          {"en": "Flippy will cost a reported $60,000 to $100,000.", "zh": "据报道，Flippy 的售价将在 6 万到 10 万美元之间。"},
+          {"en": "Fully automated burger restaurants managed with minimal human oversight — where customers order at screens, pay electronically, and eat food cooked and delivered by robots — are now a possibility.", "zh": "只需极少人工监管的全自动汉堡餐厅如今已成为可能——顾客在屏幕上点餐、电子支付，吃的是机器人烹制并送上桌的食物。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "The technology exists; it just needs knitting together cost-effectively and in a way diners buy into.", "zh": "技术已经具备，只是需要以经济划算、又能让食客接受的方式把它们整合起来。"},
+          {"en": "In an industry keen to slash labor costs and increase profits, further automation seems inevitable.", "zh": "在一个急于削减人工成本、提高利润的行业里，进一步自动化似乎不可避免。"},
+          {"en": "After an eight-month test at Kang Nam Tofu House in California, Bear Robotics credited Penny with driving a 28% increase in sales.", "zh": "在加州的江南豆腐屋进行了八个月的测试后，Bear Robotics 将销售额 28% 的增长归功于 Penny。"},
+          {"en": "Meanwhile, in US trials, the self-ordering screens that McDonald’s is currently installing at its 1,300 UK restaurants yielded a reported 30% rise in order values.", "zh": "与此同时，据报道，麦当劳目前正在其 1300 家英国餐厅安装的自助点餐屏，在美国试点时使订单金额提高了 30%。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Personalisation is seen as key to the appeal of this technology, alongside its ability to reliably push so-called “upsells” (meal deals, extras, larger drinks) to customers.", "zh": "个性化被视为这项技术吸引力的关键，此外它还能稳定地向顾客推销所谓的“追加销售”（套餐、加料、大杯饮料）。"},
+          {"en": "Soon when you log into a restaurant app, it will be able to use your data and purchasing history to recommend dishes to you — factoring in everything from the weather to, if you are ordering at a screen that can read your face, your mood.", "zh": "很快，当你登录某家餐厅的应用时，它就能利用你的数据和购买记录为你推荐菜品——考虑的因素无所不包，从天气到你的心情（如果你是在一块能识别人脸的屏幕上点餐的话）。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "“Right now people compromise on choice.", "zh": "“眼下，人们在选择上只能将就。"},
+          {"en": "We’re presented with a one-size-fits-all menu.", "zh": "摆在我们面前的是一份千篇一律、人人通用的菜单。"},
+          {"en": "Ultimately, technology can allow us to make personal choices.", "zh": "而技术最终能让我们做出个性化的选择。"},
+          {"en": "You love spicy food and chicken?", "zh": "你喜欢辣味和鸡肉？"},
+          {"en": "Here’s the dish people like you mostly order,” says Tom Weaver, CEO at the hospitality tech company Flyt.", "zh": "这就是和你口味相近的人最常点的菜，”餐饮科技公司 Flyt 的首席执行官汤姆·韦弗说。"},
+          {"en": "He talks enthusiastically about the Helsinki pop-up Take-In, a full-service restaurant where diners ordered dishes in from various delivery services.", "zh": "他兴致勃勃地谈起赫尔辛基的快闪餐厅 Take-In——一家提供全套服务的餐厅，食客在那里从各家外卖平台点菜送进店里吃。"},
+          {"en": "“For the first time in a few hundred years, digital is allowing us to create new versions of restaurants.”", "zh": "“几百年来头一回，数字技术让我们能够打造全新形态的餐厅。”"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "If high-street fast food is automation-ready, its impact on high-end restaurants is likely to be subtler and slower.", "zh": "如果说商业街上的快餐店已经为自动化做好了准备，那么自动化对高端餐厅的影响可能会更微妙、更缓慢。"},
+          {"en": "“It’ll probably be a very long time before we see a five-star robot-chef,” says Noel Sharkey, professor of AI and robotics at the University of Sheffield.", "zh": "“要见到五星级的机器人厨师，恐怕还要等很长时间，”谢菲尔德大学人工智能与机器人学教授诺埃尔·夏基说。"},
+          {"en": "“Apart from the AI creativity gap, great cooking involves a subtle understanding of ingredients and delicate cooking that would be enormously challenging for robots.", "zh": "“除了人工智能在创造力上的差距，高超的烹饪还需要对食材有细致入微的理解，以及精细的烹调手法，这些对机器人来说都是巨大的挑战。"},
+          {"en": "Placing fragile foods on plates would be incredibly slow.”", "zh": "光是把易碎的食物摆到盘子里，就会慢得出奇。”"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Currently, robots have limited functionality.", "zh": "目前，机器人的功能还很有限。"},
+          {"en": "A human needs to load Penny with plates that diners lift off themselves.", "zh": "需要有人把餐盘放到 Penny 身上，再由食客自己取下来。"},
+          {"en": "At the robot-powered US pizza-delivery company Zume, the more difficult jobs, such as topping pizzas, are still done by humans.", "zh": "在美国一家由机器人驱动的比萨外卖公司 Zume，较难的工作，比如往比萨上铺配料，仍由人来完成。"},
+          {"en": "But Moley, which will launch soon, offers an idea of the sophistication to come.", "zh": "但即将推出的 Moley 让人得以一窥未来机器人的精巧程度。"},
+          {"en": "Modelled on the movements of a MasterChef contest winner, Tim Anderson, its robotic arms are fixed over a stove and programmed to prepare dishes from raw ingredients.", "zh": "它以《厨艺大师》比赛冠军蒂姆·安德森的动作为模板，机械臂固定在炉灶上方，经编程后可以用生鲜食材烹制菜肴。"},
+          {"en": "It is designed for domestic use, but a commercial version is planned that opens up the possibility of restaurant kitchens automating even highly technically challenging tasks.", "zh": "它是为家用设计的，但商用版本也在计划之中，这让餐厅后厨有可能连技术难度很高的工作也实现自动化。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "For now, the kitchen technology that QSR Automations supplies to Mitchells & Butlers’ pubs or KFC is less glamorous.", "zh": "就目前而言，QSR Automations 公司为 Mitchells & Butlers 旗下酒吧或肯德基提供的后厨技术就没那么光鲜了。"},
+          {"en": "Rather than having a chef shouting out diners’ orders, the QSR system automatically distributes those orders across screens.", "zh": "QSR 系统不再让厨师高声报出食客点的菜，而是自动把订单分配到各块屏幕上。"},
+          {"en": "The kitchen screens then tell chefs when to start cooking each dish, so that your plate of fish, chips and peas comes together at the right time.", "zh": "接着，后厨屏幕会告诉厨师每道菜何时开始做，好让你那盘炸鱼、薯条和豌豆在恰当的时间一起出餐。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "The restaurant industry is currently suffering a severe shortage of skilled chefs — a deficit of 11,000, according to the skills agency People 1st.", "zh": "餐饮业目前正面临熟练厨师严重短缺的问题——据技能机构 People 1st 统计，缺口达 1.1 万人。"},
+          {"en": "“Automation systems designed to make the process more idiot-proof are trying to bridge that gap,” says Stefan Chomka, the editor of Restaurant magazine.", "zh": "“旨在让操作流程更加‘傻瓜化’的自动化系统正试图填补这一缺口，”《餐厅》杂志编辑斯特凡·乔姆卡说。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "In terms of simplifying or enhancing the customer experience, online restaurant booking has been the easily-won success of the internet age.", "zh": "就简化或提升顾客体验而言，在线订座是互联网时代轻松取得的一项成功。"},
+          {"en": "Automated at-table ordering and payment is seen as the next landmark.", "zh": "自动化的桌边点餐和支付被视为下一个里程碑。"},
+          {"en": "Until then, early adopters, such as the Manchester bar owner Andy Smith, who uses the Ordoo app at his venue 33 Oldham Street, may well experience growing but “lower than expected” acceptance.", "zh": "在那之前，早期采用者——比如在自己的“奥尔德姆街 33 号”酒吧使用 Ordoo 应用的曼彻斯特酒吧老板安迪·史密斯——很可能会发现，顾客的接受度虽在提高，却“低于预期”。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "Embarrassing failures in restaurant tech frequently hit the headlines.", "zh": "餐饮科技领域令人尴尬的失败屡屡登上新闻头条。"},
+          {"en": "The TGI Fridays drone (无人机) that injured a Brooklyn Daily photographer; US burger chain Shake Shack having to retreat from plans for entirely cashless ordering sites.", "zh": "TGI Fridays 餐厅的无人机弄伤了《布鲁克林日报》的一名摄影师；美国汉堡连锁店 Shake Shack 不得不放弃开设完全无现金点餐门店的计划。"},
+          {"en": "But, says Chomka, such technology could miss the mark if it only offers “solutions to problems that don’t really exist”.", "zh": "但乔姆卡说，如果这类技术提供的只是“针对并不真正存在的问题的解决方案”，那它就可能达不到目的。"},
+          {"en": "“Payments being automatic” could be useful, he adds.", "zh": "他补充说，“自动支付”或许有用。"},
+          {"en": "But, in an expensive restaurant, “how quick do you need dinner to be?”", "zh": "但在一家昂贵的餐厅里，“你需要晚餐上得多快呢？”"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "That attachment to the human art of hospitality will be heartening for staff who see automation as a threat to jobs.", "zh": "人们对待客之道中人情味的这份眷恋，会让那些把自动化视为饭碗威胁的员工感到振奋。"},
+          {"en": "“Unite is concerned that without safeguards, any benefits will bypass workers in low-paying jobs, such as waiters,” says the union’s London regional officer, Dave Turnbull.", "zh": "“Unite 工会担心，如果没有保障措施，任何好处都会与服务员等低薪岗位的员工无缘，”该工会伦敦地区干事戴夫·特恩布尔说。"},
+          {"en": "“We’re urging Members of Parliament to ensure automation does not just benefit a wealthy few like previous industrial revolutions.”", "zh": "“我们正敦促议员们确保自动化不会像以往的工业革命那样，只让少数富人受益。”"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "The industry principle is that automation will allow it to redeploy staff more effectively.", "zh": "业界的原则是，自动化将使其能够更有效地重新调配员工。"},
+          {"en": "Jobs will change, if not immediately decrease in number.", "zh": "工作岗位即便不会马上减少，也会发生变化。"},
+          {"en": "“Self-order screens mean more demand for people front-of-house.", "zh": "“自助点餐屏意味着前厅需要更多人手。"},
+          {"en": "Last year, we recruited 1,000 new managers,” says McDonald’s COO, Jason Clark.", "zh": "去年我们招聘了 1000 名新经理，”麦当劳首席运营官杰森·克拉克说。"},
+          {"en": "Caliburger has a programme to retrain staff as robot engineers or “chef techs”.", "zh": "Caliburger 有一项计划，把员工重新培训成机器人工程师或“厨师技术员”。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "But ultimately the chance to reduce overheads (管理费用) by employing fewer people or at lower rates will be what attracts big brands to technology.", "zh": "但归根结底，通过少雇人或压低薪酬来减少管理费用的机会，才是吸引大品牌拥抱技术的原因。"},
+          {"en": "Invariably, over the next 10 years, jobs will go in conventional bricks-built restaurants, not least because automation will boost their rapidly growing rival: delivery.", "zh": "未来 10 年里，传统实体餐厅的工作岗位必然会减少，一个重要原因是自动化将助推它们迅速壮大的对手：外卖。"},
+          {"en": "Companies such as Domino and Just Eat have both experimented with robot and drone delivery, which is already legal in Reykjavik, Iceland.", "zh": "达美乐和 Just Eat 等公司都已试验过机器人和无人机送餐，这在冰岛雷克雅未克已经合法。"},
+          {"en": "“Robot food deliveries are the future,” says Noel Sharkey.", "zh": "“机器人送餐就是未来，”诺埃尔·夏基说。"},
+          {"en": "“Small, 4 mph ground robots are safe and will work 24 hours a day.”", "zh": "“时速 4 英里的小型地面机器人很安全，而且能一天 24 小时工作。”"}
+        ]},
+        {"label": "P", "sentences": [
+          {"en": "Combined with machine learning of anticipated order volumes and the minute-by-minute cooking data generated by systems such as QSR, that robot fleet could deliver almost instantly.", "zh": "结合机器学习对预期订单量的预测，以及 QSR 等系统产生的逐分钟烹饪数据，这支机器人车队几乎可以即时送达。"},
+          {"en": "“Restaurants will prepare food ahead of orders coming in,” predicts Just Eat’s director of engineering, Daniel Richardson.", "zh": "“餐厅会在订单到来之前就把食物准备好，”Just Eat 的工程总监丹尼尔·理查森预测道。"},
+          {"en": "“I’ll be able to say ‘Let’s have pizza’ to my family, my intelligent assistant will hear and 10 minutes later the food will be at my door.”", "zh": "“我对家人说一句‘咱们吃比萨吧’，我的智能助手就会听到，10 分钟后食物就会送到家门口。”"},
+          {"en": "No one is putting an exact date on it yet.", "zh": "目前还没有人能给出确切的时间。"},
+          {"en": "But in the dining room and on your doorstep, the robots are coming.", "zh": "但无论是在餐厅里还是在你家门口，机器人都正在到来。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Many see friendships as a comfort blanket: a shoulder to cry on, a reliable soul to confide in.", "zh": "很多人把友谊看作一条“安慰毯”：一个可以靠着哭泣的肩膀，一个可以倾诉心事的可靠知己。"},
+          {"en": "However, more often than not, in our eagerness to seek individual success, we lose friends along the way and that has become part of the process.", "zh": "然而，在急于追求个人成功的过程中，我们往往一路失去朋友，而这已经成了这一过程的一部分。"}
+        ]},
+        {"sentences": [
+          {"en": "The chaos and never-ending turmoil that accompanies everyday life is an aggressive obstacle in the pursuit of stable friendships.", "zh": "日常生活中的混乱与无休止的动荡，是追求稳定友谊路上的一大障碍。"},
+          {"en": "As students, we use this excuse to shrug off losing people who we once thought to be loved ones.", "zh": "作为学生，我们用这个借口，对失去那些曾被视为挚爱的人不以为意。"},
+          {"en": "Instead of viewing our lives as a race, where everyone is on their own path to some form of success, we must relearn to value the connections we make along the track.", "zh": "我们不应把人生看作一场赛跑——每个人都在各自的道路上奔向某种形式的成功——而必须重新学会珍视沿途建立的联系。"},
+          {"en": "We must reevaluate the harm of radical, individual freedom.", "zh": "我们必须重新审视极端个人自由的危害。"}
+        ]},
+        {"sentences": [
+          {"en": "Radical individualism elevates the freedom of the individual over the collective.", "zh": "极端个人主义把个人自由凌驾于集体之上。"},
+          {"en": "It argues, for instance, that universal healthcare, an example of collectivism, threatened the dream of many Americans.", "zh": "例如，它认为全民医保这种集体主义的做法威胁到了许多美国人的梦想。"}
+        ]},
+        {"sentences": [
+          {"en": "Many of us have fallen victim to an individualistic culture.", "zh": "我们中的许多人已经沦为个人主义文化的牺牲品。"},
+          {"en": "Society tends to celebrate personal achievement and commend it based on the assumption that winning or succeeding is a consequence of working harder than the next person.", "zh": "社会往往赞美个人成就并大加称颂，其背后的假设是：取胜或成功是比别人更努力的结果。"}
+        ]},
+        {"sentences": [
+          {"en": "As a society, we idolize the concept of “losing friends on the road to success”.", "zh": "我们整个社会都把“在成功路上失去朋友”这一观念奉若神明。"},
+          {"en": "I remember hearing in high school, “Don’t worry about losing friendships, just focus on study and getting into college.", "zh": "我记得高中时听人说过：“别担心失去友谊，只管专心学习、考上大学。"},
+          {"en": "That’s all that will matter in the long run,” a sentiment that is not unique to my experience.", "zh": "从长远看，只有这个才重要。”有这种经历的并不只有我一个。"},
+          {"en": "It’s preached in many success stories, and it’s embedded in the way we see growth.", "zh": "许多成功故事都在宣扬它，它也深深嵌入了我们看待成长的方式之中。"},
+          {"en": "Motivational speakers will push their audience to be complacent to the inevitable end of losing friends.", "zh": "励志演说家会鼓动听众坦然接受失去朋友这一不可避免的结局。"},
+          {"en": "Spend too much time with friends?", "zh": "和朋友待在一起的时间太多？"},
+          {"en": "You’re losing time better utilized on your achievements.", "zh": "那你就是在浪费本该更好地用于取得成就的时间。"},
+          {"en": "Invest time in your relationships?", "zh": "在人际关系上投入时间？"},
+          {"en": "Invest time in your work instead.", "zh": "还是把时间投入到工作中去吧。"}
+        ]},
+        {"sentences": [
+          {"en": "This constant need to succeed has blinded us from seeing through the whirlwind of change that accompanies our everyday lives.", "zh": "这种对成功的持续渴求，让我们看不清伴随日常生活的那场变化旋风。"},
+          {"en": "We are expected to tangibly succeed, earn awards, get higher positions, earn better grades.", "zh": "人们期望我们取得实实在在的成功：获奖、升职、取得更好的成绩。"},
+          {"en": "In order to succeed, we lose friends, and that has sadly become normalized.", "zh": "为了成功，我们失去了朋友，而可悲的是，这已经成了常态。"}
+        ]},
+        {"sentences": [
+          {"en": "We cannot be complacent with losing friendships because they are our anchors.", "zh": "我们不能对失去友谊听之任之，因为朋友是我们的锚。"}
+        ]},
+        {"sentences": [
+          {"en": "Yes, pursue success.", "zh": "是的，去追求成功吧。"},
+          {"en": "Challenge yourself.", "zh": "挑战自我。"},
+          {"en": "Push limits.", "zh": "突破极限。"},
+          {"en": "But contrary to all the self-proclaimed success experts, doing it alone does not make you more successful or any better than someone who achieved it with the help of others.", "zh": "但与那些自封的成功学专家所说的恰恰相反，单打独斗并不会让你比在他人帮助下取得成功的人更成功或更优秀。"}
+        ]},
+        {"sentences": [
+          {"en": "Put effort into fostering healthy relationships, and maintaining them through your busy schedule that seems like it leaves no time for anyone else.", "zh": "用心去培养健康的人际关系，即便日程繁忙、似乎腾不出时间给任何人，也要用心维系。"},
+          {"en": "Although we may be living in a society that treasures the independent pursuit of achievement, having people to support and love you on the way is far more important than any end result.", "zh": "尽管我们或许生活在一个推崇独立追求成就的社会里，但在这条路上有人支持你、爱你，远比任何最终结果都重要。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "During his acceptance speech for the Nobel Peace Prize, Martin Luther King Jr. said, “I believe that unarmed truth and unconditional love will have the final word in reality.”", "zh": "小马丁·路德·金在诺贝尔和平奖的获奖演说中说：“我相信，手无寸铁的真理和无条件的爱终将在现实中拥有最终的话语权。”"}
+        ]},
+        {"sentences": [
+          {"en": "More than five decades later, our society is still struggling to separate truth from fantasy, fact from fiction.", "zh": "五十多年过去了，我们的社会仍在艰难地分辨真相与幻想、事实与虚构。"},
+          {"en": "From disputes over the climate change to debates about how slavery is taught, America is at a crossroads.", "zh": "从关于气候变化的争论，到如何讲授奴隶制历史的辩论，美国正处在十字路口。"},
+          {"en": "And the battle for equity is at the heart of these vital conversations.", "zh": "而争取公平的斗争正是这些重要讨论的核心。"}
+        ]},
+        {"sentences": [
+          {"en": "Study after study shows that inequity has had appalling consequences.", "zh": "一项又一项研究表明，不公平已经造成了骇人的后果。"},
+          {"en": "A 2020 report by Citi indicated that “Black students could have increased their lifetime incomes $90 – $113 billion” if equity issues related to higher education had been adequately addressed over the past two decades.", "zh": "花旗集团 2020 年的一份报告指出，如果过去二十年里与高等教育相关的公平问题得到妥善解决，“黑人学生的终身收入本可以增加 900 亿到 1130 亿美元”。"}
+        ]},
+        {"sentences": [
+          {"en": "This statistic represents a flood of issues we’ve failed to confront as a nation.", "zh": "这一统计数据反映出我们作为一个国家未能正视的大量问题。"},
+          {"en": "It also highlights one truth: We’re missing out on valuable opportunities to bridge the differences that divide us.", "zh": "它还凸显了一个事实：我们正在错失弥合分歧的宝贵机会。"},
+          {"en": "However, by honoring King’s legacy, we can get our country back on the path toward true equity.", "zh": "然而，通过传承金的遗志，我们可以让国家重新走上通往真正公平的道路。"}
+        ]},
+        {"sentences": [
+          {"en": "Students — and adults for that matter — simply cannot understand the conflicts we have today without understanding what caused them in the first place.", "zh": "学生——其实成年人也一样——如果不了解当今种种冲突最初因何而起，就根本无法理解这些冲突。"},
+          {"en": "That means we have a responsibility to help them make connections between US history and current events.", "zh": "这意味着我们有责任帮助他们把美国历史与时事联系起来。"},
+          {"en": "It also means giving them the tools they need to address inequity and bias in their own lives.", "zh": "这也意味着要给他们提供所需的工具，去应对自己生活中的不公与偏见。"},
+          {"en": "Adherence to these principles, along with a commitment to truthful dialogue, can help every student better appreciate how far we’ve come and more clearly see the roads we have yet to travel.", "zh": "坚持这些原则，再加上致力于坦诚对话，可以帮助每个学生更好地认识到我们已经走了多远，也更清楚地看到我们还有多长的路要走。"},
+          {"en": "With more truthful analysis of the need for more qualified, diverse educators, we can improve our recruiting, training, and retention strategies for schools across the country.", "zh": "只要更如实地分析对更多合格、多元的教育工作者的需求，我们就能改进全国各地学校的招聘、培训和留用策略。"}
+        ]},
+        {"sentences": [
+          {"en": "Unfortunately, our deeply rooted divisions are delaying these advancements.", "zh": "遗憾的是，我们根深蒂固的分裂正在拖延这些进步。"},
+          {"en": "A recent survey found that 77 percent of Americans believe the nation is “more divided than ever before”.", "zh": "最近的一项调查发现，77% 的美国人认为国家“比以往任何时候都更加分裂”。"},
+          {"en": "But reports of increased polarization shouldn’t persuade us to look away from one another.", "zh": "但有关两极分化加剧的报道不应让我们彼此回避。"},
+          {"en": "Instead, they should compel us to address our shared issues head-on.", "zh": "相反，它们应该促使我们直面共同的问题。"}
+        ]},
+        {"sentences": [
+          {"en": "We are not, as some would suggest, living in a “post-racial society”.", "zh": "我们并不像某些人说的那样，生活在一个“后种族社会”里。"},
+          {"en": "We simply cannot afford to keep our heads buried in the sand when it comes to racial inequity.", "zh": "在种族不平等问题上，我们根本承受不起继续把头埋在沙子里的代价。"},
+          {"en": "Unless we get honest about intolerance, bias, and how these social diseases impact the ways we treat one another, injustice will continue to haunt us.", "zh": "除非我们坦诚面对偏狭、偏见，以及这些社会弊病如何影响我们彼此相待的方式，否则不公正将继续困扰我们。"},
+          {"en": "But our children and our grandchildren deserve better.", "zh": "而我们的子孙后代理应拥有更好的未来。"}
+        ]},
+        {"sentences": [
+          {"en": "On this Martin Luther King Day and beyond, let’s commit to working together to disrupt the status quo.", "zh": "在这个马丁·路德·金纪念日以及今后的日子里，让我们下定决心齐心协力，打破现状。"},
+          {"en": "Let’s continue to build a better, more inclusive nation; and in the words of Martin Luther King Jr., “A society at peace with itself, a society that can live with its conscience.”", "zh": "让我们继续建设一个更美好、更包容的国家；用小马丁·路德·金的话来说，那将是“一个与自身和谐相处的社会，一个能够问心无愧的社会”。"}
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "cet6-2021-06-3",
+  "title": "2021年6月 六级真题 第3套",
+  "category": "CET-6",
+  "date": "2021-06",
+  "source": "2021年6月六级真题(第3套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · What Are the Ethics of CGI Actors-And Will They Replace Real Ones?",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Digital humans are coming to a screen near you.", "zh": "数字人即将出现在你身边的屏幕上。"},
+          {"en": "As computer-generated imagery (CGI) has become cheaper and more sophisticated, the film industry can now convincingly recreate people on screen—even actors who have been dead for decades.", "zh": "随着电脑生成图像（CGI）变得成本更低、技术更成熟，电影业如今能在银幕上逼真地重现人物——甚至是已去世几十年的演员。"},
+          {"en": "The technology's ability to effectively keep celebrities alive beyond the grave is raising questions about public legacies and image rights.", "zh": "这项技术能有效地让名人在死后继续“活着”，这也引发了关于公众遗产和肖像权的种种疑问。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Late in 2019, it was announced that US actor James Dean, who died in 1955, will star in a Vietnam War film scheduled for release later this year.", "zh": "2019 年年底有消息宣布，1955 年去世的美国演员詹姆斯·迪恩将主演一部越南战争题材影片，该片计划于今年晚些时候上映。"},
+          {"en": "In the film, which will be called Finding Jack, Dean will be recreated on screen with CGI based on old footage and photographs, with another actor voicing him.", "zh": "这部影片名为《寻找杰克》，片中迪恩将依据旧影像资料和照片，用 CGI 在银幕上重现，并由另一位演员为他配音。"},
+          {"en": "The news was met with excitement by those keen to see Dean digitally brought back to life for only his fourth film, but it also drew sharp criticism.", "zh": "那些渴望看到迪恩以数字方式“复活”、出演他仅有的第四部电影的人对这一消息感到兴奋，但它也招致了尖锐的批评。"},
+          {"en": "\"This is puppeteering the dead for their fame alone,\" actress Zelda Williams wrote on Twitter.", "zh": "“这纯粹是借他们的名气操纵死者，”女演员塞尔达·威廉姆斯在推特上写道。"},
+          {"en": "\"It sets such an awful precedent for the future of performance.\"", "zh": "“这为表演艺术的未来开了一个极其糟糕的先例。”"},
+          {"en": "Her father, Robin Williams, who died in 2014, was keen to avoid the same fate.", "zh": "她的父亲罗宾·威廉姆斯于 2014 年去世，他生前极力想避免同样的命运。"},
+          {"en": "Before his death, he filed a deed protecting the use of his image until 2039, preventing others from recreating him using CGI to appear in a film, TV show or as a hologram.", "zh": "去世前，他提交了一份契约，保护自己的肖像使用权直至 2039 年，防止他人用 CGI 重现他，让他出现在电影、电视节目中，或以全息影像的形式出现。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "The James Dean film is a way to keep the actor's image relevant for younger generations, says Mark Roesler of CMG Worldwide, the firm that represents Dean's estate.", "zh": "代理迪恩遗产事务的 CMG Worldwide 公司的马克·罗斯勒说，这部詹姆斯·迪恩的电影是让这位演员的形象对年轻一代仍有意义的一种方式。"},
+          {"en": "\"I think this is the beginning of an entire wave,\" says Travis Cloyd, CEO of Worldwide XR, one of the companies behind the digital recreation of Dean.", "zh": "“我认为这是一整波浪潮的开端，”Worldwide XR 公司的首席执行官特拉维斯·克洛伊德说，该公司是参与迪恩数字重现的公司之一。"},
+          {"en": "\"Moving into the future, we want James Dean to be brought into different gaming environments, or different virtual reality environments, or augmented reality environments,\" he says.", "zh": "“面向未来，我们希望把詹姆斯·迪恩带入不同的游戏环境，或不同的虚拟现实环境，或增强现实环境，”他说。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Other actors have been revived, with the permission of their estates, for advertising purposes: for example, a 2011 advertisement for Dior featured contemporary actress Charlize Theron alongside iconic 20th-century stars Marilyn Monroe, Grace Kelly and Marlene Dietrich.", "zh": "其他演员也曾在获得其遗产管理人许可的情况下，为广告目的被“复活”：例如，2011 年一则迪奥广告让当代女演员查理兹·塞隆与 20 世纪的标志性明星玛丽莲·梦露、格蕾丝·凯利和玛琳·黛德丽同框。"},
+          {"en": "Later, Audrey Hepburn was digitally recreated for a chocolate commercial in 2013.", "zh": "后来，奥黛丽·赫本在 2013 年被数字技术重现，用于一则巧克力广告。"},
+          {"en": "In the same year, a CGI Bruce Lee appeared in a Chinese-language ad for a whisky brand, which offended many fans because Lee was widely known not to drink alcohol at all.", "zh": "同年，一个 CGI 李小龙出现在某威士忌品牌的中文广告中，这冒犯了许多粉丝，因为众所周知李小龙滴酒不沾。"},
+          {"en": "\"In the last five years, it's become more affordable and more achievable in a whole movie,\" says Tim Webber at UK visual effects firm Framestore, the company behind the Hepburn chocolate ad.", "zh": "“过去五年里，它的成本降低了，整部电影里运用的可行性也更高了，”英国视觉效果公司 Framestore 的蒂姆·韦伯说，赫本那则巧克力广告正是该公司制作的。"},
+          {"en": "Framestore used body doubles with resemblance to Hepburn's facial structure and body shape as a framework for manual animation.", "zh": "Framestore 使用了面部结构和体型与赫本相似的身体替身，作为手动动画制作的框架。"},
+          {"en": "The process was extremely difficult and expensive, says Webber, but the technology has moved on.", "zh": "韦伯说，这个过程极其困难且昂贵，但技术已经向前发展了。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Now, a person can be animated from scratch.", "zh": "现在，可以完全从零开始制作一个人的动画。"},
+          {"en": "\"If they're alive today, you can put them in scanning rigs, you can get every detail of their body analysed very carefully and that makes it much easier, whereas working from available photographs is tricky,\" says Webber, who won an Academy Award for his visual effects work on the 2013 film Gravity.", "zh": "“如果他们今天还在世，你可以把他们放进扫描设备，非常仔细地分析他们身体的每一个细节，这就容易得多；而根据现有的照片来做则很棘手，”韦伯说。他凭 2013 年电影《地心引力》的视觉效果工作获得过奥斯卡奖。"},
+          {"en": "\"I also see a lot of actors today who will have the desire to take advantage of this technology: to have their likeness captured and stored for future content,\" says Cloyd.", "zh": "“我也看到如今有很多演员想利用这项技术：把自己的肖像采集并储存下来，供未来的内容使用，”克洛伊德说。"},
+          {"en": "\"They foresee this being something that could give their estates and give their families the ability to make money from their likeness when they're gone.\"", "zh": "“他们预见到，这能让他们的遗产管理方和家人有能力在他们离世后靠他们的肖像赚钱。”"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "A hidden hazard of digitally recreating a deceased celebrity is the risk of damaging their legacy.", "zh": "对已故名人进行数字重现的一个潜在危险，是损害他们的遗产形象。"},
+          {"en": "\"We have to respect the security and the integrity of rights holders,\" says John Canning at Digital Domain, a US firm that created a hologram rapper Tupac Shakur, which appeared at the Coachella music festival in 2012, 15 years after his death.", "zh": "“我们必须尊重权利人的安全及其权益的完整性，”Digital Domain 公司的约翰·坎宁说。这家美国公司制作了全息说唱歌手图帕克·沙库尔，他在去世 15 年后于 2012 年科切拉音乐节上亮相。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "Legally, a person's rights to control the commercial use of their name and image beyond their death differ between and even within countries.", "zh": "在法律上，一个人对死后其姓名和肖像商业使用的控制权，在国与国之间、甚至在一国之内都不相同。"},
+          {"en": "In certain US states, for example, these rights are treated similarly to property rights, and are transferable to a person's heirs.", "zh": "例如，在美国某些州，这些权利被视同财产权对待，可以转让给继承者。"},
+          {"en": "In California; under the Celebrities Rights Act, the personality rights for a celebrity last for 70 years after their death.", "zh": "在加利福尼亚州，根据《名人权利法》，名人的形象权在其去世后持续 70 年。"},
+          {"en": "\"We've got a societal debate going on about access to our public commons, as it were, about famous faces,\" says Lilian Edwards at Newcastle University, UK.", "zh": "“可以说，我们正在进行一场关于公共资源使用权的社会辩论，关于名人面孔的使用权，”英国纽卡斯尔大学的莉莲·爱德华兹说。"},
+          {"en": "Should the public be allowed to use or reproduce images of famous people, given how iconic they are?", "zh": "鉴于名人形象如此具有标志性，公众是否应该被允许使用或复制他们的图像？"},
+          {"en": "And what is in the best interest of a deceased person's legacy may conflict with the desires of their family or the public, says Edwards.", "zh": "爱德华兹说，而对一位逝者遗产最有利的做法，可能与其家人或公众的愿望相冲突。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "A recreation, however lifelike, will never be indistinguishable from a real actor, says Webber.", "zh": "韦伯说，重现的形象无论多么逼真，都永远不可能与真人演员毫无区别。"},
+          {"en": "\"When we are bringing someone back, representing someone who is no longer alive on the screen, what we are doing is extremely sophisticated digital make-up,\" he says; \"A performance is a lot more than a physical resemblance.\"", "zh": "“当我们让某人回归，在银幕上再现一个已经不在世的人时，我们做的是极其复杂的数字化妆，”他说，“表演远不只是外貌相似。”"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "As it becomes easier to digitally recreate celebrities and to entirely manufacture on-screen identities, could this kind of technology put actors out of jobs?", "zh": "随着数字重现名人、在银幕上完全制造身份变得越来越容易，这类技术会不会让演员失业？"},
+          {"en": "\"I think actors are worried about this,\" says Edwards.", "zh": "“我认为演员们担心这一点，”爱德华兹说。"},
+          {"en": "\"But I think it will take a very long time.", "zh": "“但我认为这需要很长时间。"},
+          {"en": "\"This is partly because of the risk that viewers find virtual humans scary.", "zh": "“部分原因是存在观众觉得虚拟人可怕的风险。"},
+          {"en": "Edwards cites widespread backlash to the digital recreation of Carrie Fisher as a young Princess Leia in Rogue One, a trick later repeated in the recent Star Wars: The Rise of Skywalker, which was filmed after Fisher's death in 2016.", "zh": "爱德华兹举了《侠盗一号》中用数字技术重现年轻版莱娅公主（凯丽·费雪饰）所引发的广泛反对为例，这一手法后来又在最近的《星球大战：天行者崛起》中重演，该片是在费雪 2016 年去世后拍摄的。"},
+          {"en": "\"People didn't like it,\" she says.", "zh": "“人们不喜欢这样，”她说。"},
+          {"en": "\"They discovered the uncanny valley.\"", "zh": "“他们发现了恐怖谷。”"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "This refers to the idea that when objects trying to resemble humans aren't quite perfect, they can make viewers feel uneasy because they fall somewhere between obviously non-human and fully human.", "zh": "这指的是这样一种观点：当试图模仿人类的物体不十分完美时，会让观众感到不安，因为它们处在明显非人与完全像人之间的某个位置。"},
+          {"en": "\"That's always a danger when you're doing anything human or human-like,\" says Webber.", "zh": "“当你做任何与人类或类人形象有关的东西时，这种危险总是存在，”韦伯说。"},
+          {"en": "\"There're a thousand things that could go wrong with a computer-generated facial performance, and any one of those could make it fall into the uncanny valley,\" he says; \"Your brain just knows there's something wrong.\"", "zh": "“电脑生成的面部表演可能出错的地方有一千处，其中任何一处都可能让它掉进恐怖谷，”他说，“你的大脑就是知道哪里不对劲。”"},
+          {"en": "The problem often arises around the eyes or mouth, says Webber.", "zh": "韦伯说，问题往往出在眼睛或嘴巴周围。"},
+          {"en": "\"They're the areas that you look at when you're talking to someone.\"", "zh": "“它们是和别人说话时你会注视的部位。”"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "An unfamiliar digital human that has been created through CGI will also face the same challenge as an unknown actor: they don't have the appeal of an established name.", "zh": "通过 CGI 创造出来的陌生数字人也会面临与不知名演员相同的挑战：他们没有成名人物那样的吸引力。"},
+          {"en": "\"You have to spend substantial capital in creating awareness around their likeness and making sure people are familiar with who they are,\" says Cloyd.", "zh": "“你必须投入大量资金，围绕他们的形象建立认知度，并确保人们熟悉他们是谁，”克洛伊德说。"},
+          {"en": "This is now starting to happen.", "zh": "现在这种情况已经开始出现。"},
+          {"en": "\"The way you pre-sell a movie in a foreign market is based on relevant talent,\" he says.", "zh": "“在海外市场预售一部电影，靠的是相关的演职人员，”他说。"},
+          {"en": "\"I think we're a long way away from having virtual beings that have the ability to pre-sell content.\"", "zh": "“我认为，我们离拥有能够预售内容的虚拟人物还差得很远。”"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "Webber expects that we will see more digital humans on screen.", "zh": "韦伯预计，我们会在银幕上看到更多数字人。"},
+          {"en": "\"It's happening because it can happen,\" he says.", "zh": "“它之所以发生，是因为它能够发生，”他说。"},
+          {"en": "Referring to a line from JurassicPark, he adds: \"People are too busy thinking about what they c an do to think about whether they should do it.\"", "zh": "他引用《侏罗纪公园》里的一句台词补充道：“人们太忙于思考自己能做什么，而没去想自己该不该做。”"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "You can't see it, smell it, or hear it, and people disagree on how precisely to define it, or where exactly it comes from.", "zh": "你看不见它，闻不到它，也听不到它；至于究竟该如何准确地定义它、它究竟源自何处，人们意见不一。"},
+          {"en": "It isn't a school subject or an academic discipline, but it can be learned.", "zh": "它不是一门学校课程，也不是一门学科，但它是可以学会的。"},
+          {"en": "It is a quality that is required of artists, but it is also present in the lives of scientists and entrepreneurs.", "zh": "它是艺术家必备的一种品质，但也存在于科学家和企业家的生活中。"},
+          {"en": "All of us benefit from it and we thrive mentally and spiritually when we are able to wield it.", "zh": "我们所有人都从中受益；当我们能够运用它时，我们在心智上和精神上都会蓬勃成长。"},
+          {"en": "It is a delicate thing, easily stamped out; in fact, it flourishes most fully when people are playful and childlike.", "zh": "它很脆弱，容易被扼杀；事实上，当人们爱玩、保有童心时，它才最充分地绽放。"},
+          {"en": "Meanwhile, it works best in conjunction with deep knowledge and expertise.", "zh": "与此同时，它与深厚的知识和专业技能相结合时效果最佳。"}
+        ]},
+        {"sentences": [
+          {"en": "This mysterious-but teachable-quality is creativity, the subject of a recently-published report by Durham Commission on Creativity and Education; The report concludes that creativity-should not inhabit the school curriculum only as it relates to drama, music, art and other obviously creative subjects, but that creative thinking ought to run through all of school life, infusing the way humanities and natural sciences are learned.", "zh": "这种神秘却可教的东西就是创造力，它正是达勒姆创造力与教育委员会最近发布的一份报告的主题；该报告的结论是：创造力不应只以戏剧、音乐、艺术和其他显然具有创造性的学科的形式存在于学校课程之中，创造性思维还应贯穿整个学校生活，融入人文学科和自然科学的学习方式之中。"}
+        ]},
+        {"sentences": [
+          {"en": "The authors, who focus on education in England, offer a number of sensible recommendations, some of which are an attempt to alleviate the uninspiring and fact-based approach to education that has crept into policy in recent years.", "zh": "报告作者关注的是英格兰的教育，他们提出了若干合理的建议，其中一些旨在削弱近年来悄然渗入政策的那种枯燥乏味、以事实为本的教育方式。"},
+          {"en": "When children are regarded as vessels to be filled with facts, creativity does not prosper; nor does it when teachers' sole objective is coaching children towards exams.", "zh": "当孩子被视为需要填满事实的容器时，创造力便无法兴盛；当教师的唯一目标是把孩子训练去应考时，同样如此。"},
+          {"en": "One suggestion from the commission is a network of teacher-led \"creativity collaboratives\", along the lines of existing maths hubs, with the aim of supporting teaching for creativity through the school curriculum.", "zh": "该委员会的一项建议是建立一个由教师主导的“创造力协作组”网络，参照现有数学中心的模式，目的是通过学校课程支持创造力教学。"},
+          {"en": "Nevertheless, it is arts subjects through which creativity can most obviously be fostered.", "zh": "不过，创造力显然最能通过艺术类科目得到培养。"},
+          {"en": "The value placed on them by the independent education sector is clear.", "zh": "私立教育界对它们的重视显而易见。"},
+          {"en": "One only has to look at the remarkable arts facilities at Britain's top private schools to comprehend this.", "zh": "只要看看英国顶尖私立学校那些一流的艺术设施，就能明白这一点。"},
+          {"en": "But in the state sector the excessive focus on English, maths and science threatens to crush arts subjects; meanwhile, reduced school budgets mean diminishing extracurricular activities.", "zh": "但在公立教育领域，对英语、数学和科学的过度重视有可能压垮艺术科目；与此同时，学校预算削减意味着课外活动不断减少。"},
+          {"en": "There has been a 28.1 % decline in students taking creative subjects at high schools since 2014, though happily, art and design have seen a recent increase.", "zh": "自 2014 年以来，高中选修创造性科目的学生人数下降了 28.1%，不过令人欣慰的是，艺术与设计近来有所回升。"}
+        ]},
+        {"sentences": [
+          {"en": "This discrepancy between state and private education is a matter of social justice.", "zh": "公立教育与私立教育之间的这种差距关乎社会公平。"},
+          {"en": "It is simply wrong and unfair that most children have a fraction of the access to choirs, orchestras, art studios and drama that their more privileged peers enjoy.", "zh": "大多数孩子能接触合唱团、管弦乐队、画室和戏剧的机会，只是那些条件更优越的同龄人所享有的一小部分，这完全是错误且不公平的。"},
+          {"en": "As lives are affected by any number of looming challenges-climate crisis, automation in the workplace-humans are going to need creative thinking more than ever.", "zh": "随着人们的生活受到诸多迫在眉睫的挑战——气候危机、工作场所的自动化——的影响，人类将比以往任何时候都更需要创造性思维。"},
+          {"en": "For all of our sakes, creativity in education, and for all, must become a priority.", "zh": "为了我们所有人，教育中的创造力——而且是面向所有人的创造力——必须成为优先事项。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Emulating your conversation partner's actions is a common human behavior classified as \"mirroring\" and has been known and studied by psychologists for years.", "zh": "模仿交谈对象的动作是一种常见的人类行为，被归类为“镜像”，多年来一直为心理学家所了解和研究。"},
+          {"en": "We all tend to subconsciously copy gestures of people we like.", "zh": "我们往往都会下意识地模仿自己喜欢的人的手势。"},
+          {"en": "But why do we act like this?", "zh": "但我们为什么会这样做呢？"}
+        ]},
+        {"sentences": [
+          {"en": "As a rule, mirroring means that conversationalists enjoy their communication and that there's a certain level of agreement between them.", "zh": "一般来说，镜像意味着交谈双方享受彼此的交流，而且彼此之间存在一定程度的共识。"},
+          {"en": "The topic of discussion is equally interesting for both and they know their interests meet.", "zh": "讨论的话题对双方来说同样有趣，他们也知道彼此兴趣相投。"}
+        ]},
+        {"sentences": [
+          {"en": "Repeating someone's behavior is typical of talented communicators, not always because the person is sympathetic, but because there is a goal to be achieved.", "zh": "重复别人的行为是有天赋的沟通者的典型做法，这并不总是因为对方讨人喜欢，而是因为要达到某个目标。"},
+          {"en": "This way new idols have been brought to the stage: politicians, celebrities, and other big names.", "zh": "新的偶像就这样被送上了舞台：政治家、名人和其他大人物。"},
+          {"en": "Popular culture makes people want to look popular, and act and speak like popular people.", "zh": "流行文化让人们想要显得受欢迎，并像受欢迎的人那样行事和说话。"}
+        ]},
+        {"sentences": [
+          {"en": "Nowadays celebrities steal lyrics from each other and struggle with copyright violation accusations or straightforwardly claim themselves to be the authors, even though all the work was done by other people.", "zh": "如今名人互相抄袭歌词，又要应对侵犯版权的指控，或者干脆自称作者，尽管全部作品都是别人完成的。"},
+          {"en": "Among celebrities, it's trendy nowadays to use their own speech writers as politicians do.", "zh": "在名人圈里，如今像政治家那样使用自己的演讲稿撰写人是一种时髦。"},
+          {"en": "The so-called \"ghostwriting\" can take various forms: books, articles, autobiographies, and even social media posts.", "zh": "所谓的“代笔”可以有多种形式：书籍、文章、自传，甚至社交媒体帖子。"}
+        ]},
+        {"sentences": [
+          {"en": "Who is a true copycat and who gets copycatted?", "zh": "谁是真正的抄袭者，谁又是被抄袭的人？"},
+          {"en": "Sometimes, it is a hard nut to crack without an expert's help.", "zh": "有时，没有专家的帮助就很难弄清楚。"},
+          {"en": "But new authorship defending methods based on identifying individual writing patterns are already here.", "zh": "但基于识别个人写作模式的新式作者身份认定方法已经问世。"},
+          {"en": "Their aim is to protect intellectual property.", "zh": "它们的目的是保护知识产权。"},
+          {"en": "Using scientific methods, some of them can define authorship with 85 % accuracy.", "zh": "其中一些方法运用科学手段，能以 85% 的准确率判定作者身份。"}
+        ]},
+        {"sentences": [
+          {"en": "Writing is not an easy craft to master.", "zh": "写作不是一门容易掌握的技艺。"},
+          {"en": "If you want to write like a professional without plagiarism, there are a few lessons to learn and the first one is: \"Copy from one, it's plagiarism; copy from two, it's research.\"", "zh": "如果你想写得像专业人士又不构成抄袭，有几课要学，第一课是：“抄一个人是抄袭，抄两个人是研究。”"},
+          {"en": "The correct interpretation of this statement is not about copying, but rather about creating your own style.", "zh": "对这句话的正确理解不在于抄袭，而在于创造你自己的风格。"},
+          {"en": "When you study an author's writing style, don't stop on a single one, but explore numerous styles instead.", "zh": "当你研究一位作家的写作风格时，不要只停留在一个作家身上，而要探索众多风格。"},
+          {"en": "Examine types of sentences they use, pay attention to their metaphors, and focus on stories you feel you could write a pretty cool sequel to.", "zh": "考察他们使用的句子类型，留意他们的比喻，并专注于那些你觉得能写出很酷续篇的故事。"}
+        ]},
+        {"sentences": [
+          {"en": "Imitation is rather paradoxical.", "zh": "模仿是相当矛盾的。"},
+          {"en": "As an integral part of learning, it brings about positive changes, making people develop and grow.", "zh": "作为学习不可或缺的一部分，它带来积极的变化，使人得以发展和成长。"},
+          {"en": "However, it may do a lot of harm.", "zh": "然而，它也可能造成很大伤害。"},
+          {"en": "Copying someone's thoughts, ideas or inventions is completely unacceptable.", "zh": "抄袭别人的思想、想法或发明是完全不可接受的。"},
+          {"en": "It infringes on intellectual property rights of others.", "zh": "它侵犯他人的知识产权。"},
+          {"en": "Still, many things we do are about copying others one way or another.", "zh": "不过，我们做的许多事情多多少少都涉及模仿别人。"},
+          {"en": "So if you want to compliment someone on the work they have done and imitate it, just make sure you do it the right way to avoid committing plagiarism.", "zh": "所以，如果你想称赞某人完成的工作并加以模仿，就一定要确保方式正确，以免构成抄袭。"}
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "cet6-2019-06-3",
+  "title": "2019年6月 六级真题 第3套",
+  "category": "CET-6",
+  "date": "2019-06",
+  "source": "2019年6月六级真题(第3套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · The future of personal satellite technology is here—are we ready for it?",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Satellites used to be the exclusive playthings of rich governments and wealthy corporations.", "zh": "卫星曾经是富裕政府和富有公司的专属玩物。"},
+          {"en": "But increasingly, as space becomes more democratized, they are coming within reach of ordinary people.", "zh": "但随着太空变得越来越民主化，卫星也日益进入普通人力所能及的范围。"},
+          {"en": "Just like drones (无人机) before them, miniature satellites are beginning to fundamentally transform our conceptions of who gets to do what up above our heads.", "zh": "就像之前的无人机一样，微型卫星正开始从根本上改变我们的观念：谁能在我们头顶上方做什么。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "As a recent report from the National Academy of Sciences highlights, these satellites hold tremendous potential for making satellite-based science more accessible than ever before.", "zh": "正如美国国家科学院最近的一份报告所强调的，这些卫星具有巨大潜力，能让基于卫星的科学研究比以往任何时候都更容易参与。"},
+          {"en": "However, as the cost of getting your own satellite in orbit drops sharply, the risks of irresponsible use grow.", "zh": "然而，随着把自己的卫星送入轨道的成本急剧下降，不负责任使用的风险也在增长。"},
+          {"en": "The question here is no longer “Can we?” but “Should we?”", "zh": "这里的问题已不再是“我们能不能做？”，而是“我们该不该做？”。"},
+          {"en": "What are the potential downsides of having a slice of space densely populated by equipment built by people not traditionally labeled as “professionals”?", "zh": "如果有一片太空被那些传统上不被视为“专业人士”的人所制造的设备密集占据，会有什么潜在的不利之处？"},
+          {"en": "And what would the responsible and beneficial development and use of this technology actually look like?", "zh": "那么，负责任且有益地开发和使用这项技术究竟会是什么样子？"},
+          {"en": "Some of the answers may come from a nonprofit organization that has been building and launching amateur satellites for nearly 50 years.", "zh": "有些答案或许来自一家非营利组织，它近 50 年来一直在建造和发射业余卫星。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Having your personal satellite launched into orbit might sound like an idea straight out of science fiction.", "zh": "把自己的个人卫星送入轨道，听起来像是直接从科幻小说里冒出来的想法。"},
+          {"en": "But over the past few decades a unique class of satellites has been created that fits the bill: CubeSats.", "zh": "但在过去几十年里，一类独特的卫星被创造出来，正好满足这一设想：立方星。"},
+          {"en": "The “Cube”here simply refers to the satellite's shape.", "zh": "这里的“立方”只是指卫星的形状。"},
+          {"en": "The most common CubeSat is a 10cm cube, so small that a single CubeSat could easily be mistaken for a paperweight on your desk.", "zh": "最常见的立方星是一个 10 厘米的立方体，小到单颗立方星很容易被误当成你桌上的镇纸。"},
+          {"en": "These mini-satellites can fit in a launch vehicle's formerly “wasted space.”", "zh": "这些微型卫星可以装进运载火箭过去“被浪费的空间”里。"},
+          {"en": "Multiples can be deployed in combination for more complex missions than could be achieved by one CubeSat alone.", "zh": "多颗立方星可以组合部署，执行单颗立方星无法完成的更复杂任务。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Within their compact bodies these minute satellites are able to house sensors and communications receivers/transmitters that enable operators to study Earth from space, as well as space around Earth.", "zh": "这些微小的卫星在紧凑的机身内可以装载传感器和通信接收/发射装置，使操作人员能够从太空研究地球，也能研究地球周围的太空。"},
+          {"en": "They’re primarily designed for Low Earth Orbit (LEO)—an easily accessible region of space from around 200 to 800 miles above Earth, where human-tended missions like the Hubble Space Telescope and the International Space Station (ISS) hang out.", "zh": "它们主要设计用于低地球轨道（LEO）——这是距地球约 200 至 800 英里、易于到达的一片太空区域，哈勃空间望远镜和国际空间站（ISS）等由人照管的航天任务就运行在那里。"},
+          {"en": "But they can attain more distant orbits; NASA plans for most of its future Earth-escaping payloads (to the moon and Mars especially) to carry CubeSats.", "zh": "但它们也能进入更远的轨道；NASA 计划未来大多数脱离地球的有效载荷（尤其是前往月球和火星的）都搭载立方星。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Because they're so small and light, it costs much less to get a CubeSat into Earth’s orbit than a traditional communications or GPS satellite.", "zh": "由于立方星又小又轻，把一颗立方星送入地球轨道的成本，远低于把一颗传统通信卫星或 GPS 卫星送入轨道的成本。"},
+          {"en": "For instance, a research group here at Arizona State University recently claimed their developmental small CubeSats could cost as little as $3,000 to put in orbit.", "zh": "例如，亚利桑那州立大学这里的一个研究小组最近声称，把他们研发的小型立方星送入轨道，费用最低只需 3000 美元。"},
+          {"en": "This decrease in cost allows researchers, hobbyists and even elementary school groups to put simple instruments into LEO or even having them deployed from the ISS.", "zh": "成本的降低使研究人员、业余爱好者甚至小学团队都能把简单的仪器送入低地球轨道，甚至让它们从国际空间站上部署出去。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "The first CubeSat was created in the early 2000s, as a way of enabling Stanford graduate students to design, build, test and operate a spacecraft with similar capabilities to the USSR’s Sputnik (前苏联的人造卫星).", "zh": "第一颗立方星诞生于 2000 年代初，目的是让斯坦福大学的研究生能够设计、建造、测试和操作一个能力与苏联人造卫星相近的航天器。"},
+          {"en": "Since then, NASA, the National Reconnaissance Office and even Boeing have all launched and operated CubeSats.", "zh": "此后，NASA、美国国家侦察局甚至波音公司都发射并运营过立方星。"},
+          {"en": "There are more than 130 currently in operation.", "zh": "目前有 130 多颗在运行中。"},
+          {"en": "The NASA Educational Launch of Nano Satellite program, which offers free launches for educational groups and science missions, is now open to U.S. nonprofit corporations as well.", "zh": "NASA 的纳米卫星教育发射项目为教育团体和科学任务提供免费发射服务，现在也向美国非营利机构开放。"},
+          {"en": "Clearly, satellites are not just for rocket scientists anymore.", "zh": "显然，卫星不再只是火箭科学家才能碰的东西了。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "The National Academy of Sciences report emphasizes CubeSats' importance in scientific discovery and the training of future space scientists and engineers.", "zh": "美国国家科学院的报告强调了立方星在科学发现以及培养未来航天科学家和工程师方面的重要性。"},
+          {"en": "Yet it also acknowledges that widespread deployment of LEO CubeSats isn’t risk-free.", "zh": "但报告也承认，低地球轨道立方星的大规模部署并非没有风险。"},
+          {"en": "The greatest concern the authors raise is space debris—pieces of “junk”that orbit the earth, with the potential to cause serious damage if they collide with operational units, including the ISS.", "zh": "报告作者提出的最大担忧是太空碎片——环绕地球运行的“垃圾”碎块，一旦与包括国际空间站在内的在役航天器相撞，可能造成严重损坏。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Currently, there aren't many CubeSats and they're tracked closely.", "zh": "目前立方星数量并不多，而且受到密切跟踪。"},
+          {"en": "Yet as LEO opens up to more amateur satellites, they may pose an increasing threat.", "zh": "然而，随着低地球轨道向更多业余卫星开放，它们可能构成越来越大的威胁。"},
+          {"en": "As the report authors point out, even near-misses might lead to the “creation of a burdensome regulatory framework and affect the future disposition of science CubeSats.”", "zh": "正如报告作者所指出的，即便是险些相撞，也可能导致“建立繁琐的监管框架，并影响未来对科学立方星的安排”。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "CubeSat researchers suggest that now's the time to ponder unexpected and unintended possible consequences of more people than ever having access to their own small slice of space.", "zh": "立方星研究人员认为，现在正是思考以下问题的时机：前所未有地多的人拥有了属于自己的一小片太空，这可能带来哪些意想不到、并非有意造成的后果。"},
+          {"en": "In an era when you can simply buy a CubeSat kit off the shelf, how can we trust the satellites over our heads were developed with good intentions by people who knew what they were doing?", "zh": "在一个可以直接从货架上买一套立方星套件的时代，我们怎么能相信头顶上的那些卫星，是由心怀善意、又清楚自己在做什么的人研发出来的呢？"},
+          {"en": "Some “expert amateurs”in the satellite game could provide some inspiration for how to proceed responsibly.", "zh": "卫星领域的一些“专家级业余爱好者”或许能为我们如何负责任地推进这件事提供一些启示。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "In 1969, the Radio Amateur Satellite Corporation (AMSAT) was created in order to foster ham radio enthusiasts’ (业余无线电爱好者) participation in space research and communication.", "zh": "1969 年，业余无线电卫星公司（AMSAT）成立，目的是推动业余无线电爱好者参与太空研究与通信。"},
+          {"en": "It continued the efforts, begun in 1961, by Project OSCAR—a U.S.-based group that built and launched the very first nongovernmental satellite just four years after Sputnik.", "zh": "它延续了 OSCAR 项目于 1961 年开始的努力——这个总部位于美国的团体在苏联人造卫星上天仅四年后，就建造并发射了第一颗非政府卫星。"},
+          {"en": "As an organization of volunteers, AMSAT was putting “amateur”satellites in orbit decades before the current CubeSat craze.", "zh": "作为一个由志愿者组成的组织，AMSAT 早在当前立方星热潮出现的几十年前，就已经把“业余”卫星送入了轨道。"},
+          {"en": "And over time, its members have learned a thing or two about responsibility.", "zh": "随着时间的推移，其成员对责任这件事也颇有心得。"},
+          {"en": "Here, open-source development has been a central principle, Within the organization, AMSAT has a philosophy of open sourcing everything—making technical data on all aspects of their satellites fully available to everyone in the organization, and when possible, the public.", "zh": "在这里，开源开发一直是一项核心原则。在组织内部，AMSAT 秉持一切开源的理念——把卫星各方面的技术数据全部向组织内所有人公开，并在可能时向公众公开。"},
+          {"en": "According to a member of the team responsible for FOX 1-A, AMSAT's first CubeSat, this means that there s no way to sneak something like explosives or an energy emitter into an amateur satellite when everyone has access to the designs and implementation.", "zh": "据负责 AMSAT 第一颗立方星 FOX 1-A 的团队成员说，这意味着当所有人都能获取设计方案和实现细节时，就不可能把炸药或能量发射器之类的东西偷偷塞进一颗业余卫星里。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "However, they're more cautious about sharing information with nonmembers, as the organization guards against others developing the ability to hijack and take control of their satellites.", "zh": "不过，他们在与非成员分享信息时更为谨慎，因为该组织要防范别人发展出劫持并控制其卫星的能力。"},
+          {"en": "This form of “self-governance”is possible within long-standing amateur organizations that, over time, are able to build a sense of responsibility to community members, as well as society in general.", "zh": "这种形式的“自治”在历史悠久的业余组织内部是可行的，这些组织随着时间推移，能够培养出对社群成员乃至整个社会的责任感。"},
+          {"en": "But what happens when new players emerge, who don't have deep roots within the existing culture?", "zh": "但当新玩家出现、而他们在既有文化中并无深厚根基时，又会发生什么呢？"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "Hobbyists and students are gaining access to technologies without being part of a long-standing amateur establishment.", "zh": "爱好者和学生正在获得这些技术，却并不属于某个历史悠久的业余组织体系。"},
+          {"en": "They're still constrained by funders, launch providers and a series of regulations—all of which rein in what CubeSat developers can and cannot do.", "zh": "他们仍受到资助方、发射服务提供方和一系列法规的约束——这一切都限制着立方星开发者能做什么、不能做什么。"},
+          {"en": "But there's a danger they're ill-equipped to think through potential unintended consequences.", "zh": "但危险在于，他们并不具备充分的能力去周全思考潜在的意外后果。"},
+          {"en": "What these unintended consequences might be is admittedly far from clear.", "zh": "诚然，这些意外后果可能是什么，还远不清楚。"},
+          {"en": "Yet we know innovators can be remarkably creative with taking technologies in unexpected directions.", "zh": "但我们知道，创新者在把技术带向意想不到的方向时，可能极具创造力。"},
+          {"en": "Think of something as seemingly benign as the cellphone—we have microfinance and text-based social networking at one end of the spectrum, and improvised (临时制作的) explosive devices at the other.", "zh": "想想看似人畜无害的手机——一端是微型金融和基于短信的社交网络，另一端则是临时制作的爆炸装置。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "This is where a culture of social responsibility around CubeSats becomes important—not simply to ensure that physical risks are minimized, but to engage with a much larger community in anticipating and managing less obvious consequences of the technology.", "zh": "正因如此，围绕立方星形成一种社会责任文化才变得重要——不仅是为了确保把物理风险降到最低，也是为了与更广泛的群体一起，预判并管理这项技术那些不那么明显的后果。"},
+          {"en": "This is not an easy task.", "zh": "这并非易事。"},
+          {"en": "Yet the evidence from AMSAT and other areas of technology development suggests that responsible amateur communities can and do emerge around novel technologies.", "zh": "但来自 AMSAT 以及其他技术发展领域的证据表明，负责任的业余社群能够、也确实会围绕新技术而形成。"},
+          {"en": "The challenge here, of course, is ensuring that what an amateur communities considers to be responsible, actually is.", "zh": "当然，这里的挑战在于确保业余社群所认为的负责任，确实就是负责任的。"},
+          {"en": "Here's where there needs to be a much wider public conversation that extends beyond government agencies and scientific communities to include students, hobbyists, and anyone who may potentially stand to be affected by the use of CubeSat technology.", "zh": "正因如此，才需要一场范围广得多的公众讨论，它不仅涉及政府机构和科学界，还应把学生、爱好者以及任何可能受到立方星技术使用影响的人包括进来。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "When I re-entered the full-time workforce a few years ago after a decade of solitary self-employment, there was one thing I was looking forward to the most: the opportunity to have work friends once again.", "zh": "几年前，在独自单干十年之后，我重新回到全职工作岗位，当时我最期待的一件事就是：又能有机会拥有工作上的朋友了。"},
+          {"en": "It wasn’t until I entered the corporate world that I realized, for me at least, being friends with colleagues didn’t emerge as a priority at all.", "zh": "直到进入企业界，我才意识到，至少对我来说，与同事交朋友根本没有成为一件优先考虑的事。"},
+          {"en": "This is surprising when you consider the prevailing emphasis by scholars and trainers and managers on the importance of cultivating close interpersonal relationships at work.", "zh": "考虑到学者、培训师和管理者们普遍强调在工作中培养密切人际关系的重要性，这一点令人意外。"},
+          {"en": "So much research has explored the way in which collegial (同事的) ties can help overcome a range of workplace issues affecting productivity and the quality of work output such as team-based conflict, jealousy, undermining, anger, and more.", "zh": "大量研究探讨了同事关系如何帮助克服一系列影响生产力和工作产出质量的职场问题，比如团队冲突、嫉妒、暗中拆台、愤怒等等。"}
+        ]},
+        {"sentences": [
+          {"en": "Perhaps my expectations of lunches, water-cooler gossip and caring, deep-and-meaningful conversations were a legacy of the last time I was in that kind of office environment.", "zh": "也许，我对共进午餐、饮水机旁的闲聊以及关切的、深入而有意义的谈话的这些期待，是上一次身处那种办公环境时留下的余绪。"},
+          {"en": "Whereas now, as I near the end of my fourth decade, I realize work can be fully functional and entirely fulfilling without needing to be best mates with the people sitting next to you.", "zh": "而如今，年近四十的我意识到，工作完全可以运转良好、充满成就感，并不需要和坐在你旁边的人成为最好的朋友。"}
+        ]},
+        {"sentences": [
+          {"en": "In an academic analysis just published in the profoundly-respected Journal of Management, researchers have looked at the concept of “indifferent relationships”.", "zh": "在备受推崇的《管理学报》刚刚发表的一项学术分析中，研究者探讨了“淡漠关系”这一概念。"},
+          {"en": "It’s a simple term that encapsulates (概括) the fact that relationships at work can reasonably be non-intimate, inconsequential, unimportant and even, dare I say it, disposable or substitutable.", "zh": "这是个简单的说法，概括了这样一个事实：职场关系完全可以是不亲密的、无关紧要的、不重要的，甚至——恕我直言——是可以随意舍弃或替换的。"}
+        ]},
+        {"sentences": [
+          {"en": "Indifferent relationships are neither positive nor negative.", "zh": "淡漠关系既不是积极的，也不是消极的。"},
+          {"en": "The limited research conducted thus far indicates they’re especially dominant among those who value independence over cooperation, and harmony over confrontation.", "zh": "迄今为止为数不多的研究表明，在那些看重独立胜于合作、看重和谐胜于对抗的人当中，这种关系尤其占主导地位。"},
+          {"en": "Indifference is also the preferred option among those who are socially lazy.", "zh": "淡漠也是那些在社交上懒散的人更偏爱的选择。"},
+          {"en": "Maintaining relationships over the long term takes effort.", "zh": "长期维持关系需要付出努力。"},
+          {"en": "For some of us, too much effort.", "zh": "对我们中的一些人来说，这需要付出的努力太多了。"}
+        ]},
+        {"sentences": [
+          {"en": "As noted above, indifferent relationships may not always be the most helpful approach in resolving some of the issues that pop up at work.", "zh": "如上所述，在解决工作中突然冒出的一些问题时，淡漠关系未必总是最有帮助的方式。"},
+          {"en": "But there are nonetheless several empirically proven benefits.", "zh": "但尽管如此，它还是有几项经实证证明的好处。"},
+          {"en": "One of those is efficiency.", "zh": "其中之一就是效率。"},
+          {"en": "Less time chatting and socializing means more time working and churning (产出).", "zh": "闲聊和社交的时间少了，用来工作和产出的时间就多了。"}
+        ]},
+        {"sentences": [
+          {"en": "The other is self-esteem.", "zh": "另一个好处是自尊。"},
+          {"en": "As human beings, we’re primed to compare ourselves to each other in what is an anxiety-inducing phenomenon.", "zh": "作为人类，我们天生就习惯于相互比较，这是一种会引发焦虑的现象。"},
+          {"en": "Apparently, we look down on acquaintances more so than friends.", "zh": "显然，比起朋友，我们更看不起熟人。"},
+          {"en": "Since the former is most common among those inclined towards indifferent relationships, their predominance can bolster individuals’ sense of self-worth.", "zh": "由于前者（熟人）在倾向于淡漠关系的人当中最为常见，熟人的普遍存在可以增强个人的自我价值感。"}
+        ]},
+        {"sentences": [
+          {"en": "Ego aside, a third advantage is that the emotional neutrality of indifferent relationships has been found to enhance critical evaluation, to strengthen one’s focus on task resolution, and to gain greater access to valuable information.", "zh": "抛开自尊不谈，第三个优势是：研究发现，淡漠关系在情感上的中立性有助于提升批判性评价、增强人们对任务解决的专注，并让人更容易获得有价值的信息。"},
+          {"en": "None of that might be as fun as after-work socializing but, hey, I’ll take it anyway.", "zh": "这些也许都不如下班后的社交那么有趣，但是，嘿，我还是接受吧。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "In a few decades, artificial intelligence (AI) will surpass many of the abilities that we believe make us special.", "zh": "再过几十年，人工智能（AI）将超越许多我们自认为让自己与众不同的能力。"},
+          {"en": "This is a grand challenge for our age and it may require an “irrational” response.", "zh": "这是我们这个时代的一大挑战，或许需要一种“非理性”的应对。"}
+        ]},
+        {"sentences": [
+          {"en": "One of the most significant pieces of news from the US in early 2017 was the efforts of Google to make autonomous driving a reality.", "zh": "2017 年初美国最重要的新闻之一，就是谷歌力求让自动驾驶成为现实。"},
+          {"en": "According to a report, Google’s self-driving cars clocked 1,023,330 km, and required human intervention 124 times.", "zh": "据报道，谷歌的自动驾驶汽车累计行驶了 1,023,330 公里，需要人工干预 124 次。"},
+          {"en": "That is one intervention about every 8,047 km of autonomous driving.", "zh": "这相当于自动驾驶每行驶约 8,047 公里就需要一次人工干预。"},
+          {"en": "But even more impressive is the progress in just a single year: human interventions fell from 0.8 times per thousand miles to 0.2, a 400% improvement.", "zh": "但更令人惊叹的是仅仅一年取得的进步：人工干预从每千英里 0.8 次降至 0.2 次，改善了 400%。"},
+          {"en": "With such progress, Google’s cars will easily surpass my own driving ability later this year.", "zh": "有这样的进步，谷歌的汽车今年晚些时候就能轻松超过我本人的驾驶水平。"}
+        ]},
+        {"sentences": [
+          {"en": "Driving once seemed to be a very human skill.", "zh": "驾驶曾经似乎是一项非常具有人类特点的技能。"},
+          {"en": "But we said that about chess, too.", "zh": "但我们当年对国际象棋也是这么说的。"},
+          {"en": "Then a computer beat the human world champion, repeatedly.", "zh": "后来，计算机击败了人类世界冠军，而且不止一次。"},
+          {"en": "The board game Go (围棋) took over from chess as a new test for human thinking in 2016, when a computer beat one of the world’s leading professional Go players.", "zh": "2016 年，棋盘游戏围棋取代国际象棋，成为检验人类思维的新项目——一台计算机击败了世界顶尖职业围棋棋手之一。"},
+          {"en": "With computers conquering what used to be deeply human tasks, what will it mean in the future to be human?", "zh": "随着计算机攻克过去极具人类特色的任务，将来作为人类意味着什么？"},
+          {"en": "I worry about my six-year-old son.", "zh": "我为我六岁的儿子担心。"},
+          {"en": "What will his place be in a world where machines beat us in one area after another?", "zh": "在一个机器于一个又一个领域击败我们的世界里，他将处于什么位置？"},
+          {"en": "He’ll never calculate faster, never drive better, or even fly more safely.", "zh": "他算得永远不会更快，开车永远不会更好，甚至连飞行也不会更安全。"},
+          {"en": "Actually, it all comes down to a fairly simple question: What’s so special about us?", "zh": "其实，这一切都归结为一个相当简单的问题：我们究竟有什么特别之处？"},
+          {"en": "It can’t be skills like arithmetic, which machines already excel in.", "zh": "这不可能是算术之类的技能，机器在这些方面已经驾轻就熟。"},
+          {"en": "So far, machines have a pretty hard time emulating creativity, arbitrary enough not to be predicted by a computer, and yet more than simple randomness.", "zh": "迄今为止，机器很难模仿创造力——那种随意到无法被计算机预测、却又不止是简单随机性的创造力。"}
+        ]},
+        {"sentences": [
+          {"en": "Perhaps, if we continue to improve information-processing machines, we’ll soon have helpful rational assistants.", "zh": "也许，如果我们继续改进信息处理机器，不久就会拥有有用的理性助手。"},
+          {"en": "So we must aim to complement the rationality of the machine, rather than to compete with it.", "zh": "因此，我们必须致力于补充机器的理性，而不是与它竞争。"},
+          {"en": "If I'm right, we should foster a creative spirit because a dose of illogical creativity will complement the rationality of the machine.", "zh": "如果我说得对，我们就应该培养创造精神，因为一定分量的不合逻辑的创造力会补充机器的理性。"},
+          {"en": "Unfortunately, however, our education system has not caught up to the approaching reality.", "zh": "然而不幸的是，我们的教育体系还没有跟上即将到来的现实。"},
+          {"en": "Indeed, our schools and universities are structured to mould pupils to be mostly obedient servants of rationality, and to develop outdated skills in interacting with outdated machines.", "zh": "事实上，我们的中小学和大学在结构上就是为了把学生塑造成多半顺从于理性的仆人，并培养他们与过时机器打交道的过时技能。"},
+          {"en": "We need to help our children learn how to best work with smart computers to improve human decision-making.", "zh": "我们需要帮助孩子学会如何以最佳方式与智能计算机协作，以改善人类的决策。"},
+          {"en": "But most of all we need to keep the long-term perspective in mind: that even if computers will outsmart us, we can still be the most creative.", "zh": "但最重要的是，我们要着眼于长远：即便计算机将在智力上胜过我们，我们仍然可以是最具创造力的。"},
+          {"en": "Because if we aren’t, we won’t be providing much value in future ecosystems, and that may put in question the foundation for our existence.", "zh": "因为如果我们不是这样，我们在未来的生态系统中就提供不了多少价值，而这就可能使我们的存在基础受到质疑。"}
+        ]}
+      ]
+    }
+  ]
+}

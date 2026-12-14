@@ -1,0 +1,450 @@
+/* core.js — 公共模块：DOM 工具、本地存储、IndexedDB、发音、数据加载与校验、导入/备份、弹窗与提示。
+ * 不用 ?. / ?? 等新语法，照顾旧版手机浏览器。 */
+'use strict';
+
+// ---------------------------------------------------------------- DOM 小工具
+function $(sel, root) { return (root || document).querySelector(sel); }
+function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+function clamp(n, lo, hi) { return Math.max(lo, Math.min(hi, n)); }
+function shuffle(arr) {
+  var a = arr.slice();
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function today() { var d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function keyOf(e) { return e.key && e.key.length === 1 ? e.key.toLowerCase() : e.key; }
+/** 焦点是否在可输入的控件里（此时不响应 W/A/S/D 等快捷键） */
+function isTyping(el) {
+  if (!el || !el.tagName) return false;
+  if (el.tagName === 'TEXTAREA' || el.isContentEditable) return true;
+  return el.tagName === 'INPUT' && !/^(checkbox|radio|range|button|submit|file)$/.test(el.type);
+}
+/** 分段按钮组：<div class="seg"><button data-v=...> */
+function segValue(id) { var b = $('#' + id + ' .on'); return b ? b.dataset.v : ''; }
+function bindSeg(id, onChange) {
+  $('#' + id).addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    $$('#' + id + ' button').forEach(function (x) { x.classList.toggle('on', x === b); });
+    if (onChange) onChange(b.dataset.v);
+  });
+}
+/** 点击工具按钮时不抢焦点，保证随后的键盘快捷键仍然生效 */
+function keepFocus(el) { el.addEventListener('mousedown', function (e) { if (e.target.closest('button')) e.preventDefault(); }); }
+/** 滚到页面纵坐标 y；浏览器支持时平滑滚动 */
+function scrollToY(y, smooth) {
+  if (smooth && 'scrollBehavior' in document.documentElement.style) window.scrollTo({ top: y, behavior: 'smooth' });
+  else window.scrollTo(0, y);
+}
+/** 快捷键列表 .keys-pop：点带 data-keys 的小按钮或按 ? 打开，点别处或 Esc 关上（main.js 里绑定） */
+function toggleKeys(id) {
+  var pop = $('#' + id);
+  if (!pop) return;
+  var show = pop.hidden;
+  closeKeys();
+  pop.hidden = !show;
+  $$('[data-keys="' + id + '"]').forEach(function (b) { b.classList.toggle('on', show); });
+}
+function closeKeys() {
+  var open = $$('.keys-pop:not([hidden])');
+  open.forEach(function (p) { p.hidden = true; });
+  $$('[data-keys].on').forEach(function (b) { b.classList.remove('on'); });
+  return open.length > 0;
+}
+
+var _toastTimer = null;
+function toast(msg, ms) {
+  var t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(_toastTimer);
+  _toastTimer = setTimeout(function () { t.classList.remove('show'); }, ms || 1800);
+}
+
+function download(filename, text, type) {
+  var blob = new Blob([text], { type: (type || 'application/json') + ';charset=utf-8' });
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 0);
+}
+function readFile(file) {
+  return new Promise(function (resolve, reject) {
+    var r = new FileReader();
+    r.onload = function () { resolve(String(r.result)); };
+    r.onerror = function () { reject(r.error); };
+    r.readAsText(file, 'utf-8');
+  });
+}
+
+// ---------------------------------------------------------------- 弹窗
+var Modal = {
+  stack: [],
+  open: function (id) {
+    $('#' + id).hidden = false;
+    this.stack = this.stack.filter(function (x) { return x !== id; });
+    this.stack.push(id);
+  },
+  close: function (id) {
+    id = id || this.top();
+    if (!id) return;
+    $('#' + id).hidden = true;
+    this.stack = this.stack.filter(function (x) { return x !== id; });
+  },
+  top: function () { return this.stack[this.stack.length - 1] || null; }
+};
+
+// ---------------------------------------------------------------- localStorage
+var Store = {
+  prefix: 'cet46.',
+  get: function (key, fallback) {
+    try {
+      var v = localStorage.getItem(this.prefix + key);
+      return v == null ? fallback : JSON.parse(v);
+    } catch (e) { return fallback; }
+  },
+  set: function (key, value) {
+    try { localStorage.setItem(this.prefix + key, JSON.stringify(value)); return true; }
+    catch (e) { toast('保存失败：浏览器存储空间不足，请导出备份后清理'); return false; }
+  },
+  keys: function () {
+    var p = this.prefix, out = [];
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      if (k && k.indexOf(p) === 0) out.push(k.slice(p.length));
+    }
+    return out;
+  }
+};
+
+var Settings = {
+  defaults: { voice: '', rate: 0.9, wordAutoSpeak: true, sentAutoSpeak: false, sentAutoFocus: false },
+  get: function () { return Object.assign({}, this.defaults, Store.get('settings', {})); },
+  set: function (patch) { Store.set('settings', Object.assign(this.get(), patch)); }
+};
+
+// ---------------------------------------------------------------- IndexedDB：页面导入的数据
+var IDB = {
+  _db: null,
+  open: function () {
+    var self = this;
+    return new Promise(function (resolve, reject) {
+      if (self._db) return resolve(self._db);
+      if (!window.indexedDB) return reject(new Error('浏览器不支持 IndexedDB'));
+      var req = indexedDB.open('cet46', 1);
+      req.onupgradeneeded = function () { req.result.createObjectStore('items', { keyPath: 'key' }); };
+      req.onsuccess = function () { self._db = req.result; resolve(self._db); };
+      req.onerror = function () { reject(req.error); };
+    });
+  },
+  _run: function (mode, fn) {
+    return this.open().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction('items', mode);
+        var req = fn(tx.objectStore('items'));
+        tx.oncomplete = function () { resolve(req && req.result); };
+        tx.onerror = function () { reject(tx.error); };
+      });
+    });
+  },
+  all: function () { return this._run('readonly', function (s) { return s.getAll(); }); },
+  put: function (item) { return this._run('readwrite', function (s) { return s.put(item); }); },
+  del: function (key) { return this._run('readwrite', function (s) { return s.delete(key); }); }
+};
+
+// ---------------------------------------------------------------- 发音（浏览器 TTS）
+var TTS = {
+  ok: 'speechSynthesis' in window,
+  voices: [],
+  _gen: 0,
+  init: function () {
+    if (!this.ok) return;
+    var self = this;
+    var load = function () {
+      self.voices = speechSynthesis.getVoices().filter(function (v) { return /^en([-_]|$)/i.test(v.lang); });
+      document.dispatchEvent(new Event('voices-changed'));
+    };
+    load();
+    if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', load);
+    else speechSynthesis.onvoiceschanged = load;
+  },
+  voice: function () {
+    var uri = Settings.get().voice, v = this.voices;
+    return v.find(function (x) { return x.voiceURI === uri; }) ||
+      v.find(function (x) { return x.lang === 'en-US' && x.localService; }) ||
+      v.find(function (x) { return /^en-US/i.test(x.lang); }) || v[0] || null;
+  },
+  /** 朗读英文。opts: { rate, onend }。新的朗读会打断旧的，旧回调不再触发。 */
+  speak: function (text, opts) {
+    opts = opts || {};
+    if (!this.ok) { toast('当前浏览器不支持语音朗读'); return; }
+    var gen = ++this._gen, self = this;
+    speechSynthesis.cancel();
+    if (speechSynthesis.paused) speechSynthesis.resume();
+    // 去掉中文注释，如 “pickles (腌菜)”
+    var clean = String(text)
+      .replace(/[(（][^()（）]*[㐀-鿿][^()（）]*[)）]/g, ' ')
+      .replace(/[㐀-鿿　-〿＀-￯]+/g, ' ')
+      .replace(/\s+/g, ' ').trim();
+    var chunks = splitForSpeech(clean, 180);
+    var rate = opts.rate || Settings.get().rate || 0.9;
+    var voice = this.voice(), i = 0;
+    var next = function () {
+      if (gen !== self._gen) return;
+      if (i >= chunks.length) { if (opts.onend) opts.onend(); return; }
+      var part = chunks[i++];
+      var u = new SpeechSynthesisUtterance(part);
+      u.lang = voice ? voice.lang : 'en-US';
+      if (voice) u.voice = voice;
+      u.rate = rate;
+      var done = false;
+      var fin = function () { if (done) return; done = true; clearTimeout(timer); next(); };
+      // 个别浏览器偶尔不触发 onend，按长度估一个兜底时间
+      var timer = setTimeout(fin, part.length * 120 / rate + 3000);
+      u.onend = fin;
+      u.onerror = fin;
+      speechSynthesis.speak(u);
+    };
+    next();
+  },
+  stop: function () { this._gen++; if (this.ok) speechSynthesis.cancel(); }
+};
+
+/** 长句按标点切成多段，避免部分浏览器朗读长文本被截断 */
+function splitForSpeech(text, max) {
+  if (text.length <= max) return text ? [text] : [];
+  var parts = text.replace(/([,;:—–])\s+/g, '$1\u0001').split('\u0001'), out = [], buf = '';
+  parts.forEach(function (p) {
+    if (buf && (buf + ' ' + p).length > max) { out.push(buf); buf = p; }
+    else buf = buf ? buf + ' ' + p : p;
+  });
+  if (buf) out.push(buf);
+  return out;
+}
+
+// ---------------------------------------------------------------- 数据格式：校验与规范化
+// 与 tools/datafmt.py 保持一致，格式说明见 docs/data-format.md
+function str(v) { return v == null ? '' : String(v).replace(/\s+/g, ' ').trim(); }
+function pick(o, keys) {
+  for (var i = 0; i < keys.length; i++) if (o[keys[i]] != null && o[keys[i]] !== '') return o[keys[i]];
+  return null;
+}
+function cleanPhonetic(p) {
+  p = str(p);
+  var e = p.charAt(0) + p.charAt(p.length - 1);
+  return p.length > 1 && (e === '[]' || e === '//') ? p.slice(1, -1).trim() : p;
+}
+function slugify(s) { return str(s).replace(/[^A-Za-z0-9_.-]+/g, '_').replace(/^_+|_+$/g, '') || ('import_' + Date.now()); }
+
+/** 53 位字符串哈希（cyrb53），用作句子的稳定 key：收藏、译文、进度都按它记 */
+function hash53(s) {
+  var h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+  for (var i = 0, ch; i < s.length; i++) {
+    ch = s.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ ch, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
+}
+function sentKey(en) { return hash53(str(en).toLowerCase()); }
+
+function detectKind(raw) {
+  if (Array.isArray(raw)) return raw.length && raw[0] && (raw[0].word || typeof raw[0] === 'string') ? 'words' : null;
+  if (!raw || typeof raw !== 'object') return null;
+  if (Array.isArray(raw.words)) return 'words';
+  if (Array.isArray(raw.passages) || Array.isArray(raw.paragraphs) || Array.isArray(raw.sentences)) return 'reading';
+  return null;
+}
+
+function normalizeDeck(raw, fallbackId) {
+  var src = Array.isArray(raw) ? { words: raw } : raw;
+  var id = slugify(src.id || fallbackId);
+  var words = [], skipped = 0;
+  (src.words || []).forEach(function (w) {
+    if (typeof w === 'string') w = { word: w };
+    var word = str(w && pick(w, ['word', 'en']));
+    if (!word) { skipped++; return; }
+    var g = pick(w, ['group', 'wl', 'cat', 'sec']);
+    var f = Number(pick(w, ['freq', 'frequency'])) || 0;
+    words.push({
+      n: words.length, key: word.toLowerCase(), word: word,
+      phonetic: cleanPhonetic(w.phonetic),
+      meaning: str(pick(w, ['meaning', 'detail', 'zh', 'eq'])),
+      freq: f, group: g == null ? '' : String(g),
+      syn: str(w.syn), example: str(w.example)
+    });
+  });
+  if (!words.length) throw new Error('words 里没有有效的单词（每项至少要有 word）');
+  return {
+    id: id, title: str(src.title) || id, category: str(src.category) || '其他',
+    description: str(src.description), groupLabel: str(src.groupLabel), groupNames: src.groupNames || null,
+    words: words, skipped: skipped
+  };
+}
+
+function normalizeCollection(raw, fallbackId) {
+  var passages = raw.passages || [raw];
+  var col = {
+    id: slugify(raw.id || fallbackId), title: str(raw.title), category: str(raw.category) || '其他',
+    date: str(raw.date), source: str(raw.source), passages: []
+  };
+  col.title = col.title || col.id;
+  passages.forEach(function (p, pi) {
+    var paras = p.paragraphs || (Array.isArray(p.sentences) ? [p.sentences] : []);
+    var P = { id: str(p.id) || String(pi + 1), title: str(p.title) || ('Passage ' + (pi + 1)), paragraphs: [] };
+    paras.forEach(function (par) {
+      var obj = Array.isArray(par) ? { sentences: par } : (par || {});
+      var sents = [];
+      (obj.sentences || []).forEach(function (s) {
+        if (typeof s === 'string') s = { en: s };
+        var en = str(s && s.en);
+        if (en) sents.push({ k: sentKey(en), en: en, zh: str(s.zh), note: str(s.note) });
+      });
+      if (sents.length) P.paragraphs.push({ label: str(obj.label), sentences: sents });
+    });
+    if (P.paragraphs.length) col.passages.push(P);
+  });
+  if (!col.passages.length) throw new Error('没有找到句子：需要 passages → paragraphs → sentences → en');
+  return col;
+}
+
+/** data/index.json 里的条目形状（页面导入的数据也转成这个形状） */
+function deckEntry(d) {
+  return { id: d.id, title: d.title, category: d.category, description: d.description, count: d.words.length };
+}
+function collectionEntry(c) {
+  return {
+    id: c.id, title: c.title, category: c.category, date: c.date,
+    passages: c.passages.map(function (p) {
+      var ss = [];
+      p.paragraphs.forEach(function (q) { ss = ss.concat(q.sentences); });
+      var first = ss.length ? ss[0].en : '';
+      return {
+        id: p.id, title: p.title, sentences: ss.length,
+        translated: ss.filter(function (s) { return s.zh; }).length,
+        preview: first.length > 90 ? first.slice(0, 87) + '…' : first
+      };
+    })
+  };
+}
+
+// ---------------------------------------------------------------- 数据目录
+var Data = {
+  words: [],      // [{id, title, category, description, count, file?, imported?}]
+  reading: [],    // [{id, title, category, date, file?, imported?, passages:[{id,title,sentences,translated,preview}]}]
+  error: null,
+  _cache: {},
+  init: function () {
+    var self = this;
+    var load = fetch('data/index.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (idx) { self.words = idx.words || []; self.reading = idx.reading || []; })
+      .catch(function (e) { self.error = e; });
+    return load
+      .then(function () { return IDB.all(); })
+      .then(function (items) { (items || []).forEach(function (it) { self._add(it.kind, it.data); }); })
+      .catch(function (e) { console.warn('读取导入数据失败', e); });
+  },
+  _add: function (kind, data) {
+    var list = kind === 'words' ? this.words : this.reading;
+    var entry = kind === 'words' ? deckEntry(data) : collectionEntry(data);
+    entry.imported = true;
+    var i = list.findIndex(function (x) { return x.id === entry.id; });
+    if (i >= 0) list[i] = entry; else list.push(entry);
+    this._cache[kind + ':' + data.id] = data;
+  },
+  _get: function (kind, id) {
+    var key = kind + ':' + id, self = this;
+    if (this._cache[key]) return Promise.resolve(this._cache[key]);
+    var entry = (kind === 'words' ? this.words : this.reading).find(function (x) { return x.id === id; });
+    if (!entry || !entry.file) return Promise.reject(new Error('找不到：' + id));
+    return fetch('data/' + entry.file, { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('读取 data/' + entry.file + ' 失败（HTTP ' + r.status + '）'); return r.json(); })
+      .then(function (raw) {
+        var d = kind === 'words' ? normalizeDeck(raw, id) : normalizeCollection(raw, id);
+        return (self._cache[key] = d);
+      });
+  },
+  deck: function (id) { return this._get('words', id); },
+  collection: function (id) { return this._get('reading', id); },
+
+  /** 页面导入：解析 → 校验 → 存进 IndexedDB → 立即出现在列表里 */
+  importText: function (text, fileName) {
+    var raw;
+    try { raw = JSON.parse(String(text).replace(/^﻿/, '')); }
+    catch (e) { return Promise.reject(new Error('JSON 语法错误：' + e.message)); }
+    var kind = detectKind(raw);
+    if (!kind) return Promise.reject(new Error('无法识别：单词本需要 words 数组，阅读需要 passages 数组'));
+    var base = (fileName || '').replace(/\.json$/i, '');
+    var data;
+    try { data = kind === 'words' ? normalizeDeck(raw, base) : normalizeCollection(raw, base); }
+    catch (e) { return Promise.reject(e); }
+    var self = this;
+    var builtIn = (kind === 'words' ? this.words : this.reading).some(function (x) { return x.id === data.id && !x.imported; });
+    return IDB.put({ key: kind + ':' + data.id, kind: kind, id: data.id, title: data.title, at: Date.now(), data: data })
+      .then(function () { self._add(kind, data); return { kind: kind, data: data, replaced: builtIn }; });
+  },
+  removeImported: function (kind, id) {
+    var self = this;
+    return IDB.del(kind + ':' + id).then(function () {
+      delete self._cache[kind + ':' + id];
+      var key = kind === 'words' ? 'words' : 'reading';
+      self[key] = self[key].filter(function (x) { return !(x.id === id && x.imported); });
+    });
+  }
+};
+
+// ---------------------------------------------------------------- 学习记录备份
+var Backup = {
+  exportFile: function () {
+    var out = { app: 'cet46', version: 1, exportedAt: new Date().toISOString(), data: {} };
+    Store.keys().forEach(function (k) { out.data[k] = Store.get(k); });
+    download('英语学习-备份-' + today() + '.json', JSON.stringify(out, null, 1));
+  },
+  /** 合并导入：数组取并集，对象逐项补齐（本机已有的保留），设置不覆盖。也认旧版单词页的 vocab_* 记录。 */
+  importObject: function (obj) {
+    var incoming = {};
+    if (obj && obj.app === 'cet46' && obj.data) incoming = obj.data;
+    else if (obj && typeof obj === 'object') {
+      Object.keys(obj).forEach(function (k) {
+        var m = /^vocab_(.+)_(star|deep)$/.exec(k);
+        if (!m) return;
+        var v = obj[k];
+        if (typeof v === 'string') { try { v = JSON.parse(v); } catch (e) { return; } }
+        if (!Array.isArray(v)) return;
+        incoming['words.' + m[1] + '.' + (m[2] === 'star' ? 'star' : 'wrong')] = v.map(function (w) {
+          return String(typeof w === 'object' && w ? w.word : w).toLowerCase();
+        });
+      });
+    }
+    var n = 0;
+    Object.keys(incoming).forEach(function (k) {
+      if (k === 'settings') return;
+      var cur = Store.get(k), inc = incoming[k];
+      var merged = inc;
+      if (Array.isArray(inc) && Array.isArray(cur)) {
+        if (k === 'reading.fav') {
+          var seen = {};
+          merged = cur.concat(inc).filter(function (f) { if (!f || seen[f.k]) return false; seen[f.k] = 1; return true; });
+        } else {
+          merged = cur.concat(inc.filter(function (x) { return cur.indexOf(x) < 0; }));
+        }
+      } else if (inc && typeof inc === 'object' && cur && typeof cur === 'object' && !Array.isArray(inc)) {
+        merged = Object.assign({}, inc, cur);
+      } else if (cur != null) {
+        return;
+      }
+      Store.set(k, merged);
+      n++;
+    });
+    return n;
+  }
+};

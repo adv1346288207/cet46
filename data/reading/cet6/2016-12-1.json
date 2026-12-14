@@ -1,0 +1,172 @@
+{
+  "id": "cet6-2016-12-1",
+  "title": "2016年12月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2016-12",
+  "source": "2016年12月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Are We in an Innovation Lull?",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Scan the highlights of this year's Consumer Electronics Show (CES), and you may get a slight feeling of having seen them before.", "zh": "浏览一下今年国际消费电子展（CES）的精彩看点，你或许会隐约觉得自己以前见过这些。"},
+          {"en": "Many of the coolest gadgets this year are the same as the coolest gadgets last year--or the year before, even.", "zh": "今年许多最酷的小玩意儿，和去年——甚至前年——最酷的小玩意儿别无二致。"},
+          {"en": "The booths are still exciting, and the demos are still just as crazy.", "zh": "展台依然令人兴奋，演示也依然同样疯狂。"},
+          {"en": "It is still easy to be dazzled by the display of drones (无人机),3D printers, virtual reality goggles (眼镜) and more \"smart\" devices than you could ever hope to catalog.", "zh": "无人机、3D 打印机、虚拟现实眼镜，还有多到你根本数不过来的“智能”设备，这些展示依然很容易让人眼花缭乱。"},
+          {"en": "Upon reflection, however, it is equally easy to feel like you have seen it all before.", "zh": "然而，仔细一想，你也同样很容易觉得自己早就见过这一切了。"},
+          {"en": "And it is hard not to think: Are we in an innovation lull (间歇期)?", "zh": "而且很难不让人想到：我们是否正处于一个创新间歇期？"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "In some ways, the answer is yes.", "zh": "在某些方面，答案是肯定的。"},
+          {"en": "For years, smartphones, televisions, tablets, laptops and desktops have made up a huge part of the market and driven innovation.", "zh": "多年来，智能手机、电视、平板电脑、笔记本电脑和台式机占据了市场的很大一部分，也推动了创新。"},
+          {"en": "But now these segments are looking at slower growth curves--or shrinking markets in some cases--as consumers are not as eager to spend money on new gadgets.", "zh": "但如今，这些品类的增长曲线正在放缓——某些情况下市场甚至在萎缩——因为消费者不再那么热衷于花钱买新玩意儿了。"},
+          {"en": "Meanwhile, emerging technologies--the drones,3D printers and smart-home devices of the world--now seem a bit too old to be called \"the next big thing. \"", "zh": "与此同时，新兴技术——无人机、3D 打印机以及各类智能家居设备——如今似乎已经有点过时，称不上“下一个大热门”了。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Basically the tech industry seems to be in an awkward period now.", "zh": "总的来说，科技产业现在似乎正处于一个尴尬的时期。"},
+          {"en": "\"There is not any one-hit wonder, and there will not be one for years to come,\" said Gary Shapiro, president and chief executive of the Consumer Technology Association (CTA).", "zh": "美国消费技术协会（CTA）总裁兼首席执行官加里·夏皮罗说：“现在没有任何一炮而红的产品，未来几年也不会出现。”"},
+          {"en": "In his eyes, however, that doesn't necessarily mean that innovation has stopped.", "zh": "不过，在他看来，这并不一定意味着创新已经停止。"},
+          {"en": "It has just grown up a little.", "zh": "它只是稍微成熟了一点。"},
+          {"en": "\"Many industries are going out of infancy and becoming adolescents,\" Shapiro said.", "zh": "夏皮罗说：“许多行业正在走出婴儿期，进入青春期。”"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "For instance, new technologies that are building upon existing technology have not found their footing well enough to appeal to a mass audience, because, in many cases, they need to work effectively with other devices to realize their full appeal.", "zh": "例如，建立在现有技术之上的新技术还没有站稳脚跟，还不足以吸引大众，因为在很多情况下，它们需要与其他设备有效配合，才能充分发挥自身的吸引力。"},
+          {"en": "Take the evolution of the smart home, for example.", "zh": "以智能家居的演进为例。"},
+          {"en": "Companies are pushing it hard but make it almost overwhelming even to dip a toe in the water for the average consumer, because there are so many compatibility issues to think about.", "zh": "各公司都在大力推广，但对普通消费者来说，哪怕只是想浅尝一下也几乎让人不堪重负，因为要考虑的兼容性问题实在太多。"},
+          {"en": "No average person wants to figure out whether their favorite calendar software works with their fridge or whether their washing machine and tablet get along.", "zh": "没有哪个普通人愿意去弄清楚自己最喜欢的日历软件能不能和冰箱配合，或者洗衣机和平板电脑能不能“合得来”。"},
+          {"en": "Having to install a different app for each smart appliance in your home is annoying; it would be nicer if you could manage everything together.", "zh": "家里每台智能家电都得装一个不同的 App，这很烦人；如果能统一管理所有设备，那就好多了。"},
+          {"en": "And while you may forgive your smartphone an occasional fault, you probably have less patience for error messages from your door lock.", "zh": "而且，智能手机偶尔出点小毛病你或许还能原谅，但对门锁弹出的错误提示，你恐怕就没那么多耐心了。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Companies are promoting their own standards, and the market has not had time to choose a winner yet as this is still very new.", "zh": "各公司都在推行自己的标准，而市场还没来得及选出赢家，因为这一切还非常新。"},
+          {"en": "Companies that have long focused on hardware now have to think of ecosystems instead to give consumers practical solutions to their everyday problems.\"", "zh": "长期专注于硬件的公司现在必须转而考虑生态系统，为消费者解决日常问题提供切实可行的方案。"},
+          {"en": "The dialogue is changing from what is technologically possible to what is technologically meaningful,\" said economist Shawn DuBravac.", "zh": "经济学家肖恩·杜布拉瓦克说：“讨论的话题正从技术上能做到什么，转向技术上有什么意义。”"},
+          {"en": "DuBravac works for CTA--which puts on the show each year--and said that this shift to a search for solutions has been noticeable as he researched his predictions for 2016.", "zh": "杜布拉瓦克供职于每年举办该展会的 CTA，他说，在他为 2016 年做预测研究的过程中，这种转向寻求解决方案的变化十分明显。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "\"So much of what CES has been about is the cool.", "zh": "“CES 过去的很多内容都在于‘酷’。"},
+          {"en": "It is about the flashiness and the gadgets,\" said John Curran, managing director of research at Accenture.", "zh": "埃森哲研究部董事总经理约翰·柯兰说：“它关乎炫目和各式小玩意儿。"},
+          {"en": "\"But over the last couple of years, and in this one in particular, we are starting to see companies shift from what is the largest screen size, the smallest form factor or the shiniest object and more into what all of these devices do that is practical in a consumer's life.", "zh": "“但过去几年，尤其是今年，我们开始看到企业从比拼最大的屏幕尺寸、最小的外形尺寸或最亮眼的产品，更多地转向关注这些设备在消费者生活中能起到什么实际作用。"},
+          {"en": "\"Even the technology press conferences, which have been high-profile in the past and reached a level of drama and theatrics fitting for a Las Vegas stage, have a different bent to them.", "zh": "“就连科技新闻发布会也呈现出不同的取向，这类发布会过去一直备受瞩目，其戏剧性和表演性堪比拉斯维加斯的舞台。"},
+          {"en": "Rather than just dazzling with a high cool factor, there is a focus on the practical.", "zh": "它们不只是靠超高的“酷炫指数”来炫人眼球，而是把重点放在实用性上。"},
+          {"en": "Fitbit, for example, released its first smartwatch Monday, selling with a clear purpose--to improve your fitness--and promoting it as a \"tool, not a toy.", "zh": "例如，Fitbit 周一发布了其首款智能手表，销售目的明确——改善你的健康状况——并把它作为“工具，而非玩具”来宣传。"},
+          {"en": "\"Not only that, it supports a number of platforms: Apple's iOS, Google's Android and Microsoft's Windows phone.", "zh": "不仅如此，它还支持多个平台：苹果的 iOS、谷歌的 Android 和微软的 Windows Phone。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "That seems to be what consumers are demanding, after all.", "zh": "毕竟，这似乎正是消费者所要求的。"},
+          {"en": "Consumers are becoming increasingly bored with what companies have to offer: A survey of 28,000 consumers in 28 countries released by Accenture found consumers are not as excited about technology as they once were.", "zh": "消费者对企业所能提供的东西越来越感到厌倦：埃森哲发布的一项针对 28 个国家 2.8 万名消费者的调查发现，消费者对科技的热情已不如从前。"},
+          {"en": "For example, when asked whether they would buy a new smartphone this year, only 48 percent said yes--a six-point drop from 2015.", "zh": "例如，当被问及今年是否会购买新智能手机时，只有 48% 的人回答“会”——比 2015 年下降了 6 个百分点。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "And when it comes to the hyper-connected super-smart world that technology firms are painting for us, it seems that consumers are growing more uneasy about handing over the massive amounts of consumer data needed to provide the personalized, customized solutions that companies need to improve their services.", "zh": "而谈到科技公司为我们描绘的那种高度互联的超级智能世界，消费者似乎对交出大量消费者数据越来越感到不安，而这些数据正是提供个性化、定制化解决方案所必需的，企业需要借此改进服务。"},
+          {"en": "That could be another explanation for why companies seem to be strengthening their talk of the practicality of their devices.", "zh": "这或许是另一个解释：为什么企业似乎在越来越多地强调其设备的实用性。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "Companies have already won part of the battle, having driven tech into every part of our lives, tracking our steps and our very heartbeats.", "zh": "企业已经赢得了部分战役：它们把科技带入了我们生活的方方面面，记录我们的步数，甚至我们的心跳。"},
+          {"en": "Yet the persistent question of \"Why do I need that?\"--or, perhaps more tellingly, \"Why do you need to know that?\"--dogs the steps of many new ventures.", "zh": "然而，“我为什么需要它？”——或者更说明问题的，“你为什么需要知道那个？”——这个挥之不去的问题，一直困扰着许多新的创业项目。"},
+          {"en": "Only 13 percent of respondents said that they were interested in buying a smartwatch in 2016, for example--an increase of just one percent from the previous year despite a year of high-profile launches.", "zh": "例如，只有 13% 的受访者表示有兴趣在 2016 年购买智能手表——尽管过去一年有众多高调的发布活动，这一比例也仅比上一年高出 1 个百分点。"},
+          {"en": "That is bad news for any firm that may hope that smartwatches can make up ground for maturing smartphone and tablet markets.", "zh": "对于任何指望智能手表能帮助日趋成熟的智能手机和平板电脑市场收复失地的公司来说，这都是坏消息。"},
+          {"en": "And the survey found flat demand for fitness monitors, smart thermostats (恒温器) and connected home cameras, as well.", "zh": "调查还发现，消费者对健身监测器、智能恒温器和联网家用摄像头的需求也持平。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "According to the survey, that lack of enthusiasm could stem from concerns about privacy and security.", "zh": "根据这项调查，这种热情不足可能源于对隐私和安全的担忧。"},
+          {"en": "Even among people who have bought connected devices of some kind,37 percent said that they are going to be more cautious about using these devices and services in the future.", "zh": "即便在已经购买了某种联网设备的人当中，也有 37% 表示，今后使用这些设备和服务时会更加谨慎。"},
+          {"en": "A full 18 percent have even returned devices until they feel they can get safer guarantees against having their sensitive information hacked.", "zh": "足足 18% 的人甚至退回了设备，直到他们觉得自己能获得更可靠的安全保障、防止敏感信息被黑客窃取。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "That, too, explains the heavy Washington presence at this year's show, as these new technologies intrude upon heavily regulated areas.", "zh": "这也解释了为什么华盛顿方面在本届展会上如此高调亮相，因为这些新技术正闯入监管严格的领域。"},
+          {"en": "In addition to many senior officials from the Federal Trade and Federal Communications commissions, this year's list of policy makers also includes appearances from Transportation Secretary Anthony Foxx, to talk about smart cities, and Federal Aviation Administration Administrator Michael Huerta, to talk about drones.", "zh": "除了来自联邦贸易委员会和联邦通信委员会的多位高级官员外，今年出席的政策制定者名单中还包括交通部长安东尼·福克斯和联邦航空管理局局长迈克尔·韦尔塔，前者谈智慧城市，后者谈无人机。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "Curran, the Accenture analyst, said that increased government interest in the show makes sense as technology becomes a larger part of our lives.", "zh": "埃森哲分析师柯兰表示，随着科技在我们生活中占据越来越大的比重，政府对这一展会兴趣的增加是合情合理的。"},
+          {"en": "\"There is an incompatibility in the rate at which these are advancing relative to the way we're digesting it,\" he said.", "zh": "他说：“这些技术推进的速度与我们消化吸收的速度之间并不匹配。"},
+          {"en": "\"Technology is becoming bigger and more aspirational, and penetrating almost every aspect of our lives.", "zh": "“科技的规模和抱负越来越大，几乎渗透到我们生活的每一个方面。"},
+          {"en": "We have to understand and think about the implications, and balance these great innovations with the potential downsides they naturally carry with them. \"", "zh": "我们必须理解并思考其影响，在这些伟大创新与它们天然伴随的潜在弊端之间取得平衡。”"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "The Paris climate agreement finalised in December last year heralded a new era for climate action.", "zh": "去年 12 月最终敲定的《巴黎协定》预示着气候行动新时代的到来。"},
+          {"en": "For the first time, the world's nations agreed to keep global warming well below 2℃.", "zh": "世界各国首次一致同意，将全球变暖幅度控制在远低于 2℃ 的水平。"}
+        ]},
+        {"sentences": [
+          {"en": "This is vital for climate-vulnerable nations.", "zh": "这对气候脆弱国家至关重要。"},
+          {"en": "Fewer than 4% of countries are responsible for more than half of the world's greenhouse gas emissions.", "zh": "不到 4% 的国家，排放了全球一半以上的温室气体。"},
+          {"en": "In a study published in Nature Scientific Reports, we reveal just how deep this injustice runs.", "zh": "在《科学报告》上发表的一项研究中，我们揭示了这种不公究竟有多深。"}
+        ]},
+        {"sentences": [
+          {"en": "Developed nations such as Australia, the United States, Canada, and European countries are essentially climate \"free-riders\": causing the majority of the problems through high greenhouse gas emissions, while incurring few of the costs such as climate change's impact on food and water.", "zh": "澳大利亚、美国、加拿大以及欧洲国家等发达国家，本质上是气候“搭便车者”：它们通过大量排放温室气体造成了大部分问题，却很少承担代价，比如气候变化对粮食和水资源的影响。"},
+          {"en": "In other words, a few countries are benefiting enormously from the consumption of fossil fuels, while at the same time contributing disproportionately to the global burden of climate change.", "zh": "换句话说，少数国家从化石燃料的消费中获得了巨大好处，同时却不成比例地加重了全球气候变化负担。"}
+        ]},
+        {"sentences": [
+          {"en": "On the flip side, there are many \"forced riders\", who are suffering from the climate change impacts despite having scarcely contributed to the problem.", "zh": "反过来，还有许多“被迫搭车者”，它们几乎没有造成这个问题，却在承受气候变化的影响。"}
+        ]},
+        {"sentences": [
+          {"en": "Many of the world's most climate-vulnerable countries, the majority of which are African or small island states, produce a very small quantity of emissions.", "zh": "世界上许多最易受气候影响的国家——其中大多数是非洲国家或小岛屿国家——的排放量非常小。"},
+          {"en": "This is much like a non-smoker getting cancer from second-hand smoke, while the heavy smoker is fortunate enough to smoke in good health.", "zh": "这很像不吸烟的人因二手烟患上癌症，而烟瘾大的人却幸运地吸烟仍能保持健康。"},
+          {"en": "The Paris agreement has been widely hailed as a positive step forward in addressing climate change for all, although the details on addressing \"climate justice\" can be best described as sketchy.", "zh": "《巴黎协定》被广泛誉为朝着为所有人应对气候变化迈出的积极一步，尽管其中关于应对“气候正义”的细节最多只能说是粗略的。"}
+        ]},
+        {"sentences": [
+          {"en": "The goal of keeping global temperature rise \"well below\" 2°C is commendable but the emissions-reduction pledges submitted by countries leading up to the Paris talks are very unlikely to deliver on this.", "zh": "把全球升温控制在“远低于”2℃ 的目标值得称道，但各国在巴黎会谈前提交的减排承诺极不可能兑现这一目标。"},
+          {"en": "More than $100 billion in funding has been put on the table for supporting developing nations to reduce emissions.", "zh": "各方已提出拿出超过 1000 亿美元的资金，用于支持发展中国家减排。"}
+        ]},
+        {"sentences": [
+          {"en": "However, the agreement specifies that there is no formal distinction between developed and developing nations in their responsibility to cut emissions, effectively ignoring historical emissions.", "zh": "然而，该协定明确规定，发达国家与发展中国家在减排责任上没有正式区分，实际上忽视了历史排放。"},
+          {"en": "There is also very little detail on who will provide the funds or, importantly, who is responsible for their provision.", "zh": "至于由谁提供这些资金，或者更重要的是，由谁负责提供这些资金，也几乎没有细节说明。"},
+          {"en": "Securing these funds, and establishing who is responsible for raising them will also be vital for the future of climate-vulnerable countries.", "zh": "落实这些资金，并确定由谁负责筹集，对气候脆弱国家的未来同样至关重要。"},
+          {"en": "The most climate-vulnerable countries in the world have contributed very little to creating the global disease from which they now suffer the most.", "zh": "世界上气候最脆弱的国家对造成这一全球性病症几乎没起什么作用，而它们如今受害最深。"},
+          {"en": "There must urgently be a meaningful mobilisation of the policies outlined in the agreement if we are to achieve national emissions reductions while helping the most vulnerable countries adapt to climate change.", "zh": "如果我们要实现各国减排，同时帮助最脆弱的国家适应气候变化，就必须紧急切实调动协定中提出的各项政策。"}
+        ]},
+        {"sentences": [
+          {"en": "And it is clearly up to the current generation of leaders from high-emitting nations to decide whether they want to be remembered as climate change tyrants or pioneers.", "zh": "显然，高排放国家的这一代领导人要决定的是：他们希望自己被人记住是气候变化的暴君，还是先驱。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Teenagers at risk of depression, anxiety and suicide often wear their troubles like a neon (霓虹灯) sign.", "zh": "有抑郁、焦虑和自杀风险的青少年，往往把自己的困扰像霓虹灯招牌一样显露在外。"},
+          {"en": "Their risky behaviors--drinking too much alcohol, using illegal drugs, smoking cigarettes and skipping school--can alert parents and teachers that serious problems are brewing.", "zh": "他们的危险行为——酗酒、使用非法毒品、吸烟和逃学——能提醒父母和老师：严重的问题正在酝酿。"}
+        ]},
+        {"sentences": [
+          {"en": "But a new study finds that there's another group of adolescents who are in nearly as much danger of experiencing the same psychiatric symptoms: teens who use tons of media, don't get enough sleep and have a sedentary (不爱活动的) lifestyle.", "zh": "但一项新研究发现，还有另一群青少年出现相同精神症状的风险几乎一样大：他们大量接触媒体、睡眠不足，而且过着久坐少动的生活。"}
+        ]},
+        {"sentences": [
+          {"en": "Of course, that may sound like a description of every teenager on the planet.", "zh": "当然，这听起来可能像是在描述地球上的每一个青少年。"},
+          {"en": "But the study warns that it is teenagers who engage in all three of these practices in the extreme who are truly in jeopardy.", "zh": "但该研究警告说，真正处于危险之中的，是把这三种行为都做到极端的青少年。"},
+          {"en": "Because their behaviors are not usually seen as a red flag, these young people have been dubbed the \"invisible risk\" group by the study's authors.", "zh": "由于这些行为通常不被视为危险信号，这些年轻人被研究作者称为“隐形风险”群体。"}
+        ]},
+        {"sentences": [
+          {"en": "\"In some ways they're at greater risk of falling through the cracks,\" says researcher Vladimir Carli.", "zh": "“在某些方面，他们更有可能被漏掉、得不到帮助，”研究员弗拉基米尔·卡尔利说。"},
+          {"en": "\"While most parents, teachers and clinicians would react to an adolescent using drugs or getting drunk, they may easily overlook teenagers who are engaging in inconspicuous behaviors.\"", "zh": "“大多数父母、老师和临床医生会对吸毒或喝醉的青少年作出反应，却可能轻易忽视那些行为不引人注意的青少年。”"}
+        ]},
+        {"sentences": [
+          {"en": "The study's authors surveyed 12,395 students and analyzed nine risk behaviors, including excessive alcohol use, illegal drug use, heavy smoking, high media use and truancy (逃学).", "zh": "研究作者调查了 12,395 名学生，分析了九种危险行为，包括过度饮酒、使用非法毒品、大量吸烟、大量接触媒体和逃学。"},
+          {"en": "Their aim was to determine the relationship between these risk behaviors and mental health issues in teenagers.", "zh": "他们的目的是确定这些危险行为与青少年心理健康问题之间的关系。"}
+        ]},
+        {"sentences": [
+          {"en": "About 58% of the students demonstrated none or few of the risk behaviors.", "zh": "约 58% 的学生没有或很少有这些危险行为。"},
+          {"en": "Some 13% scored high on all nine of the risk behaviors.", "zh": "约 13% 的学生在全部九种危险行为上得分都很高。"},
+          {"en": "And 29%, the \"invisible risk\" group, scored high on three in particular: They spent five hours a day or more on electronic devices.", "zh": "另有 29% 的学生——即“隐形风险”群体——在其中三种行为上得分特别高：他们每天花在电子设备上的时间达到 5 小时或更多。"},
+          {"en": "They slept six hours a night or less.", "zh": "他们每晚睡眠 6 小时或更少。"},
+          {"en": "And they neglected \"other healthy activities.\"", "zh": "他们还忽视了“其他健康活动”。"},
+          {"en": "The group that scored high on all nine of the risk behaviors was most likely to show symptoms of depression; in all, nearly 15% of this group reported being depressed, compared with just 4% of the low-risk group.", "zh": "在全部九种危险行为上得分都高的群体最有可能表现出抑郁症状；总的来说，该群体中近 15% 的人报告自己抑郁，而低风险群体中这一比例仅为 4%。"},
+          {"en": "But the invisible group wasn't far behind the high-risk set, with more than 13% of them exhibiting depression.", "zh": "但“隐形”群体与高风险群体相差不远，其中超过 13% 的人表现出抑郁。"},
+          {"en": "The findings caught Carli off guard.", "zh": "这些发现让卡尔利措手不及。"},
+          {"en": "\"We were very surprised,\" he says.", "zh": "“我们非常惊讶，”他说。"},
+          {"en": "\"The high-risk group and low-risk group are obvious.", "zh": "“高风险群体和低风险群体都很明显。"},
+          {"en": "But this third group was not only unexpected, it was so distinct and so large--nearly one third of our sample--that it became a key finding of the study.", "zh": "但第三个群体不仅出乎意料，而且如此独特、规模如此之大——几乎占我们样本的三分之一——以至于它成了这项研究的一项关键发现。"},
+          {"en": "\"Carli says that one of the most significant things about his study is that it provides new early-warning signs for parents, teachers and mental health-care providers.", "zh": "卡尔利说，他的研究最重要的意义之一是，它为父母、老师和心理健康服务提供者提供了新的预警信号。"},
+          {"en": "And early identification, support and treatment for mental health issues, he says, are the best ways to keep them from turning into full-blown disorders.", "zh": "他说，对心理健康问题及早识别并给予支持和治疗，是防止其发展成严重精神障碍的最佳办法。"}
+        ]}
+      ]
+    }
+  ]
+}

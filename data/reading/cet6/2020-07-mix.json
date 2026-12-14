@@ -1,0 +1,158 @@
+{
+  "id": "cet6-2020-07-mix",
+  "title": "2020年7月 六级真题 组合卷",
+  "category": "CET-6",
+  "date": "2020-07",
+  "source": "2020年7月六级真题(组合卷)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Children Understand Far More About Other Minds Than Long Believed",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Until a few decades ago, scholars believed that young children know very little, if anything, about what others are thinking.", "zh": "直到几十年前，学者们还认为，幼儿对他人在想什么几乎一无所知，即使有也少得可怜。"},
+          {"en": "Swiss psychologist Jean Piaget, who is credited with founding the scientific study of children’s thinking, was convinced that preschool children cannot consider what goes on in the minds of others.", "zh": "瑞士心理学家让·皮亚杰被认为是儿童思维科学研究的奠基人，他确信学龄前儿童无法考虑他人头脑中的想法。"},
+          {"en": "The interviews and experiments he conducted with kids in the middle of the 20th century suggested that they were trapped in their subjective viewpoints, incapable of imagining what others think, feel or believe.", "zh": "他在 20 世纪中叶对孩子所做的访谈和实验表明，他们受困于自己的主观视角，无法想象别人在想什么、感受什么或相信什么。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Much of the subsequent research on early childhood thinking was highly influenced by Piaget’s ideas.", "zh": "此后关于幼儿期思维的研究大多深受皮亚杰思想的影响。"},
+          {"en": "Scholars sought to refine his theory and empirically confirm his views.", "zh": "学者们力图完善他的理论，并用实证方法证实他的观点。"},
+          {"en": "But it became increasingly clear that Piaget seemed to have gravely underestimated the intellectual powers of very young kids before they can make themselves understood by speech.", "zh": "但越来越清楚的是，皮亚杰似乎严重低估了那些还不会用语言表达自己的幼儿的智力。"},
+          {"en": "Researchers began to devise ever more ingenious ways of figuring out what goes on in the minds of babies, and the resulting picture of their abilities shows subtle variations.", "zh": "研究人员开始想出越来越巧妙的方法来弄清婴儿头脑中在想什么，由此勾勒出的婴儿能力图景呈现出微妙的差异。"},
+          {"en": "Consequently, the old view of children’s egocentric (自我中心的) nature and intellectual weaknesses has increasingly fallen out of favor and become replaced by a more generous position that sees a budding sense not only of the physical world but also of other minds, even in the “youngest young.”", "zh": "因此，认为儿童天性自我中心、智力薄弱的旧观点越来越不受欢迎，取而代之的是一种更为宽容的看法：即便在“最小的幼儿”身上，也能看到一种不仅对物质世界、而且对他人心智的萌发意识。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Historically, children didn’t receive much respect for their mental powers.", "zh": "从历史上看，儿童的心智能力并未得到多少尊重。"},
+          {"en": "Piaget not only believed that children were “egocentric” in the sense that they were unable to differentiate between their own viewpoint and that of others; he was also convinced that their thinking was characterized by systematic errors and confusions.", "zh": "皮亚杰不仅认为儿童是“自我中心”的，即他们无法区分自己的观点和他人的观点；他还确信他们的思维带有系统性错误和混乱的特征。"},
+          {"en": "When playing with others, they don’t cooperate because they do not realize there are different roles and perspectives.", "zh": "与他人玩耍时，他们不合作，因为他们没有意识到存在不同的角色和视角。"},
+          {"en": "He was convinced that children literally cannot “get their act together”: instead of playing cooperatively and truly together, they play side by side, with little regard for others.", "zh": "他确信儿童简直无法“协调一致地行动”：他们不会合作、真正一起玩，而是各玩各的，很少顾及别人。"},
+          {"en": "And when speaking with others, a young child supposedly cannot consider the listener’s viewpoint but “talks to himself without listening to others.”", "zh": "而在与别人说话时，幼儿据说无法考虑听者的视角，只会“自说自话，不听别人”。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Piaget and his followers maintained that children go through something like a dark age of intellectual development before slowly and gradually becoming enlightened by reason and rationality as they reach school age.", "zh": "皮亚杰及其追随者坚持认为，儿童会经历某种智力发展的“黑暗时代”，直到达到学龄时才逐渐被理性和理智照亮。"},
+          {"en": "Alongside this enlightenment develops an ever growing understanding of other persons, including their attitudes and views of the world.", "zh": "伴随着这种启蒙，儿童对他人（包括他人的态度和对世界的看法）的理解也不断加深。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Today, a very different picture of children’s mental development emerges.", "zh": "如今，儿童心理发展呈现出截然不同的图景。"},
+          {"en": "Psychologists continually reveal new insights into the depth of young children’s knowledge of the world, including their understanding of other minds.", "zh": "心理学家不断提出关于幼儿对世界了解之深的新见解，包括他们对他人心智的理解。"},
+          {"en": "Recent studies suggest that even infants are sensitive to others’ perspectives and beliefs.", "zh": "最近的研究表明，甚至婴儿也能察觉他人的视角和信念。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Part of the motivation to revise some of Piaget’s conclusions stemmed from an ideological shift about the origin of human knowledge that occurred in the second half of the 20th century.", "zh": "人们之所以要修正皮亚杰的某些结论，部分原因在于 20 世纪下半叶发生的一场关于人类知识起源的观念转变。"},
+          {"en": "It became increasingly unpopular to assume that a basic understanding of the world can be built entirely from experience.", "zh": "认为对世界的基本认识完全可以由经验建立起来，这种假设越来越不受欢迎。"},
+          {"en": "This was in part prompted by theorist Noam Chomsky, who argued that something as complex as the rules of grammar cannot be picked up from exposure to speech, but is supplied by an inborn “language faculty.”", "zh": "这在某种程度上是由理论家诺姆·乔姆斯基促成的，他认为像语法规则这样复杂的东西无法从接触语言中获得，而是由与生俱来的“语言官能”提供的。"},
+          {"en": "Others followed suit and defined further “core areas” in which knowledge allegedly cannot be pieced together from experience but must be possessed at birth.", "zh": "其他人也纷纷效仿，进一步界定出一些“核心领域”，据称这些领域的知识无法由经验拼合而成，而必须是与生俱来的。"},
+          {"en": "One such area is our knowledge of others’ minds.", "zh": "其中之一就是我们对他人心智的认识。"},
+          {"en": "Some even argue that a basic knowledge of others’ minds is not only possessed by human infants, but must be evolutionarily old and hence shared by our nearest living relatives, the great apes.", "zh": "有人甚至主张，对他人心智的基本认识不仅人类婴儿具备，而且必定在进化上由来已久，因此我们现存的近亲——类人猿——也同样具有。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "To prove that infants know more in this realm than had been acknowledged, researchers needed to come up with innovative ways of showing it.", "zh": "要证明婴儿在这一领域的所知超过人们以往承认的程度，研究人员需要想出新方法来展示这一点。"},
+          {"en": "A big part of why we now recognize so much more of kids’ intellectual capacities is the development of much more sensitive research tools than Piaget had at his disposal.", "zh": "我们如今之所以能认识到儿童具有多得多的智力能力，很大程度上是因为研究工具比皮亚杰当年可用的要灵敏得多。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Instead of engaging babies in dialog or having them execute complex motor tasks, the newer methods capitalize on behaviors that have a firm place in infants’ natural behavior repertoire: looking, listening, sucking, making facial expressions, gestures and simple manual actions.", "zh": "新方法不再让婴儿参与对话或完成复杂的动作任务，而是利用婴儿自然行为库中根深蒂固的行为：看、听、吮吸、做面部表情、手势和简单的手部动作。"},
+          {"en": "The idea of focusing on these “small behaviors” is that they give kids the chance to demonstrate their knowledge implicitly and spontaneously without having to respond to questions or instructions.", "zh": "关注这些小行为的思路在于，它们让孩子有机会以内隐、自发的方式展示自己的知识，而无需回答提问或听从指令。"},
+          {"en": "For example, children might look longer at an event that they did not expect to happen, or they might show facial expressions indicating that they have sympathetic concern for others.", "zh": "例如，孩子对意料之外的事件可能会看得更久，或者会露出表情，表明他们对他人怀有同情和关切。"},
+          {"en": "When researchers measure these less demanding, and often involuntary, behaviors, they can detect a sensitivity to others’ mental states at a much younger age than with the more taxing methods that Piaget and his followers deployed.", "zh": "当研究人员测量这些要求较低、且往往不由自主的行为时，他们能检测出婴儿对他人心理状态的敏感，而且检测到的年龄比使用皮亚杰及其追随者所采用的更费力方法时要小得多。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "In the 1980s, these kinds of implicit measures became customary in developmental psychology.", "zh": "20 世纪 80 年代，这类内隐测量在发展心理学中成为惯例。"},
+          {"en": "But it took a while longer before these tools were employed to measure children’s grasp of the mental lives of others.", "zh": "但又过了一段时间，这些工具才被用来测量儿童对他人心理生活的把握。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "In a set of experiments, my colleagues at the University of Southern California and I found evidence that babies can even anticipate how others will feel when their expectations are disappointed.", "zh": "在一系列实验中，我和南加州大学的同事们发现了证据：婴儿甚至能预期他人在期望落空时的感受。"},
+          {"en": "We acted out several puppet (木偶) shows in front of two-year-old children.", "zh": "我们在两岁儿童面前表演了几场木偶剧。"},
+          {"en": "In these puppet shows, a protagonist (Cookie Monster) left his precious belongings (cookies) on stage and later returned to fetch them.", "zh": "在这些木偶剧中，主角（甜饼怪）把他珍视的东西（饼干）留在舞台上，后来又回来取。"},
+          {"en": "What the protagonist did not know was that an antagonist had come and messed with his possessions.", "zh": "主角不知道的是，一个反派角色来过，把他的东西弄乱了。"},
+          {"en": "The children had witnessed these acts and attentively watched the protagonist return.", "zh": "孩子们目睹了这些举动，并专注地看着主角回来。"},
+          {"en": "We recorded children’s facial and bodily expressions.", "zh": "我们记录了孩子的面部和身体表情。"},
+          {"en": "Children bit their lips, wrinkled their nose or wiggled (扭动) in their chair when the protagonist came back, as if they anticipated the bewilderment and disappointment he was about to experience.", "zh": "主角回来时，孩子们咬嘴唇、皱鼻子，或在椅子上扭来扭去，仿佛预料到了他即将经历的困惑和失望。"},
+          {"en": "Importantly, children showed no such reactions and remained calm when the protagonist had seen the events himself and thus knew what to expect.", "zh": "重要的是，当主角亲眼看到了这些事、因而知道会发生什么时，孩子们没有这类反应，依然很平静。"},
+          {"en": "Our study reveals that by the tender age of two, kids not only track what others believe or expect; they can even foresee how others will feel when they discover reality.", "zh": "我们的研究表明，孩子到两岁这么小的年纪，不仅会追踪别人相信或期待什么，甚至能预见到别人发现真相时的感受。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Studies like this reveal that there is much more going on in small kids’ and even infants’ minds than was previously believed.", "zh": "这类研究显示，幼童乃至婴儿头脑中发生的事情远比人们以往认为的要多。"},
+          {"en": "With the explicit measures used by Piaget and successors, these deeper layers of kids’ understanding cannot be accessed.", "zh": "用皮亚杰及其后继者所采用的外显测量方法，无法触及孩子理解的这些更深层次。"},
+          {"en": "The new investigative tools demonstrate that kids know more than they can say: when we scratch beneath the surface, we find an emerging understanding of relations and perspectives that Piaget probably did not dream of.", "zh": "新的研究工具表明，孩子知道的比他们能说出来的多：当我们挖掘表象之下，会发现一种正在萌发的对关系和视角的理解，这大概是皮亚杰做梦也想不到的。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "Despite these obvious advances in the study of young children’s thinking, it would be a grave mistake to dismiss the careful and systematic analyses compiled by Piaget and others before the new tests dominated the scene because the original methods revealed essential facts about how children think that the new methods cannot uncover.", "zh": "尽管幼儿思维研究取得了这些明显的进展，但若在新测试占据主导地位之后就否定皮亚杰等人此前所做的细致而系统的分析，那将是个严重错误，因为原有方法揭示了关于儿童如何思考的一些本质事实，而新方法无法揭示这些事实。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "There’s no consensus in today’s science community about how much we can infer from a look, a facial expression or a hand gesture.", "zh": "对于从一个眼神、一个面部表情或一个手势中能推断出多少信息，当今科学界尚无共识。"},
+          {"en": "These behaviors clearly indicate a curiosity about what goes on in the mind of others, and probably a set of early intuitions coupled with a willingness to learn more.", "zh": "这些行为清楚地表明了一种对他人头脑中在想什么的好奇，也可能表明一整套早期的直觉，再加上一种想了解更多东西的意愿。"},
+          {"en": "They pave the way to richer and more explicit forms of understanding of the minds of others.", "zh": "它们为更丰富、更明确地理解他人心智铺平了道路。"},
+          {"en": "But they can in no way replace the child’s growing ability to articulate and refine her understanding of how people behave and why.", "zh": "但它们绝不能取代孩子日渐增强的能力——清晰地表达并完善自己对人们如何行事、为何如此行事的理解。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "People often discuss the dangers of too much stress, but lately a very different view of stress is gaining popularity: this view of stress, held by members of the positive stress movement, argues that stress might actually be beneficial.", "zh": "人们常常讨论压力过大的危害，但近来一种截然不同的压力观正日益流行：这种由“积极压力运动”成员所持的压力观认为，压力实际上可能是有益的。"},
+          {"en": "The positive stress movement is made up of people such as Zachary Rapp who are looking for an edge in a competitive world, and Rapp’s routine is a good example of followers of the movement.", "zh": "积极压力运动由扎卡里·拉普这样的人组成，他们想在竞争激烈的世界中谋求优势；而拉普的日常安排就是该运动追随者的一个很好的例子。"},
+          {"en": "He wakes up most mornings at dawn, goes for a run, sips black coffee while ripping through emails, and then steps into a freezing cold shower.", "zh": "大多数早晨，他天一亮就起床，出去跑步，一边快速处理邮件一边小口喝黑咖啡，然后冲一个冰冷刺骨的冷水澡。"},
+          {"en": "This is a routine designed to reduce the stress of running simultaneously three different health and biotechnology companies for 18 hours a day.", "zh": "这套日常安排是为了减轻压力——他每天要花 18 个小时同时经营三家不同的健康与生物技术公司。"}
+        ]},
+        {"sentences": [
+          {"en": "Although Rapp’s practices may sound extreme, he is part of a growing movement, consisting largely of tech industry workers who claim that such radical tactics will help them live better and longer.", "zh": "尽管拉普的做法听起来可能有些极端，但他属于一场不断壮大的运动，参与者主要是科技行业的从业者，他们声称这种激进的手段能帮助他们活得更好、更长寿。"},
+          {"en": "Inspired by influential figures in different fields, including entertainers, athletes, entrepreneurs and scientists, positive stress practitioners seek out some combination of extreme temperatures, restrictive diets, punishing exercise routines and general discomfort.", "zh": "受娱乐明星、运动员、企业家和科学家等各领域有影响力人物的启发，积极压力的践行者会去尝试把极端温度、严格限制的饮食、高强度的锻炼安排和种种身体不适组合起来的做法。"}
+        ]},
+        {"sentences": [
+          {"en": "Rapp argues that positive stress keeps him balanced.", "zh": "拉普认为，积极压力让他保持平衡。"},
+          {"en": "In addition to running and freezing showers, Rapp uses ice baths, hot yoga, and unconventional eating practices such as eliminating dairy, sugar, alcohol and various other foods high in carbohydrates.", "zh": "除了跑步和冷水淋浴，拉普还采用冰浴、高温瑜伽以及一些非传统的饮食做法，比如不吃乳制品、糖、酒精以及各种其他碳水化合物含量高的食物。"},
+          {"en": "He believes that these practices, which put stress on his body, actually make him feel less stress from work.", "zh": "他认为，这些给他的身体施加压力的做法，实际上让他感受到的工作压力更小。"},
+          {"en": "However, Rapp does not credit anyone in particular for his choices: he said he started using these methods in college, where he got into the habit of taking ice baths to recover from sports.", "zh": "不过，拉普并不把这些选择归功于某个特定的人：他说自己上大学时就开始用这些方法，当时他养成了洗冰浴来从运动中恢复的习惯。"},
+          {"en": "He got back into it while trying to get his three companies off the ground.", "zh": "他是在设法让自己的三家公司起步时又重新拾起了这套做法。"}
+        ]},
+        {"sentences": [
+          {"en": "Rapp works long hours and sleeps only five to seven hours a night but he said he only gets sick once a year.", "zh": "拉普工作时间很长，每晚只睡五到七个小时，但他说自己一年只生病一次。"},
+          {"en": "For him, the difference between day-to-day stress, like the kind we feel when moving apartments, and positive stress is that the latter involves pushing the body to extremes and forcing it to build up a tolerance.", "zh": "在他看来，日常压力——比如我们搬家时感到的那种压力——与积极压力的区别在于，后者要把身体逼到极限，迫使身体建立起耐受力。"}
+        ]},
+        {"sentences": [
+          {"en": "One thought leader in the positive stress world is Dutch extreme athlete Wim Hof, who earned the name “ice man” for his ability to withstand severe cold using deep breathing exercises.", "zh": "积极压力领域的一位思想领袖是荷兰极限运动员维姆·霍夫，他凭借用深呼吸练习抵御严寒的能力，赢得了“冰人”的称号。"},
+          {"en": "Hof’s ideas have become popular among tech industry elites and, thanks to Hof, cold showers are now a trend; indeed, some even call it a form of therapy.", "zh": "霍夫的理念在科技行业精英中流行起来；多亏了霍夫，冷水淋浴如今成了一种潮流，甚至有人把它称为一种疗法。"}
+        ]},
+        {"sentences": [
+          {"en": "But it is important to note that not everyone agrees with these practitioners; indeed, some medical professionals argue that positive stress is not for everyone, and that it might even be dangerous for people who are unhealthy or older.", "zh": "但需要注意的是，并非人人都认同这些践行者的做法；事实上，一些医学专业人士认为，积极压力并非人人适用，对不健康或年纪较大的人来说甚至可能有危险。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Is hunting good or bad for the environment?", "zh": "狩猎对环境是有利还是有害？"},
+          {"en": "Like so many hot button issues, the answer to this question depends upon who you ask.", "zh": "和许多热点问题一样，这个问题的答案取决于你问的是谁。"},
+          {"en": "On the one hand, some say, nothing could be more natural than hunting, and indeed just about every animal species—including humans—has been either predator or prey at some point in its evolution.", "zh": "一方面，有人说，没有什么比狩猎更自然了；事实上，几乎每一种动物——包括人类——在其演化的某个阶段都曾是捕食者或猎物。"},
+          {"en": "And, ironic as it sounds, since humans have wiped out many animal predators, some see hunting as a natural way to reduce the herds of prey animals that now reproduce beyond the environment’s carrying capacity.", "zh": "而且，听起来颇具讽刺意味的是，由于人类消灭了许多动物捕食者，一些人把狩猎看作一种自然的方式，用来减少那些如今繁殖数量已超出环境承载能力的猎物种群。"}
+        ]},
+        {"sentences": [
+          {"en": "On the other hand, many environmental and animal advocates see hunting as savage, arguing that it is morally wrong to kill animals, regardless of practical considerations.", "zh": "另一方面，许多环保人士和动物保护人士认为狩猎很野蛮，他们主张，不管从实际角度怎么考虑，杀死动物在道德上都是错误的。"},
+          {"en": "According to Glenn Kirk of the California-based The Animals’ Voice, hunting “causes immense suffering to individual wild animals...” and is “ irrationally cruel because unlike natural predation (捕食), hunters kill for pleasure...”", "zh": "总部位于加州的《动物之声》的格伦·柯克说，狩猎“给野生动物个体带来巨大痛苦……”，而且“残忍得毫无道理，因为与自然捕食不同，猎人杀戮是为了取乐……”"},
+          {"en": "He adds that, despite hunters’ claims that hunting keeps wildlife populations in balance, hunters’ license fees are used to “manipulate a few game species into overpopulation at the expense of a much larger number of non-game species, resulting in the loss of biological diversity, genetic integrity and ecological balance.”", "zh": "他补充说，尽管猎人声称狩猎能保持野生动物数量平衡，但猎人的许可证费用却被用来“操纵少数狩猎物种，使其数量过剩，牺牲的却是数量多得多的非狩猎物种，导致生物多样性、遗传完整性和生态平衡的丧失”。"}
+        ]},
+        {"sentences": [
+          {"en": "Beyond moral issues, others contend that hunting is not practical.", "zh": "除了道德问题，还有人认为狩猎并不实用。"},
+          {"en": "According to the Humane Society of the United States, the vast majority of hunted species—such as waterfowl, rabbits, upland birds and mourning doves—“provide minimal nutrition and do not require population control.”", "zh": "美国人道协会称，绝大多数被猎杀的物种——如水禽、兔子、高地鸟类和哀鸽——“提供的营养极少，也不需要控制数量”。"},
+          {"en": "Author Gary E. Varner suggests in his book, In Nature’s Interests, that some types of hunting may be morally justifiable while others may not be.", "zh": "作家加里·E·瓦纳在其《为了自然的利益》一书中提出，某些类型的狩猎在道德上或许是正当的，而另一些则可能不是。"},
+          {"en": "Hunting “designed to secure the aggregate welfare of the target species, the integrity of its ecosystem, or both ”—what Varner terms “ therapeutic hunting”—is defensible, while subsistence and sport hunting—both of which only benefit human beings—is not.", "zh": "“旨在保障目标物种的整体福祉、其生态系统的完整性，或二者兼而有之”的狩猎——瓦纳称之为“治疗性狩猎”——是站得住脚的；而维持生计的狩猎和娱乐性狩猎——这两者都只对人类有益——则站不住脚。"}
+        ]},
+        {"sentences": [
+          {"en": "Regardless of one’s individual stance, fewer Americans hunt today than in recent history.", "zh": "无论个人立场如何，与近期的历史相比，如今狩猎的美国人更少。"},
+          {"en": "Data gathered by the U.S. Fish & Wildlife Service in 2006 show that only five percent of Americans— some 12.5 million individuals—consider themselves hunters today, down from nine percent in 2001 and 15 percent in 1996.", "zh": "美国鱼类及野生动物管理局 2006 年收集的数据显示，如今只有 5% 的美国人——约 1250 万人——认为自己是猎人，低于 2001 年的 9% 和 1996 年的 15%。"}
+        ]},
+        {"sentences": [
+          {"en": "Public support for hunting, however, is on the rise.", "zh": "然而，公众对狩猎的支持正在上升。"},
+          {"en": "A 2007 survey by Responsive Management Inc. found that eighty percent of respondents agreed that “hunting has a legitimate place in modern society,” and the percentage of Americans indicating disapproval of hunting declined from 22 percent in 1995 to 16 percent in 2007.", "zh": "Responsive Management 公司 2007 年的一项调查发现，80% 的受访者认同“狩猎在现代社会中有正当的一席之地”，而表示不赞成狩猎的美国人比例从 1995 年的 22% 下降到 2007 年的 16%。"}
+        ]},
+        {"sentences": [
+          {"en": "Perhaps matching the trend among the public, green leaders are increasingly advocating cooperation between hunters and environmental groups: After all, both deplore urban sprawl and habitat destruction.", "zh": "也许是与公众中的这一趋势相呼应，环保领袖们越来越多地倡导猎人同环保组织合作：毕竟，两者都强烈反对城市无序扩张和栖息地破坏。"}
+        ]}
+      ]
+    }
+  ]
+}

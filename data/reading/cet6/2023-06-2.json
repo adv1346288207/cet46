@@ -1,0 +1,183 @@
+{
+  "id": "cet6-2023-06-2",
+  "title": "2023年6月 六级真题 第2套",
+  "category": "CET-6",
+  "date": "2023-06",
+  "source": "2023年6月六级真题(第2套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Why We Need Tiny Colleges",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "We’re experiencing the rebirth of smallness.", "zh": "我们正在经历“小”的复兴。"},
+          {"en": "Farmers markets, tiny homes, and brew pubs all exemplify our love of smallness.", "zh": "农夫市集、微型住宅和自酿啤酒吧，都体现了我们对“小”的喜爱。"},
+          {"en": "So do charter schools, coffee shops, and local bookstores.", "zh": "特许学校、咖啡馆和本地书店也是如此。"},
+          {"en": "Small is often (but not always) more affordable, healthier, and sustainable, but its finest characteristic, the one that turns charm into love, is that going small allows us to be more fully who we are.", "zh": "“小”往往（但并非总是）更经济实惠、更健康、更可持续，但它最精妙的特质——正是这一特质把魅力变成了爱——在于，走向“小”让我们能更充分地做自己。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "In higher education the trend is mostly in the opposite direction: Universities with 20,000 or 30,000 students are considered “mid-sized”.", "zh": "在高等教育领域，潮流大多朝着相反的方向：拥有 2 万或 3 万名学生的大学被视为“中等规模”。"},
+          {"en": "The nation’s largest university, Arizona State University, has 80,000 students on campus and aims to enroll another 100,000 students online.", "zh": "全美最大的大学亚利桑那州立大学有 8 万名在校学生，并计划再招收 10 万名学生在线学习。"},
+          {"en": "At the other end of the spectrum is a handful of colleges that have fewer than a hundred students on campus and no online courses: colleges such as Sterling College, Thomas More College of Liberal Arts, and Deep Springs College.", "zh": "而在光谱的另一端，是少数几所在校生不足一百人、且不开设在线课程的学院：如斯特灵学院、托马斯·莫尔文理学院和深泉学院。"},
+          {"en": "These colleges are so small that they can only be called “tiny.”", "zh": "这些学院小到只能被称为“微型”。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Tiny colleges focus not just on a young person’s intellect, but on the young person as a whole.", "zh": "微型学院不仅关注年轻人的智力，更把年轻人作为一个完整的人来关注。"},
+          {"en": "Equally important, tiny colleges ask, “How can education contribute to human flourishing and the well-being of the world?”", "zh": "同样重要的是，微型学院会问：“教育如何能促进人的充分发展与世界的福祉？”"},
+          {"en": "And they shape a college experience to address that question.", "zh": "它们据此来塑造大学的学习体验，以回应这一问题。"},
+          {"en": "They replace concerns about institutional growth with attention to the growth of students as fully developed participants in their communities.", "zh": "它们不再关心学校的规模增长，转而关注学生作为社区中充分发展的参与者的成长。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "I’ve had the privilege of teaching at three different institutions of higher learning during my career — a small liberal arts college and two mid-sized public universities.", "zh": "我有幸在职业生涯中于三所不同的高等院校任教——一所小型文理学院和两所中型公立大学。"},
+          {"en": "I’ve also been profoundly disappointed in each of these institutions, and in many of my colleagues, especially when it comes to helping students and preparing them for the many responsibilities of adulthood.", "zh": "但我也对这几所院校以及我的许多同事深感失望，尤其是在帮助学生、为他们承担成年人的种种责任做准备这方面。"},
+          {"en": "Administrators focus on the business of running a university, and most faculty focus on their scholarship and teaching their discipline.", "zh": "管理者专注于办大学的经营事务，而大多数教师则专注于自己的学术研究和本学科的教学。"},
+          {"en": "Little deliberate attention is given to how students mature as individuals and social beings.", "zh": "几乎没有人有意识地去关注学生如何作为个体、作为社会成员而成长成熟。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Having just retired from teaching at a public university, I’m now returning to my hometown of Flagstaff, Arizona, to establish a tiny college — Flagstaff College.", "zh": "我刚从一所公立大学退休，现在正回到我的家乡亚利桑那州弗拉格斯塔夫，创办一所微型学院——弗拉格斯塔夫学院。"},
+          {"en": "I’m convinced there’s a need for another type of education, one devoted to helping students come into their own and into this beautiful and troubled world.", "zh": "我确信人们需要另一种教育，一种致力于帮助学生找到自我、并融入这个美丽而多难的世界的教育。"},
+          {"en": "Young people need an education that will provide them with meaning, hope, courage, and passion, as well as information and skills.", "zh": "年轻人需要的教育，不仅要给他们知识和技能，还要给他们意义、希望、勇气和热情。"},
+          {"en": "Large institutions, I believe, are particularly ill-suited to this type of education.", "zh": "我认为，大型院校尤其不适合开展这类教育。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "There’s no “best of” list when it comes to tiny colleges, at least not yet.", "zh": "说到微型学院，目前并没有“最佳榜单”，至少现在还没有。"},
+          {"en": "But around the country people are creating new colleges that provide an alternative to small liberal arts colleges, large public universities, and online education.", "zh": "但在全美各地，人们正在创办新的学院，让人们在小型的文理学院、大型公立大学和在线教育之外还有另一种选择。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "With only 26 students, Deep Springs is the smallest college in the country and, quite likely, the most atypical (非典型的).", "zh": "深泉学院只有 26 名学生，是全美最小的学院，而且很可能也是最非典型的。"},
+          {"en": "Located on a working cattle ranch on the California-Nevada border, Deep Springs is a private, residential, two-year college for men, committed to educating students for “a life of service to humanity.”", "zh": "深泉学院位于加州与内华达州交界处一座仍在经营的养牛场里，是一所私立的男子寄宿制两年制学院，致力于教育学生过“服务人类的一生”。"},
+          {"en": "Founded by the electricity tycoon (大亨) L. L. Nunn in 1917, Deep Springs’ “curriculum” revolves around academics, labor, and self-governance.", "zh": "深泉学院由电力大亨 L. L. 纳恩于 1917 年创办，其“课程”围绕学业、劳动和自治三方面展开。"},
+          {"en": "In addition to their courses, students are charged with running the 155-acre ranch and overseeing the functioning of the college.", "zh": "除了上课，学生们还负责经营这座 155 英亩的牧场，并监管学院的日常运转。"},
+          {"en": "Students chair both the admissions and the curriculum committees.", "zh": "招生委员会和课程委员会都由学生担任主席。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "“Living in close community with one’s teachers and fellow students, and being forced to take on adult responsibilities, makes for one’s growth as a person,” says William Hunt, who graduated last year.", "zh": "“与老师和同学在一个紧密的社区中共同生活，并被迫承担起成年人的责任，这有助于一个人的成长，”去年毕业的威廉·亨特说。"},
+          {"en": "“To exist for very long in a community like that, you have to get over the question of whether you’re sufficiently talented or principled and get started worrying about how you can stretch yourself and your peers, how much you can manage to learn with them.”", "zh": "“要在这样的社区里长久待下去，你必须放下自己是否足够有才华、足够有原则这个问题，转而开始操心如何拓展自己和同伴的能力，以及能和他们一起学到多少东西。”"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "Sterling College, in Craftsbury Common, Vermont, is also very small — fewer than 100 students.", "zh": "位于佛蒙特州克拉夫茨伯里康芒的斯特灵学院也很小——学生不足 100 人。"},
+          {"en": "Unlike Deep Springs, Sterling focuses its curriculum on environmental and social justice issues, but like Deep Springs it places a high value on personal responsibility and manual labor.", "zh": "与深泉学院不同，斯特灵学院的课程侧重环境与社会公正问题，但它和深泉学院一样，高度重视个人责任和体力劳动。"},
+          {"en": "According to its catalog, a college education at Sterling combines “rigorous academics, roll-up-your-sleeves challenges, and good old hard work.”", "zh": "据其学校介绍，斯特灵学院的大学教育融合了“严谨的学术、挽起袖子迎接的挑战，以及实实在在的苦干”。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "The average tuition at a small liberal-arts college is $30,000 to $40,000 a year, not including the cost of living on campus, as compared to $8,000 to $10,000 a year for tuition alone at a public university.", "zh": "小型文理学院的平均学费为每年 3 万至 4 万美元，还不包括校内住宿生活费；相比之下，公立大学仅学费一项每年就要 8000 至 1 万美元。"},
+          {"en": "Of the tiny colleges, only Deep Springs doesn’t charge tuition or room and board; students pay only for books and the cost of traveling to and from college.", "zh": "在这些微型学院中，只有深泉学院不收学费和食宿费，学生只需支付书本费和往返学校的交通费。"},
+          {"en": "If tiny schools are to become a player on the higher education scene, they will need to find a way to be truly affordable.", "zh": "微型学院要想在高等教育舞台上占有一席之地，就必须找到办法，真正做到让人上得起。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Doing so may not be that difficult so long as they do not pattern themselves too closely on existing norms.", "zh": "只要它们不过分照搬现有的规范模式，做到这一点或许并不太难。"},
+          {"en": "We’ve come to believe that a good college should have many academic programs and excellent facilities, posh (豪华的) dorms, an array of athletic programs, and a world-class student activity center.", "zh": "我们已经渐渐相信，一所好大学应该拥有众多学科专业和一流设施、豪华的宿舍、一系列体育项目，以及世界级的学生活动中心。"},
+          {"en": "Imagine a good college without a climbing wall!", "zh": "想象一下，一所好大学竟然没有攀岩墙！"},
+          {"en": "We also have accepted the idea that college presidents, and their many vice-presidents, should be paid like their counterparts in the business world and that higher education requires an elaborate, up-to-date technology infrastructure.", "zh": "我们也接受了这样的观念：大学校长及其众多副校长应该拿到与商界同行相当的薪酬，高等教育需要一套精细而先进的技术基础设施。"},
+          {"en": "All of this drives up the cost of education.", "zh": "所有这一切都推高了教育成本。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "The “trick” to making tiny colleges affordable, if that’s the right word, is simplicity.", "zh": "让微型学院变得让人上得起的“诀窍”——如果这个词用得恰当的话——就是简单。"},
+          {"en": "At its core, education is a human-to-human interaction.", "zh": "从本质上讲，教育是人与人之间的互动。"},
+          {"en": "Reflecting on his own college education, President Garfield once commented that an ideal college would consist of nothing more than the legendary teacher Mark Hopkins on one end of a log and a student on the other.", "zh": "加菲尔德总统在回顾自己的大学教育时曾评论说，一所理想的大学不过就是传奇教师马克·霍普金斯坐在一根木头的一端、一名学生坐在另一端。"},
+          {"en": "The economics of a tiny college, in other words, might be similar to that of a tiny house.", "zh": "换句话说，微型学院的经济账可能和微型住宅相似。"},
+          {"en": "Because it is small, a tiny house costs less to build and less to furnish, insure, and maintain.", "zh": "因为面积小，微型住宅的建造成本更低，配置家具、上保险和日常维护的花费也更少。"},
+          {"en": "But the economic benefits of a small house don’t end there.", "zh": "但小房子的经济效益不止于此。"},
+          {"en": "Tiny homes discourage homeowners from buying stuff that they really don’t need, because there’s no place to put it.", "zh": "微型住宅让房主不愿去买自己其实并不需要的东西，因为根本没地方放。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "I’m a late convert to the idea of tiny colleges, and I fully understand the need for many diverse types of educational institutions.", "zh": "我是很晚才接受微型学院这一理念的，我也完全理解需要多种不同类型的教育机构。"},
+          {"en": "Academic research and job training are important, but tiny colleges aren’t suited for either.", "zh": "学术研究和职业培训都很重要，但微型学院并不适合其中任何一项。"},
+          {"en": "The educational needs of a complex society are themselves complex, and no single model can meet all of these needs.", "zh": "复杂社会的教育需求本身就是复杂的，没有哪一种模式能满足所有这些需求。"},
+          {"en": "But I’m now convinced there’s an educational need that’s now going almost completely unmet: namely, the need to help young people transition into adulthood.", "zh": "但我现在确信，有一项教育需求如今几乎完全得不到满足：那就是帮助年轻人过渡到成年阶段的需求。"},
+          {"en": "Tiny colleges can do this better than any other type of educational institution.", "zh": "微型学院在这方面能比其他任何类型的教育机构做得更好。"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "The ultimate justification for a tiny college is the conviction that each of us comes into our full humanity by close interaction with those who know and care for us, and that one of the basic purposes of higher education is social.", "zh": "微型学院存在的最终理由，是这样一种信念：我们每个人都通过与了解并关心我们的人密切交往，才成为完整的人；而高等教育的基本目的之一是社会性的。"},
+          {"en": "Although we give lip service to the idea that a college education will make us better people, when all’s said and done, we think of higher education primarily in economic terms.", "zh": "尽管我们口头上承认大学教育会让我们成为更好的人，但说到底，我们主要还是从经济角度看待高等教育。"},
+          {"en": "We’ve come to think of higher education as a means to make a living rather than make a life.", "zh": "我们已经渐渐把高等教育看作谋生的手段，而不是成就人生的途径。"},
+          {"en": "We’ve also come to see higher education as a private good rather than a public one.", "zh": "我们也渐渐把高等教育视为一种私人利益，而非公共利益。"},
+          {"en": "Tiny colleges are not the answer to all of our educational requirements, but they’re an answer to one of our most basic educational necessities: the need to produce thoughtful, engaged, and compassionate human beings.", "zh": "微型学院并不能满足我们所有的教育要求，但它们能回应我们最基本的教育需求之一：培养善于思考、积极参与、富有同情心的人。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "If you’re someone who has turned to snacking on junk food more in the pandemic (大流行病), you’re not alone.", "zh": "如果你在疫情期间更多地靠垃圾食品当零食，那你并不孤单。"},
+          {"en": "Investigative reporter Michael Moss says processed food is engineered to hook you, not unlike alcohol, cigarettes, or other harmful substances.", "zh": "调查记者迈克尔·莫斯说，加工食品在设计上就是为了让你上瘾，这与酒精、香烟或其他有害物质并无二致。"},
+          {"en": "His 2013 book, Salt Sugar Fat, explored food companies’ aggressive marketing of those products and their impact on our health.", "zh": "他在 2013 年出版的《盐糖脂》一书中，探讨了食品公司对这些产品的激进营销及其对我们健康的影响。"},
+          {"en": "In his new book, Hooked, Moss updates the food giants’ efforts to keep us eating what they serve, and how they’re responding to complaints from consumers and health advocates.", "zh": "在新书《上瘾》中，莫斯介绍了食品巨头为让我们继续吃它们提供的食品所做的最新努力，以及它们如何回应消费者和健康倡导者的投诉。"}
+        ]},
+        {"sentences": [
+          {"en": "Processed food is inexpensive, it’s legal, and it’s everywhere.", "zh": "加工食品便宜、合法，而且无处不在。"},
+          {"en": "Companies’ advertising is cueing us to remember those products and we want those products constantly.", "zh": "食品公司的广告在不断提示我们记住那些产品，于是我们会不停地想吃那些东西。"},
+          {"en": "So the food environment is one of those key things that makes food even more problematic for so many people.", "zh": "因此，食品环境就是那些让食物对许多人来说更加成问题的关键因素之一。"},
+          {"en": "Memory, nostalgia (怀旧) in particular, plays a big role in the foods we crave.", "zh": "记忆，尤其是怀旧，在我们渴望某些食物方面起着重要作用。"},
+          {"en": "Soda companies discovered that if they put a soda in the hands of a child when they’re at a ball game with their parents, that soda will forever be associated with that joyous moment.", "zh": "汽水公司发现，如果公司把一瓶汽水放到正在和父母一起看球赛的孩子手里，那瓶汽水就会永远与那个欢乐时刻联系在一起。"},
+          {"en": "Later in life, when that child wants to experience a joyous moment, they’re going to think of soda.", "zh": "长大后，当这个孩子想要体验欢乐时刻时，就会想到汽水。"},
+          {"en": "Many people seek comfort in the snacks they remember from childhood.", "zh": "许多人在自己童年记忆中的零食里寻求慰藉。"}
+        ]},
+        {"sentences": [
+          {"en": "Moss examines the way companies capitalize on our memories, cravings and brain chemistry to keep us snacking.", "zh": "莫斯考察了食品公司如何利用我们的记忆、渴望和大脑化学机制来让我们不停地吃零食。"}
+        ]},
+        {"sentences": [
+          {"en": "One of the reasons I came to think that some of these food products are even more powerful, more troublesome than drugs can be is memory.", "zh": "我之所以逐渐认为某些食品甚至比毒品更强大、更麻烦，原因之一就是记忆。"},
+          {"en": "What we eat is all about memory.", "zh": "我们吃什么，全都与记忆有关。"},
+          {"en": "And we begin forming memories for food at a really early age.", "zh": "我们很早就开始形成对食物的记忆。"},
+          {"en": "And we keep those memories for a lifetime.", "zh": "而且这些记忆会伴随我们一生。"},
+          {"en": "Knowing this, the food industry spends lots of time trying to shape the memories that we have for their products.", "zh": "食品行业深知这一点，因此花大量时间试图塑造我们对它们产品的记忆。"},
+          {"en": "One of the features of addiction that scientists studying drug addiction discovered back in the 1990s was that the faster a substance hits the brain, the more apt we are as a result to act impulsively.", "zh": "研究毒品成瘾的科学家早在 20 世纪 90 年代就发现，成瘾的一个特征是：某种物质进入大脑的速度越快，我们就越容易因此冲动行事。"},
+          {"en": "There’s nothing faster than food in its ability to hit the brain.", "zh": "在进入大脑的速度上，没有什么比食物更快。"},
+          {"en": "For Moss, this puts the notion of “fast food” in an entirely new light as this isn’t limited to fast food chains — almost 90% of food products in grocery stores are processed foods.", "zh": "在莫斯看来，这使人们对“快餐”这一概念有了全新的认识，因为这种情况并不局限于快餐连锁店——杂货店里近 90% 的食品都是加工食品。"},
+          {"en": "Everything in the industry is about speed, from manufacturing to packaging.", "zh": "这个行业的一切都讲究速度，从生产到包装都是如此。"},
+          {"en": "Overall, Moss outlines the industry’s dependence on making their products inexpensive, super delicious, and incredibly convenient for consumers.", "zh": "总体而言，莫斯概述了该行业如何依赖将其产品做得便宜、超级美味，并且对消费者极其方便。"},
+          {"en": "Now that more and more people care about what they put in their bodies and are wanting to eat healthier, these companies are finding it really difficult to meet that new demand because of their own addiction to making these convenience foods.", "zh": "既然越来越多的人在意自己吃进身体的东西，想要吃得更健康，这些公司发现自己很难满足这一新需求，因为它们自己已经沉迷于生产这类方便食品。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Chimpanzees (黑猩猩), human beings’ closest animal relatives, share up to 98% of our genes.", "zh": "黑猩猩是人类在动物界最近的亲戚，与我们的基因相似度高达 98%。"},
+          {"en": "Yet humans and chimpanzees lead very different lives.", "zh": "然而，人类和黑猩猩过着截然不同的生活。"},
+          {"en": "Fewer than 300,000 wild chimpanzees live in a few forested corners of Africa today, while humans have colonized every corner of the globe.", "zh": "如今，野生黑猩猩不足 30 万只，只生活在非洲少数几片森林角落里，而人类已经遍布全球各个角落。"},
+          {"en": "At more than 7 billion, human population dwarfs that of nearly all other mammals — despite our physical weaknesses.", "zh": "人类人口超过 70 亿，尽管我们体格上存在劣势，这一数字仍使几乎所有其他哺乳动物相形见绌。"},
+          {"en": "What could account for our species’ incredible evolutionary successes?", "zh": "我们这个物种令人难以置信的进化成功可能是什么原因造成的？"}
+        ]},
+        {"sentences": [
+          {"en": "One obvious answer is our big brains.", "zh": "一个显而易见的答案就是我们的大脑很大。"},
+          {"en": "It could be that our raw intelligence gave us an unprecedented ability to think outside the box, innovating solutions to thorny problems as people migrated across the globe.", "zh": "也许是我们与生俱来的智力赋予了我们前所未有的打破常规思维的能力，在人类迁徙到全球各地的过程中创造出解决棘手问题的办法。"}
+        ]},
+        {"sentences": [
+          {"en": "But a growing number of cognitive scientists and anthropologists (人类学家) are rejecting that explanation.", "zh": "但越来越多的认知科学家和人类学家不认同这一解释。"},
+          {"en": "They think that, rather than making our living as innovators, we survive and thrive precisely because we don’t think for ourselves.", "zh": "他们认为，我们并不是靠当创新者来谋生的；我们之所以能够生存并兴旺，恰恰是因为我们并不自己独立思考。"},
+          {"en": "Instead, people cope with challenging climates and ecological contexts by carefully copying others.", "zh": "相反，人们是通过仔细模仿他人来应对严酷的气候和生态环境的。"}
+        ]},
+        {"sentences": [
+          {"en": "In a famous study, psychologists Victoria Horner and Andrew Whiten showed two groups of test subjects — children and chimpanzees — a mechanical box with a treat inside.", "zh": "在一项著名的研究中，心理学家维多利亚·霍纳和安德鲁·怀滕向两组测试对象——儿童和黑猩猩——展示了一个里面放着食物的机械箱子。"},
+          {"en": "In one condition, the box was opaque, while in the other it was transparent.", "zh": "在一种条件下，箱子是不透明的，而在另一种条件下则是透明的。"},
+          {"en": "The experimenters demonstrated how to open the box to retrieve the treat, but they also included the irrelevant step of tapping on the box with a stick.", "zh": "实验者演示了如何打开箱子取出食物，但还加入了一个无关的步骤：用棍子敲箱子。"},
+          {"en": "Oddly, the children carefully copied all the steps to open the box, even when they could see that the stick had no practical effect.", "zh": "奇怪的是，孩子们一丝不苟地照搬了打开箱子的所有步骤，即使他们能看出这根棍子并无实际作用。"},
+          {"en": "That is, they copied irrationally: Instead of doing only what was necessary to get their reward, children slavishly imitated every action they’d witnessed.", "zh": "也就是说，他们的模仿是不理性的：孩子们不是只做拿到奖励所必需的动作，而是盲目地照搬他们看到的每一个动作。"}
+        ]},
+        {"sentences": [
+          {"en": "Of course, that study only included three- and four-year-olds.", "zh": "当然，那项研究的对象只有三四岁的孩子。"},
+          {"en": "But additional research has shown that older children and adults are even more likely to mindlessly copy others’ actions, and infants are less likely to over-imitate — that is, to precisely copy even impractical actions.", "zh": "但更多研究表明，年龄更大的儿童和成年人反而更可能不加思考地照搬他人的动作，而婴儿过度模仿——也就是连不切实际的动作也精确照搬——的可能性较小。"}
+        ]},
+        {"sentences": [
+          {"en": "By contrast, chimpanzees in the study only over-imitated in the opaque condition.", "zh": "相比之下，研究中的黑猩猩只在不透明条件下才会过度模仿。"},
+          {"en": "In the transparent condition — where they saw that the stick was mechanically useless — they ignored that step entirely.", "zh": "而在透明条件下——它们看出这根棍子在机械原理上毫无用处——它们完全忽略了那个步骤。"},
+          {"en": "Other research has since supported these findings.", "zh": "此后其他研究也支持了这些发现。"}
+        ]},
+        {"sentences": [
+          {"en": "When it comes to copying, chimpanzees are more rational than human children or adults.", "zh": "在模仿这件事上，黑猩猩比人类儿童或成年人更理性。"},
+          {"en": "Where does the seemingly irrational human preference for over-imitation come from?", "zh": "人类这种看似不理性的过度模仿偏好又是从何而来？"},
+          {"en": "Anthropologist Joseph Henrich points out that people around the world rely on technologies that are often so complex that no one can learn them rationally.", "zh": "人类学家约瑟夫·亨里奇指出，世界各地的人所依赖的技术往往极其复杂，没有人能够理性地学会它们。"},
+          {"en": "Instead, people must learn them step by step, trusting in the wisdom of more experienced elders and peers.", "zh": "相反，人们必须一步一步地学习这些技术，并相信更有经验的长辈和同辈的智慧。"},
+          {"en": "So the next time you hear someone arguing passionately that everyone should embrace nonconformity and avoid imitating others, you might laugh a little bit.", "zh": "所以，下次你听到有人激情澎湃地主张每个人都应该不循规蹈矩、避免模仿他人时，你也许会觉得有点好笑。"},
+          {"en": "We’re not chimpanzees, after all.", "zh": "毕竟，我们不是黑猩猩。"}
+        ]}
+      ]
+    }
+  ]
+}

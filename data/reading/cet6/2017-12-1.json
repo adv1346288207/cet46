@@ -1,0 +1,186 @@
+{
+  "id": "cet6-2017-12-1",
+  "title": "2017年12月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2017-12",
+  "source": "2017年12月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Who’s Really Addicting You to Technology?",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "“Nearly everyone I know is addicted in some measure to the Internet,” wrote Tony Schwartz in The New York Times.", "zh": "托尼·施瓦茨在《纽约时报》上写道：“我认识的人几乎都在某种程度上对互联网上瘾。”"},
+          {"en": "It’sa common complaint these days.", "zh": "这是如今很常见的一种抱怨。"},
+          {"en": "A steady stream of similar headlines accuse the Net and its offspring apps, social media sites and online games of addicting us to distraction", "zh": "接连不断的类似新闻标题指责互联网及其衍生的应用程序、社交媒体网站和网络游戏，说它们让我们沉迷其中、无法专注。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "There’s little doubt that nearly everyone who comes in contact with the Net has difficulty disconnecting.", "zh": "几乎可以肯定，几乎所有接触互联网的人都难以断开连接。"},
+          {"en": "Many of us, like Schwartz, struggle to stay focused on tasks that require more concentration than it takes to post a status update.", "zh": "我们中的许多人像施瓦茨一样，很难把注意力集中在那些比发一条状态更新更需要专注的任务上。"},
+          {"en": "As one person ironically put it in the comments section of Schwartz's online article, “As I was reading this very excellent article.", "zh": "正如有人在施瓦茨那篇网络文章的评论区里讽刺地写道：“我正在读这篇精彩绝伦的文章，"},
+          {"en": "I stopped at least half a dozen times to check my email.”", "zh": "至少停下来五六次去查看我的电子邮件。”"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "There's something different about this technology: it is both invasive and persuasive.", "zh": "这项技术有些不同寻常之处：它既有侵入性，又极具说服力。"},
+          {"en": "But who's at fault for its overuse?", "zh": "但它被过度使用，究竟是谁的错？"},
+          {"en": "To find solutions, it's important to understand what we’re dealing with.", "zh": "要找到解决办法，重要的是弄清我们面对的是什么。"},
+          {"en": "There are four parties conspiring to keep you connected: the tech, your boss, your friends and you.", "zh": "有四个方面在合力让你保持在线：技术本身、你的老板、你的朋友，还有你自己。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "The technologies themselves, and their makers, are the easiest suspects to blame for our diminishing attention spans.", "zh": "技术本身及其制造者，最容易成为我们注意力持续时间不断缩短的归咎对象。"},
+          {"en": "Nicholas Carr, author of The Shallows: What the Internet Is Doing to Our Brains, wrote, “The net is designed to be an interruption system, a machine geared to dividing attention.”", "zh": "《浅薄：互联网如何毒化了我们的大脑》一书的作者尼古拉斯·卡尔写道：“互联网在设计上就是一个干扰系统，一台专门用来分散注意力的机器。”"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Online services like Facebook, Twitter and the like, are called out of manipulation—making products so good that people can’t stop using them.", "zh": "像 Facebook、Twitter 这样的在线服务被指责在操控用户——把产品做得太好，让人用起来就停不下来。"},
+          {"en": "After studying these products for several years, I wrote a book about how they do it.", "zh": "我研究这些产品几年之后，写了一本书，讲它们是如何做到这一点的。"},
+          {"en": "I learned it all starts with the business model.", "zh": "我了解到，这一切都始于商业模式。"},
+          {"en": "Since these services rely on advertising revenue, the more frequently you use them, the more money they make.", "zh": "由于这些服务依赖广告收入，你使用得越频繁，它们赚的钱就越多。"},
+          {"en": "It’s no wonder these companies employ teams of people focused on engineering their services to be as engaging as possible.", "zh": "难怪这些公司会雇用团队，专门致力于把服务设计得尽可能吸引人。"},
+          {"en": "These products aren't habit-forming by chance; it's by design.", "zh": "这些产品让人上瘾并非偶然，而是刻意设计的结果。"},
+          {"en": "They have an incentive to keep us hooked.", "zh": "它们有动力让我们一直上钩。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "However, as good as these services are, there are simple steps we can take to keep them at bay.", "zh": "不过，尽管这些服务做得很好，我们也可以采取一些简单的办法把它们控制住。"},
+          {"en": "For example, we can change how often we receive the distracting notifications that trigger our urge to check.", "zh": "例如，我们可以改变接收那些分散注意力的通知的频率，正是这些通知引发了我们查看手机的冲动。"},
+          {"en": "According to Adam Marchick, CEO of mobile marketing company Kahuna, less than 15 percent of smartphone users ever bother to adjust their notification settings--meaning the remaining 85 percent of us default to the app makers' every preset trigger.", "zh": "移动营销公司 Kahuna 的首席执行官亚当·马奇克称，只有不到 15% 的智能手机用户会费心去调整通知设置——这意味着其余 85% 的人都默认接受应用开发者设定的每一个预设触发条件。"},
+          {"en": "Google and Apple have made it far too difficult to adjust these settings so it's up to us to take steps to ensure we set these triggers to suit our own needs, not the needs of the app makers’.", "zh": "谷歌和苹果让调整这些设置变得过于困难，所以我们只能自己采取措施，确保把这些触发条件设定得符合我们自己的需要，而不是应用开发者的需要。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "While companies like Facebook harvest attention to generate revenue from advertisers, other technologies have no such agenda.", "zh": "像 Facebook 这样的公司靠收割注意力来从广告商那里获得收入，而另一些技术并没有这样的目的。"},
+          {"en": "Take email, for example.", "zh": "以电子邮件为例。"},
+          {"en": "This system couldn’t care less how often you use it.", "zh": "这个系统根本不在乎你多频繁地使用它。"},
+          {"en": "Yet to many, email is the most habit-forming medium of all.", "zh": "然而对许多人来说，电子邮件是所有媒介中最容易让人形成习惯的。"},
+          {"en": "We check email at all hours of the day—we’re obsessed, But why?", "zh": "我们一天到晚都在查邮件——我们着了魔。但这是为什么？"},
+          {"en": "Because that’s what the boss wants.", "zh": "因为这是老板想要的。"},
+          {"en": "For almost all white-collar jobs, email is the primary tool of corporate communication, A slow response to a message could hurt not only your reputation but also your livelihood.", "zh": "对几乎所有白领工作来说，电子邮件都是企业沟通的主要工具。回复消息太慢，不仅会损害你的声誉，还可能影响你的生计。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Your friends are also responsible.", "zh": "你的朋友也负有责任。"},
+          {"en": "Think about this familiar scene.", "zh": "想想这个熟悉的场景。"},
+          {"en": "People gathered around a table, enjoying food and each other’s company.", "zh": "人们围坐在桌旁，享用美食，彼此相伴。"},
+          {"en": "There’s laughter and a bit of kidding.", "zh": "有笑声，也有几句玩笑打趣。"},
+          {"en": "Then, during an interval in the conversation, someone takes out their phone to check who knows what.", "zh": "然后，在谈话的间隙，有人掏出手机，看看天知道是什么的东西。"},
+          {"en": "Barely anyone notices and no one says a thing.", "zh": "几乎没有人注意到，也没有人说什么。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "Now imagine the same dinner, but instead of checking their phone, the person belches (打嗝)-loudly.", "zh": "现在想象同样的晚餐，但那个人不是看手机，而是大声打了一个嗝。"},
+          {"en": "Everyone notices.", "zh": "所有人都会注意到。"},
+          {"en": "Unless the meal takes place in a beer house, this is considered bad manners.", "zh": "除非这顿饭是在啤酒馆里吃的，否则这会被认为是无礼之举。"},
+          {"en": "The impolite act violates the basic rules of etiquette.", "zh": "这种不礼貌的行为违反了基本的礼仪规范。"},
+          {"en": "One has to wonder: why don’t we apply the same social norms to checking phones during meals, meetings and conversations as we do to other antisocial behaviors?", "zh": "人们不禁要问：为什么我们不能像对待其他反社会行为那样，把同样的社会规范用于在吃饭、开会和交谈时看手机呢？"},
+          {"en": "Somehow, we accept it and say nothing when someone offends.", "zh": "不知怎么的，当有人冒犯时，我们却接受了，一言不发。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "The reality is taking one’s phone out at the wrong time is worse than belching because, unlike other minor offense, checking tech is contagious.", "zh": "现实情况是，在不恰当的时候掏出手机比打嗝更糟，因为与其他的小冒犯不同，查看电子设备是会传染的。"},
+          {"en": "Once one person looks at their phone, other people feel compelled to do the same, starting a chain reaction.", "zh": "一旦一个人看手机，其他人就觉得自己也不得不看，从而引发连锁反应。"},
+          {"en": "The more people are on their phones, the fewer people are talking until finally you are the only one left not reading email or checking Twitter.", "zh": "看手机的人越多，说话的人就越少，直到最后只剩你一个人没在读邮件或刷 Twitter。"},
+          {"en": "From a societal perspective, phone checking is less like belching in public and more like another bad habit.", "zh": "从社会的角度看，看手机不太像在公共场合打嗝，倒更像是另一种坏习惯。"},
+          {"en": "Our phones are like cigarettes-something to do when we’re anxious, bored or when our fingers need something to toy with Seeing others enjoy a smoke, or sneak a quick glance, is too tempting to resist and soon everyone is doing it.", "zh": "我们的手机就像香烟——在焦虑、无聊，或者手指需要摆弄点什么的时候，拿来消磨一下。看到别人惬意地抽上一支烟，或者偷偷瞄一眼手机，实在太诱人，难以抗拒，很快每个人都在这么做。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "The technology, your boss, and your friends, all influence how often you find yourself using (or overusing) these gadgets.", "zh": "技术、你的老板和你的朋友，都会影响你使用（或过度使用）这些小设备的频率。"},
+          {"en": "But there’s still someone who deserves scrutiny--the person holding the phone.", "zh": "但还有一个人应当受到审视——那个拿着手机的人。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "I have a confession.", "zh": "我要坦白一件事。"},
+          {"en": "Even though I study habit-forming technology for a living, disconnecting is not easy for me.", "zh": "尽管我以研究让人上瘾的技术为业，但要断开连接对我来说并不容易。"},
+          {"en": "I'm online far more than I'd like.", "zh": "我上网的时间远远超过我希望的程度。"},
+          {"en": "Like Schwartz and so many others, I often find myself distracted and off track.", "zh": "像施瓦茨和许多其他人一样，我常常发现自己分心、跑偏。"},
+          {"en": "I wanted to know why so I began self-monitoring to try to understand my behavior.", "zh": "我想知道原因，于是开始自我监测，试图了解自己的行为。"},
+          {"en": "That's when I discovered an uncomfortable truth.", "zh": "就在那时，我发现了一个令人不安的事实。"},
+          {"en": "I use technology as an escape.", "zh": "我把技术当作一种逃避。"},
+          {"en": "When I'm doing something I'd rather not do, or when I'm someplace I'd rather not be, I use my phone to port myself elsewhere.", "zh": "当我在做一件我并不想做的事，或者待在一个我并不想待的地方时，我就用手机把自己带到别处去。"},
+          {"en": "I found that this ability to instantly shift my attention was often a good thing, like when passing time on public transportation, But frequently my tech use was not so benign.", "zh": "我发现，这种瞬间转移注意力的能力往往是件好事，比如在公共交通上消磨时间的时候。但很多时候，我对科技的使用并没有那么无害。"},
+          {"en": "When I faced difficult work, like thinking through an article idea or editing the same draft for the hundredth time, for example, a more sinister screen would draw me in.", "zh": "例如，当我面对困难的工作——比如理清一篇文章的思路，或者第一百次编辑同一份草稿——一块更险恶的屏幕就会把我吸引过去。"},
+          {"en": "I could easily escape discomfort. temporarily. by answering email or browsing the web under the pretense of so-called “research.”", "zh": "我可以借着所谓“研究”的名义回复邮件或浏览网页，轻而易举地暂时逃避不适。"},
+          {"en": "Though I desperately wanted to lay blame elsewhere, I finally had to admit that my bad habits had less to do with new-age. technology and more to do with old-fashioned procrastination (拖延)", "zh": "尽管我极想把责任推到别处，但最终不得不承认，我的坏习惯与其说与新时代的技术有关，不如说与老式的拖延有关。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "It's easy to blame technology for being so distracting, but distraction is nothing new.", "zh": "责怪技术如此令人分心很容易，但分心本身并不是什么新鲜事。"},
+          {"en": "Aristotle and Socrates debated the nature of “akrasia”--our tendency to do things against our interests.", "zh": "亚里士多德和苏格拉底曾就“akrasia”（意志薄弱）的本质展开辩论——即我们倾向于做违背自身利益之事。"},
+          {"en": "If we're honest with ourselves, tech is just another way to occupy our time and minds, If we weren’t on our devices.", "zh": "如果我们对自己诚实的话，技术只是占用我们时间和心思的又一种方式。如果我们不摆弄自己的设备，"},
+          {"en": "We’d likely do similarly unproductive.", "zh": "我们很可能也会做同样没什么成效的事。"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Personal technology is indeed more engaging than ever, and there's no doubt companies are engineering their products and services to be more compelling and attractive.", "zh": "个人科技产品确实比以往任何时候都更吸引人，毫无疑问，各公司正在把产品和服务设计得更引人入胜、更有吸引力。"},
+          {"en": "But would we want it any other way?", "zh": "但我们难道希望它变成别的样子吗？"},
+          {"en": "The intended result of making something better is that people use it more.", "zh": "把某样东西做得更好，其预期结果就是人们会更多地使用它。"},
+          {"en": "That's not necessarily a problem, that's progress.", "zh": "这未必是个问题，这是进步。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "These improvements don't mean we shouldn't attempt to control our use of technology.", "zh": "这些改进并不意味着我们不该设法控制自己对技术的使用。"},
+          {"en": "In order to make sure it doesn't control us, we should come to terms with the fact that it's more than the technology itself that’s responsible for our habits.", "zh": "为了确保它不控制我们，我们应该接受这样一个事实：造成我们这些习惯的，不只是技术本身。"},
+          {"en": "Our workplace culture, social norms and individual behaviors all play a part.", "zh": "我们的职场文化、社会规范和个人行为都起了作用。"},
+          {"en": "To put technology in its place, we must be conscious not only of how technology is changing, but also of how it is changing us.", "zh": "要让技术各归其位，我们不仅必须意识到技术在如何变化，还必须意识到它正在如何改变我们。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "You may have heard that Coca-Cola once contained an ingredient capable of sparking particular devotion in consumers: cocaine.", "zh": "你可能听说过，可口可乐曾经含有一种能让消费者特别痴迷的成分：可卡因。"},
+          {"en": "The cocaine.", "zh": "可卡因。"},
+          {"en": "The “coca” in the name referred to the extracts of coca leaf that the drink's originator, chemist John Pemberton, mixed with his sugary syrup (浆汁).", "zh": "名字里的“coca”指的是古柯叶提取物，这种饮料的创始人、化学家约翰·彭伯顿把它和自己的糖浆混合在一起。"},
+          {"en": "At the time, coca leaf extract mixed with wine was a common tonic (滋补品), and Pemberton's sweet brew was a way to get around local laws prohibiting the sale of alcohol.", "zh": "当时，古柯叶提取物兑酒是一种常见的滋补品，而彭伯顿的甜味饮品则是一种绕开当地禁售酒类法律的办法。"},
+          {"en": "But the other half of the name represents another ingredient, less infamous (名声不好的), perhaps, but also strangely potent: the kola nut.", "zh": "但名字的另一半代表另一种成分，它或许没那么声名狼藉，效力却出奇地强：可乐果。"},
+          {"en": "In West Africa, people have long chewed kola nuts as stimulants, because they contain caffeine that also occurs naturally in tea, coffee ,and chocolate.", "zh": "在西非，人们长期以来一直咀嚼可乐果来提神，因为可乐果含有咖啡因，而咖啡因也天然存在于茶、咖啡和巧克力中。"},
+          {"en": "They also have heart stimulants.", "zh": "它们还含有能刺激心脏的物质。"}
+        ]},
+        {"sentences": [
+          {"en": "Historian Paul Lovejoy relates that the cultivation of kola nuts in West Africa is hundreds of years old.", "zh": "历史学家保罗·洛夫乔伊记述说，西非种植可乐果已有数百年的历史。"},
+          {"en": "The leafy, spreading trees were planted on graves and as part of traditional rituals.", "zh": "这种枝叶繁茂、树冠舒展的树被种在墓地上，也作为传统仪式的一部分种植。"},
+          {"en": "Even though the nuts, which need to stay moist, can be somewhat delicate to transport, traders carried them hundreds of miles throughout the forests and grasslands.", "zh": "可乐果需要保持湿润，运输起来有些娇气，但商人们仍带着它们穿越森林和草原，走上数百英里。"},
+          {"en": "Europeans did not know of them until the 1500s when Portuguese ships arrived on the coast of what is now Sierra Leone.", "zh": "直到 16 世纪葡萄牙船只抵达今塞拉利昂海岸时，欧洲人才知道这种果子。"},
+          {"en": "And while the Portuguese took part in the trade, ferrying nuts down the coast along with other goods, by 1620, when English explorer Richard Jobson made his way up the Gambia, the nuts were still peculiar to his eyes.", "zh": "葡萄牙人参与了这项贸易，把可乐果和其他货物一起沿海岸运下去，但到 1620 年英国探险家理查德·乔布森沿冈比亚河而上时，这种果子在他眼里仍然很奇特。"},
+          {"en": "By the late 19th century, kola nuts were being shipped by the tonne to Europe and the US.", "zh": "到 19 世纪晚期，可乐果开始以吨计运往欧洲和美国。"},
+          {"en": "Many made their way into medicines, intended as a kind of energy boost.", "zh": "许多可乐果被制成药品，用作一种补充能量的东西。"},
+          {"en": "One such popular medicinal drink was Vin Mariani, a French product consisting of coca extract mixed with red wine.", "zh": "其中一种流行的药用饮品是 Vin Mariani，这是一种法国产品，由古柯提取物兑红葡萄酒制成。"},
+          {"en": "It was created by a French chemist, Angelo Mariani, in 1863.", "zh": "它由法国化学家安杰洛·马里亚尼于 1863 年创制。"},
+          {"en": "So when Pemberton created his drink, it represented an ongoing trend.", "zh": "所以彭伯顿创制自己的饮品时，它代表的是一种当时仍在延续的潮流。"},
+          {"en": "When cocaine eventually fell from grace as a beverage ingredient, kola-extract colas became popular.", "zh": "当可卡因最终作为饮料成分失宠后，含可乐提取物的可乐饮料开始流行起来。"}
+        ]},
+        {"sentences": [
+          {"en": "The first year it was available, Coca-Cola averaged nine servings a day across all the Atlanta soda fountains where it was sold.", "zh": "上市第一年，在亚特兰大所有售卖可口可乐的冷饮柜，平均每天一共卖出九份。"},
+          {"en": "As it grew more popular, the company sold rights to bottle the soda, so it could travel easily.", "zh": "随着它越来越受欢迎，公司出售了瓶装汽水的权利，这样它就能方便地运输了。"},
+          {"en": "Today about 1.9 billion Cokes are purchased daily.", "zh": "如今每天大约售出 19 亿份可乐。"},
+          {"en": "It's become so iconic that attempts to change its taste in 1985-sweetening it in a move projected to boost sales proved disastrous, with widespread anger from consumers.", "zh": "它变得如此具有标志性，以至于 1985 年试图改变其口味的做法——把口味调甜，此举本预计能提升销量——被证明是灾难性的，引发了消费者的广泛愤怒。"},
+          {"en": "\"Coca-Cola Classic\" returned to store shelves just three months after the \"New Coke\" was released.", "zh": "“新可乐”上市仅三个月后，“经典可口可乐”就重新回到了商店货架上。"}
+        ]},
+        {"sentences": [
+          {"en": "These days, the Coca-Cola recipe is a closely guarded secret.", "zh": "如今，可口可乐的配方是严守的秘密。"},
+          {"en": "But it's said to no longer contain kola nut extract, relying instead on artificial imitations to achieve the flavour.", "zh": "但据说它已不再含可乐果提取物，而是依靠人工仿制品来获得那种风味。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Twenty years ago, the Urban Land Institute defined the two types of cities that dominated the US landscape: smaller cities that operated around standard 9-5 business hours and large metropolitan areas that ran all 24 hours of the day.", "zh": "二十年前，城市土地学会界定了主导美国城市格局的两类城市：一类是围绕标准的朝九晚五工作时间运转的较小城市，另一类是全天 24 小时运转的大都市区。"},
+          {"en": "Analyzing and comparing cities using the lens of this basic divide gives interesting context to how investment capital flows and housing prices have shifted.", "zh": "以这一基本划分为视角来分析和比较城市，能为投资资本如何流动、房价如何变化提供有意思的背景参照。"}
+        ]},
+        {"sentences": [
+          {"en": "In recent years, many mid-sized cities have begun to adopt a middle-of-the-road approach incorporating the excitement and opportunity of large cities with small cities’ quiet after midnight.", "zh": "近年来，许多中型城市开始走一条中间路线，把大城市的活力与机遇和小城市午夜之后的宁静结合起来。"},
+          {"en": "These 18-hour cities are beginning to make waves in real estate rankings and attract more real estate investment.", "zh": "这些 18 小时城市开始在房地产排名中引起关注，并吸引到更多房地产投资。"},
+          {"en": "What is underlying this new movement in real estate, and why do these cities have so much appeal?", "zh": "房地产领域的这一新动向背后是什么？这些城市又为什么有这么大的吸引力？"}
+        ]},
+        {"sentences": [
+          {"en": "18-hour cities combine the best of 24-hour and 9-5 cities, which contributes to downtown revitalization.", "zh": "18 小时城市集 24 小时城市和朝九晚五城市之长，这有助于市中心的复兴。"},
+          {"en": "For decades, many downtown cores in small to mid-sized cities were abandoned after work hours by workers who lived in the suburbs.", "zh": "几十年来，中小城市的许多市中心核心区在下班之后就被住在郊区的上班族抛在一边。"},
+          {"en": "Movement out of city centers was widespread, and downtown tenants were predominantly made up of the working poor.", "zh": "迁出市中心的现象十分普遍，市中心的租户以有工作的穷人为主。"},
+          {"en": "This generated little commerce for downtown businesses in the evenings, which made business and generating tax revenue for municipal upkeep difficult.", "zh": "这导致市中心商家晚间几乎没有什么生意，也使经商以及为市政维护创造税收收入变得困难。"},
+          {"en": "With the rise of a new concept in urban planning that aims to make life easier and more convenient, increasing popularity for urban areas that caused the real estate pushes, in major cities like San Francisco or New York, has inspired a type of forward thinking urbanity and in smaller cities Transforming downtown areas so that they incorporate modern housing and improved walkability to local restaurants, retail, and entertainment—especially when combined with improved infrastructure for cyclists and public transit-makes them appeal to a more affluent demographic.", "zh": "随着一种旨在让生活更轻松便利的城市规划新理念兴起，城市地区日益受欢迎，这在旧金山、纽约等大城市推动了房地产开发，并催生了一种前瞻性的城市生活方式；而在较小的城市，改造市中心，使其融入现代住房，并改善步行前往本地餐馆、零售店和娱乐场所的便利性——尤其是再配上改善后的自行车和公共交通基础设施——会让这些城市吸引到更富裕的人群。"},
+          {"en": "These adjustments encourage employers in the knowledge and talent industries to keep their offices downtown.", "zh": "这些调整促使知识与人才行业的雇主把办公室留在市中心。"},
+          {"en": "Access to foot traffic and proximity to transit allow the type of entertainment-oriented businesses such as bars and restaurants to stay open later, which attracts both younger, creative workers and baby boomers nearing retirement alike.", "zh": "有步行人流经过、靠近公共交通，使酒吧、餐馆这类以娱乐为导向的商家能营业到更晚，从而既吸引较年轻的创意工作者，也同样吸引临近退休的婴儿潮一代。"},
+          {"en": "Because of their smaller size, most keep hours that allow people to enjoy themselves, then have some quiet after midnight, as opposed to large major cities like New York, where the buzz of activity is ongoing.", "zh": "由于规模较小，这类城市大多保持这样的作息：先让人们尽情玩乐，午夜之后则归于宁静；这与纽约这样活动喧嚣从不停歇的大都市截然不同。"},
+          {"en": "These 18-hour cities are rapidly on the rise and offer great opportunities for homeowner investment.", "zh": "这些 18 小时城市正在迅速崛起，为房主投资提供了极好的机会。"},
+          {"en": "In many of these cities such as Denver, a diverse and vigorous economy attracted to the urban core has offered stable employment for residents.", "zh": "在丹佛等许多这类城市，多元而富有活力的经济被吸引到城市核心区，为居民提供了稳定的就业。"},
+          {"en": "The right urban mix has propped up home occupancy, increased property values, and attracted significant investment capital.", "zh": "恰当的城市业态组合支撑了住房入住率，提升了房产价值，并吸引了大量投资资本。"}
+        ]}
+      ]
+    }
+  ]
+}

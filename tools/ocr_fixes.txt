@@ -1,0 +1,288 @@
+# 真题 PDF 文字识别错误的修正表，cet_to_json.py 转换时按行替换。
+# 每行：错误 => 正确。两端是字母/数字的按整词匹配（tum 不会改到 autumn）；=> 右边留空表示删掉。
+# 发现新的错误：加一行，重新运行 python tools/cet_to_json.py <真题目录>。英文没变的句子译文会保留；
+# 改到的句子英文变了，译文会被清空（练习记录也对不上），要用 tools/zh_fill.py 按编号补回。
+
+# ---- 错字
+southwestem => southwestern
+northwestem => northwestern
+northeastem => northeastern
+lsland => Island
+arnygdala => amygdala
+industralized => industrialized
+becteria => bacteria
+confinned => confirmed
+artifcial => artificial
+overwhehning => overwhelming
+communitibs => communities
+oesigned => designed
+witp => with
+lawq => laws
+natur'ally => naturally
+learniog => learning
+Iearning => learning
+eternsl => eternal
+pertnal => personal
+smce => since
+conimunication => communication
+udifferences => differences
+pQlice => police
+notJ.ting => nothing
+well-eameq => well-earned
+estfl.blish => establish
+consequ,ences => consequences
+decision Mtigue => decision fatigue
+That'.s => That's
+xhe => the
+tum => turn
+geotherma l => geothermal
+incalcul able => incalculable
+formattin g => formatting
+multidisc iplinary => multidisciplinary
+manipula-tion => manipulation
+relig_ion => religion
+N_a tional => National
+{entury => century
+^hat => that
+_how => how
+2~C => 2°C
+self^created => self-created
+
+# ---- 缺空格 / 多余符号
+theU.S. => the U.S.
+averageof => average of
+sixin => six in
+elaboratecom-tricks => elaborate con-tricks
+lotfor => lot for
+areheavily => are heavily
+theresults => the results
+relyless => rely less
+U.S.,makiIn 2005,as => U.S. In 2005, as
+myth,' technologyzfirst => myth, technology—first
+pastyin fairy => past: in fairy
+the-Internet, -iPotls, and-mobile => the Internet, iPods, and mobile
+suggested -the => suggested the
+respect. ctDr. => respect.
+ccUmwelC => “Umwelt”
+ccthe beginning => “the beginning
+"' => “
+^^ => ”
+<+-+> =>
+
+# ---- 识别失败的中文注释（括号不完整，自动清理不掉的）
+<*!lfr ]) =>
+U t 1*) =>
+(Wi* ;n, => ,
+()t *X) =>
+U~ 'ff ) =>
+(t'lffi.jl) =>
+(::JGJMJ(ID) =>
+( It fiBm. i-tU , => ,
+dot.corn => dot.com
+"1ike => " like
+open.source => open-source
+of.lifelong => of lifelong
+the- world => the world
+the -telephone => the telephone
+( -f :M--fO =>
+( J"G 51-1:. ࠕ ;(£ aJ.i ) =>
+
+# ---- 2026-12 逐句核对过的识别错误：按套排列，每条只命中那一套里的一处；识别坏了的中文注释直接删掉
+# 2016-06-1
+parts of 6 the world => parts of the world
+Cablevision 8 hopes => Cablevision hopes
+pursing real solutions => pursuing real solutions
+# 2016-06-2
+Iiterature => literature
+# 2016-06-3
+Manufactures of products => Manufacturers of products
+number of 5 advertisements => number of advertisements
+# 2016-12-1
+more cautions about => more cautious about
+# 2016-12-2
+on a bill overlooking => on a hill overlooking
+five basses => five bases
+built on stills => built on stilts
+icebergs form Antarctica => icebergs from Antarctica
+令人垂诞的 => 令人垂涎的
+larger the Europe => larger than Europe
+is one the planet’s => is one of the planet’s
+icebreakers the Russia => icebreakers than Russia
+build this first => build its first
+Since tobacco as one => Since tobacco is one
+a free voice => a free vote
+from£1,000 to $9,000 => from £1,000 to £9,000
+little more that => little more than
+graduals => graduates
+like vulturous => like vultures
+# 2016-12-3
+modem workplaces => modern workplaces
+modem energy => modern energy
+modem genetics => modern genetics
+# 2017-06-1
+exist ing => existing
+bums half => burns half
+fossil fu els => fossil fuels
+CO P 21 => COP 21
+GenBan k => GenBank
+wilder retail industry => wider retail industry
+# 2017-06-2
+modem dress code => modern dress code
+“modem art” => “modern art”
+modem woman => modern woman
+# 2017-06-3
+out souring plan => outsourcing plan
+Modem Rome => Modern Rome
+# 2017-12-1
+cheek my email => check my email
+no winder => no wonder
+notification settlings => notification settings
+take steps ensure => take steps to ensure
+off tack => off track
+These18-hour => These 18-hour
+# 2017-12-2
+back politics => back policies
+share date => share data
+sup-porters => supporters
+date-management => data-management
+also data mandate => also mandate
+crucial date => crucial data
+searching for reputation => searching for is reputation
+movie l, Robot => movie I, Robot
+a human employ harm => a human employee harm
+shat new applications => that new applications
+All researches agree => All researchers agree
+home . become => home will become
+mind on open date => mind on open data
+# 2017-12-3
+the Phone 5c => the iPhone 5c
+Appl’s => Apple’s
+deadly- and => deadly—and
+75percent => 75 percent
+can more briskly => can move briskly
+safe form predators => safe from predators
+left it their reserves => left in their reserves
+two passages, on about => two passages, one about
+knowledge-intensive economics => knowledge-intensive economies
+Confrontational Teach Industry => Confrontational Tech Industry
+# 2018-06-2
+com crop => corn crop
+modification arid gene => modification and gene
+2lst => 21st
+MegaFace- and => MegaFace—and
+# 2018-06-3
+flourishing stack career => flourishing track career
+# 2019-06-1
+Nordstorm => Nordstrom
+The interact is => The internet is
+the interact will => the internet will
+Our deep 100k => Our deep look
+food trucks. can => food trucks, can
+useful ways. but => useful ways, but
+# 2019-06-3
+a11ows => allows
+There arc => There are
+risk-flee => risk-free
+1,023,330 krn => 1,023,330 km
+# 2019-12-1
+lOth-graders => 10th-graders
+# 2019-12-3
+corning on board => coming on board
+fetch up 2.5 times => fetch up to 2.5 times
+human heath => human health
+# 2020-09-1
+to morn and then => to mom and then
+dual- 6 · 6 language => dual-language
+# 2020-09-2
+all comers of medicine => all corners of medicine
+# 2020-12-1
+farmers cari use => farmers can use
+ba[ically => basically
+Machine Leaming => Machine Learning
+at gets lost => What gets lost
+Tate Modem => Tate Modern
+kids romping. => kids romping
+planet-not • least => planet—not least
+seeing,· it => seeing, it
+# 2020-12-2
+so yoes the myth => so goes the myth
+.occurrence => occurrence
+EA:T => EAT
+Commissicm's => Commission's
+mortality. • EAT-Lancet => mortality. EAT-Lancet
+all casess even => all cases: even
+# 2020-12-3
+while they. throw => while they throw
+modem tragedy => modern tragedy
+universities wiH provide students. with => universities will provide students with
+rack of time => lack of time
+learning .organised => learning, organised
+• Online => Online
+social inedia => social media
+Scrolling O$.#J) through => Scrolling through
+cultures. wither. => cultures wither.
+international imsport => international passport
+# 2021-06-1
+he. was => he was
+compass. for => compass for
+t0 bring => to bring
+has poised this => has posed this
+acts. of => acts of
+Himayalan => Himalayan
+lags behind gs due to => lags behind is due to
+# 2021-06-2
+Heitz Ğaid => Heitz said
+the. emergency => the emergency
+cathedral K) permanently of every => cathedral of every
+73 ,OOO => 73,000
+congestion cm) => congestion
+struck ñnd killed => struck and killed
+# 2021-06-3
+Het father => Her father
+was-keen => was keen
+same:fate, Before => same fate. Before
+rapper (ill,nSt:.AJ·Tupac => rapper Tupac
+201Z => 2012
+faces,Ĝ' => faces,"
+in. the => in the
+make"".up => make-up
+on'."screen => on-screen
+J think => I think
+aren't .quite => aren't quite
+j°:st => just
+off er => offer
+maths hubs. => maths hubs
+people . • Among => people. Among
+sequel (ÌID to. => sequel to.
+way.or => way or
+# 2021-12-1
+practice 1s => practice is
+pnces => prices
+six months, time => six months' time
+Linkedln => LinkedIn
+Runt's => Hunt's
+consumers, minds => consumers' minds
+# 2021-12-2
+modem life => modern life
+classmates, appearances => classmates' appearances
+Fm not => I'm not
+# 2021-12-3
+tom apart => torn apart
+lam reminded => I am reminded
+into I O units => into 10 units
+automation 1s => automation is
+nearly I 00 percent => nearly 100 percent
+# 2022-06-1
+there9s => there's
+Doctor Apa一 => Doctor Apa—
+ailments一including => ailments—including
+reason fbr => reason for
+# 2022-06-2
+fbg?, that => fog" that
+Today9s => Today's
+modem technology => modern technology
+b/oc左 => block
+modem world => modern world
+Ai-produced => AI-produced
+# 2022-12-2
+The Us government’s => The US government’s

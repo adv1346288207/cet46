@@ -1,0 +1,220 @@
+{
+  "id": "cet6-2025-12-3",
+  "title": "2025年12月 六级真题 第3套",
+  "category": "CET-6",
+  "date": "2025-12",
+  "source": "2025年12月六级真题(第3套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · The History and Meaning of Colored Traffic Lights",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Timed traffic lights are set according to schedules that are supposed to coordinate with peak traffic hours.", "zh": "定时交通信号灯按照预设的时间表运行，这些时间表本应与交通高峰时段相协调。"},
+          {"en": "Cities need to monitor and update signal light time schedules at least every two years to keep these systems effective.", "zh": "城市至少每两年就需要监测并更新一次信号灯的配时方案，才能让这些系统保持有效。"},
+          {"en": "In Los Angeles, California, an ambitious project to go a step further and synchronize (使同步) every red light in Los Angeles cost over 400 million dollars.", "zh": "在加利福尼亚州洛杉矶，一个更进一步、要让全市每一盏红灯都同步的宏大工程，耗资超过 4 亿美元。"},
+          {"en": "Ask a resident of the city and they are likely to agree that saving time on the road is well worth it.", "zh": "随便问一位当地居民，他们很可能都会认为，能在路上节省时间，这笔钱花得很值。"},
+          {"en": "If implemented nationwide, synchronization could shave 10% off traffic congestion (堵塞) and 20% off air pollution.", "zh": "如果在全国推行，信号灯同步可以让交通拥堵减少 10%，空气污染减少 20%。"},
+          {"en": "Congestion costs time, money, and lives.", "zh": "交通拥堵耗费的是时间、金钱和生命。"},
+          {"en": "Big data can help improve how millions of people safely share the road.", "zh": "大数据可以帮助改善数百万人安全共用道路的方式。"},
+          {"en": "However, none of this would be possible without the traffic light!", "zh": "然而，如果没有交通信号灯，这一切都不可能实现！"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "The first traffic light was invented in London in the 1860’s, but it was hardly recognizable — or effective.", "zh": "世界上第一盏交通信号灯于 19 世纪 60 年代在伦敦发明，但它几乎让人认不出来——效果也不好。"},
+          {"en": "It had been adapted from the railroad signal system by a railway manager, John Peak Knight, in 1868.", "zh": "它是一位名叫约翰·皮克·奈特的铁路经理在 1868 年根据铁路信号系统改造而成的。"},
+          {"en": "The railroads used red gas lights at night to signal stops and green gas lights during the daytime.", "zh": "铁路在夜间用红色煤气灯示意停车，在白天用绿色煤气灯。"},
+          {"en": "Knight installed a similar gas light, semaphore (臂板信号) system near London’s Westminster Bridge in December of 1868.", "zh": "1868 年 12 月，奈特在伦敦威斯敏斯特桥附近安装了一套类似的煤气灯加臂板信号系统。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "The life of the first traffic light signal was short-lived.", "zh": "第一盏交通信号灯的寿命很短。"},
+          {"en": "A gas leak caused one of the signal lights to explode on its police officer operator within a month of being installed.", "zh": "安装后不到一个月，一次煤气泄漏就导致其中一盏信号灯在操作它的警察身上爆炸。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Automating traffic signals stalled after the London incident.", "zh": "伦敦这次事故之后，交通信号的自动化便停滞了下来。"},
+          {"en": "Forty years passed before cars crowding city streets urged the development of traffic lights in the United States.", "zh": "四十年过去了，直到城市街道上挤满了汽车，才促使美国开始研发交通信号灯。"},
+          {"en": "London would not see another traffic light until 1929.", "zh": "伦敦则直到 1929 年才又有了交通信号灯。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "The United States is a car culture like no other country.", "zh": "美国是一个其他任何国家都无法比拟的汽车文化国度。"},
+          {"en": "Unlike most European cities that started urban planning when horses were high-tech, many cities in the United States were designed around urban sprawl, suburban tracts, and motor cars.", "zh": "大多数欧洲城市在马匹还算高科技的时代就开始了城市规划，而美国的许多城市则不同，它们是围绕城市扩张、郊区住宅区和汽车来设计的。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "As traffic and cities grew, so did the race to solve growing traffic problems.", "zh": "随着交通流量和城市规模的增长，解决日益严重的交通问题的竞赛也愈演愈烈。"},
+          {"en": "The first traffic signals were semaphores.", "zh": "最早的交通信号是臂板信号。"},
+          {"en": "Semaphores are towers with moving arms signaling for traffic to stop or go.", "zh": "臂板信号是一种带有活动臂的塔架，用来示意车辆停止或通行。"},
+          {"en": "They could be manual or automatic.", "zh": "它们可以是手动的，也可以是自动的。"},
+          {"en": "There was no consistent design.", "zh": "当时并没有统一的设计。"},
+          {"en": "Various models were invented and put into place in cities as the need arose.", "zh": "人们发明了各种型号，并根据需要安装在各个城市。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "In 1912, Lester Wire was a police officer exhausted by traffic at Main Street and 200 South.", "zh": "1912 年，莱斯特·怀尔是一名被主街与南 200 街路口的交通搞得筋疲力尽的警察。"},
+          {"en": "He developed a manually switched stop light.", "zh": "他发明了一种手动切换的停车信号灯。"},
+          {"en": "The four-sided box, raised on a ten-foot pole, looked like a birdhouse and was operated manually by an officer.", "zh": "这个四面的箱子架在一根十英尺高的杆子上，看上去像个鸟屋，由一名警察手动操作。"},
+          {"en": "The officer would flip a switch to change between the dipped red and green lights.", "zh": "警察会扳动开关，在浸过颜色的红灯和绿灯之间切换。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Like the 1910 semaphore, the first electric signal used words.", "zh": "和 1910 年的臂板信号一样，第一盏电动信号灯也使用文字。"},
+          {"en": "However, the words were no longer written on arms that raised and fell.", "zh": "不过，这些文字不再写在升降的信号臂上。"},
+          {"en": "The words “stop” or “move” were on lights.", "zh": "“停”或“行”的字样被写在了灯上。"},
+          {"en": "The posts lit up on each of four corner-posts around an intersection (十字路口).", "zh": "十字路口四个角的立柱上，每根都会亮起灯来。"},
+          {"en": "It was not automated, though.", "zh": "不过，它并不是自动的。"},
+          {"en": "A booth with an operator was required to flip the switches.", "zh": "需要一个有人值守的岗亭来扳动开关。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "The system allowed police officers to move from the middle of the street to a corner.", "zh": "这套系统让警察可以从街道中央挪到路口的一角。"},
+          {"en": "From that vantage (有利地位), an officer could oversee the crowd.", "zh": "从那个有利的位置，警察可以照看来往的人群。"},
+          {"en": "If an emergency vehicle came, the officer could flip a switch and clear the intersection by triggering all red lights.", "zh": "如果有紧急车辆驶来，警察可以扳动开关，把所有信号灯都变成红灯，从而清空路口。"},
+          {"en": "The emergency vehicle could now pass effortlessly.", "zh": "这样紧急车辆就能毫不费力地通过了。"},
+          {"en": "Finally, in San Francisco the first red and green electric light system that could be operated automatically (or manually) was introduced in 1917.", "zh": "终于，1917 年，旧金山推出了第一套可以自动（或手动）操作的红绿电灯系统。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "In 1920, the first three-color light system was introduced in Detroit — also known as Motor City, USA.", "zh": "1920 年，第一套三色信号灯系统在底特律问世——底特律也被称为美国的“汽车城”。"},
+          {"en": "The evolution of traffic light signals could not have a more appropriate context than Motor City.", "zh": "交通信号灯的演变，没有比“汽车城”更合适的背景了。"},
+          {"en": "Ford Motor Company was founded in Detroit in 1903 (and other motor companies followed).", "zh": "福特汽车公司于 1903 年在底特律成立（随后其他汽车公司也纷纷跟进）。"},
+          {"en": "Ford made cars affordable for more common people, rather than the wealthy, by creating larger scale factory production.", "zh": "福特通过更大规模的工厂化生产，让更多普通人——而不只是富人——买得起汽车。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Stop and go were insufficient for the new volumes of cars zooming through intersections.", "zh": "面对呼啸着穿过路口的大量新增车辆，只有“停”和“行”已经不够用了。"},
+          {"en": "Streets were full of new numbers of cars in addition to delivery wagons, bustling crowds, bicycles, horse-drawn carriages, and street cars.", "zh": "街道上除了送货马车、熙熙攘攘的人群、自行车、马车和有轨电车外，还挤满了数量前所未有的汽车。"},
+          {"en": "The introduction of the cautionary yellow light helped increase driver safety, decreasing accidents that come from running red lights.", "zh": "起警示作用的黄灯的引入有助于提高驾驶安全，减少了因闯红灯而造成的事故。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "Stop lights were incredibly important in chaotic city streets.", "zh": "在混乱的城市街道上，交通信号灯极其重要。"},
+          {"en": "Crosswalks weren’t even introduced until 1951.", "zh": "人行横道直到 1951 年才出现。"},
+          {"en": "The first pedestrian fatality in the United States was in 1899.", "zh": "美国第一起行人交通死亡事故发生在 1899 年。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "The development of the modern traffic light may have started in London, but it grew up in the United States.", "zh": "现代交通信号灯也许起步于伦敦，却是在美国成长起来的。"},
+          {"en": "In Cleveland, an African-American inventor named Garrett Morgan came up with an affordable, patented traffic signal.", "zh": "在克利夫兰，一位名叫加勒特·摩根的非裔美国发明家发明了一种价格低廉、获得了专利的交通信号灯。"},
+          {"en": "The yellow light made intersections safer than the old stop and go system.", "zh": "有了黄灯，路口比原来只有“停”和“行”的系统更安全了。"},
+          {"en": "The new design was inexpensive enough that it allowed the installation of a lot more lights.", "zh": "这种新设计的成本很低，因此可以安装多得多的信号灯。"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Morgan sold the patent to General Electric — and the spread of the traffic light was green lighted.", "zh": "摩根把这项专利卖给了通用电气公司——交通信号灯的推广从此“亮起了绿灯”。"},
+          {"en": "Green means go.", "zh": "绿灯表示通行。"},
+          {"en": "It is that simple, but it’s still best to check both ways for oncoming traffic that may not be paying attention or is running the light.", "zh": "就这么简单，但最好还是看看两边，留意可能没注意信号或正在闯灯的来车。"},
+          {"en": "Yellow means slow down and prepare to stop.", "zh": "黄灯表示减速并准备停车。"},
+          {"en": "It does not mean full-throttle (全速) ahead.", "zh": "它不是让你全速冲过去。"},
+          {"en": "While you may get away with gunning it into the intersection, running a yellow can lead to tickets and dangerous accidents.", "zh": "虽然你猛踩油门冲进路口也许能侥幸过关，但闯黄灯可能会招来罚单，甚至引发危险的事故。"},
+          {"en": "Red lights are a clear and consistent warning to stop.", "zh": "红灯是明确而一贯的停车警告。"},
+          {"en": "Even where right turns are allowed on red lights, you must come to a complete stop before turning right.", "zh": "即使在允许红灯右转的地方，你也必须在右转前完全停车。"},
+          {"en": "You must also yield to any through traffic, which has the right of way.", "zh": "你还必须让直行车辆先行，因为它们拥有路权。"},
+          {"en": "In most states and cities, you can take a right on red unless otherwise indicated.", "zh": "在大多数州和城市，除非另有标示，你都可以红灯右转。"},
+          {"en": "New York City does not allow a right on red.", "zh": "纽约市不允许红灯右转。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "Red arrows mean you cannot turn right on a red in most states.", "zh": "在大多数州，红色箭头表示红灯时不能右转。"},
+          {"en": "The green arrow, in these cases, is the only time you can make the turn.", "zh": "在这种情况下，只有亮绿色箭头时你才可以转弯。"},
+          {"en": "However, you can take a right on a red arrow after a full stop in the states of Illinois, Kansas, Louisiana, Maryland, Michigan, New Hampshire, North Dakota, Oregon, South Carolina, Utah, Washington State and Wyoming.", "zh": "不过，在伊利诺伊州、堪萨斯州、路易斯安那州、马里兰州、密歇根州、新罕布什尔州、北达科他州、俄勒冈州、南卡罗来纳州、犹他州、华盛顿州和怀俄明州，在完全停车后，遇到红色箭头也可以右转。"}
+        ]},
+        {"label": "P", "sentences": [
+          {"en": "Flashing Red is the same as a stop sign, generally used at four-way intersections where there is minimal traffic.", "zh": "闪烁的红灯与停车标志的作用相同，一般用于车流量很小的四向路口。"},
+          {"en": "When arriving at a flashing red light, make a full and complete stop.", "zh": "遇到闪烁的红灯时，要彻底停下来。"},
+          {"en": "Flashing Red Arrows similarly mean to stop and then proceed to take the turn.", "zh": "闪烁的红色箭头同样表示先停车，再转弯。"},
+          {"en": "Flashing Yellow lights mean yield or signal caution, like outside of a fire station.", "zh": "闪烁的黄灯表示让行或提醒注意，比如在消防站外面。"},
+          {"en": "There are no all-direction flashing yellow lights, since it is prohibited in the United States.", "zh": "没有各个方向都闪烁的黄灯，因为这在美国是被禁止的。"},
+          {"en": "If you have a flashing yellow light, you are to yield to oncoming traffic.", "zh": "如果你面前是闪烁的黄灯，你就应该让对向来车先行。"}
+        ]},
+        {"label": "Q", "sentences": [
+          {"en": "Flashing Yellow Arrows are part of a four-signal traffic light.", "zh": "闪烁的黄色箭头是四灯式交通信号灯的一部分。"},
+          {"en": "These are used in some states after a protected green turn signal, or arrow, but before a steady yellow arrow.", "zh": "在一些州，它出现在受保护的绿色转弯信号（即绿色箭头）之后、常亮的黄色箭头之前。"},
+          {"en": "When a flashing yellow arrow is shown, you can take the turn after yielding to pedestrians and traffic.", "zh": "闪烁的黄色箭头亮起时，你可以在礼让行人和车辆之后转弯。"},
+          {"en": "Steady Yellow Arrows maintain the normal yellow light caution in three-light signals, meaning to stop or prepare to stop.", "zh": "在三灯式信号灯中，常亮的黄色箭头和普通黄灯一样起警示作用，表示停车或准备停车。"},
+          {"en": "In a four-signal system that has a flashing yellow arrow, the steady yellow arrow is a signal that the yield period is ending.", "zh": "在带有闪烁黄色箭头的四灯式系统中，常亮的黄色箭头是让行时段即将结束的信号。"},
+          {"en": "The red arrow is about to start.", "zh": "红色箭头马上就要亮起了。"},
+          {"en": "Vehicles should stop if safely possible.", "zh": "如果能够安全停车，车辆就应停下。"},
+          {"en": "Traffic tickets are possible for running a steady yellow arrow.", "zh": "闯常亮的黄色箭头可能会被开罚单。"}
+        ]},
+        {"label": "R", "sentences": [
+          {"en": "Traffic light meaning is fairly consistent across the board with various deviations.", "zh": "交通信号灯的含义总体上相当一致，只是各地有些差别。"},
+          {"en": "Green means it’s safe to proceed (though you should still exercise caution).", "zh": "绿灯表示可以安全通行（不过你仍应保持谨慎）。"},
+          {"en": "Yellow means caution and yield.", "zh": "黄灯表示注意和让行。"},
+          {"en": "Red means danger and stop.", "zh": "红灯表示危险和停车。"},
+          {"en": "Always drive defensively and obey traffic signals.", "zh": "开车时要始终保持防御性驾驶，遵守交通信号。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Mindfulness has been shown to have a number of meaningful health benefits — it can help reduce anxiety and promote healing in those suffering from chronic illness.", "zh": "研究表明，正念对健康有许多重要的益处——它可以帮助减轻焦虑，并促进慢性病患者的康复。"}
+        ]},
+        {"sentences": [
+          {"en": "The practice is based on an insight first described in ancient Buddhist texts that human beings have the capacity to observe experience without being caught up in it.", "zh": "这种修习基于古代佛教典籍中首次描述的一种洞见：人类有能力观察经验，而不被经验所裹挟。"},
+          {"en": "This means simply that it is possible to observe ourselves having a craving, or a happy thought, or even a scary emotion, without reacting in the moment in a way that amplifies the feeling or sends the mind spiraling off into thinking about old memories or anticipating events.", "zh": "这仅仅意味着，我们可以观察自己产生某种渴望、某个快乐的念头，甚至某种可怕的情绪，而不当即做出反应——那样的反应会放大这种感受，或者让思绪失控，陷入对往事的回忆或对未来的预想之中。"},
+          {"en": "This practice of mindfulness can help calm the mind and the body as we learn not to react to experience with likes and dislikes or judgments of good and bad.", "zh": "当我们学会不以好恶或好坏的评判去回应经验时，这种正念修习可以帮助我们平静身心。"},
+          {"en": "It does not make us cold or indifferent but more fully present.", "zh": "它不会让我们变得冷漠或无动于衷，而是让我们更加全然地活在当下。"},
+          {"en": "One of the challenges of practicing mindfulness in our contemporary world is that there has been a profound transformation in human attention.", "zh": "在当代世界修习正念的挑战之一，是人类的注意力已经发生了深刻的变化。"},
+          {"en": "The artist Jenny Odell argues that in our “attention economy” human attention has been transformed into a commodity that big corporations buy and sell.", "zh": "艺术家珍妮·奥德尔认为，在我们的“注意力经济”中，人类的注意力已经变成了大公司买卖的商品。"},
+          {"en": "This economy rests on a technological revolution of mobile phones and social media that makes it possible for corporations to target our attention with their content at every moment.", "zh": "这种经济建立在手机和社交媒体的技术革命之上，这场革命使企业可以随时随地用它们的内容来争夺我们的注意力。"}
+        ]},
+        {"sentences": [
+          {"en": "The devices most people use are a perpetual diversion from the present moment.", "zh": "大多数人使用的设备总是在不断地把我们从当下拉开。"},
+          {"en": "The result is that it can feel as though our ability to focus, and be fully present, has been stolen.", "zh": "结果，我们会觉得自己专注、全然活在当下的能力好像被偷走了。"},
+          {"en": "But mindfulness can help us resist the attention economy and relish the things that make life special, like being together with those we love.", "zh": "但正念可以帮助我们抵御注意力经济，去品味那些让生活变得特别的事物，比如和所爱的人在一起。"},
+          {"en": "Most mindfulness research focuses on the individual benefits of the practice, but some scholars assert that we can not only practice mindfulness for ourselves but also practice it for others.", "zh": "大多数正念研究关注的是这种修习给个人带来的好处，但一些学者认为，我们不仅可以为自己修习正念，还可以为他人修习正念。"},
+          {"en": "It can help us build stronger, healthier relationships.", "zh": "它可以帮助我们建立更牢固、更健康的人际关系。"}
+        ]},
+        {"sentences": [
+          {"en": "The sad truth is that living in the attention economy, most of us have become bad listeners.", "zh": "可悲的事实是，生活在注意力经济之中，我们大多数人都已成了糟糕的倾听者。"},
+          {"en": "However, just as it is possible to watch ourselves having an experience without reacting, it’s possible to watch another person have an experience without getting tied up in reactivity and judgment.", "zh": "然而，正如我们可以观察自己经历某件事而不做反应一样，我们也可以看着另一个人经历某件事，而不陷入本能的反应和评判之中。"}
+        ]},
+        {"sentences": [
+          {"en": "The gift of mindfulness is a practice of listening with compassion to others describe their experiences.", "zh": "正念这份礼物，就是带着同理心去倾听他人讲述自己经历的一种修习。"},
+          {"en": "To give this gift means putting away your phone, turning off social media, and setting aside other common distractions.", "zh": "送出这份礼物，意味着放下手机、关掉社交媒体，把其他常见的干扰也放到一边。"},
+          {"en": "It means practicing being fully present in another person’s presence and listening to them with complete attention without judgment, while resisting the urge to make the interaction about you.", "zh": "这意味着练习在他人面前全然在场，不带评判地全神贯注倾听对方，同时克制住把交流的焦点转移到自己身上的冲动。"}
+        ]},
+        {"sentences": [
+          {"en": "If we judge the value of gifts based on their price, this gift may seem worthless, but in a distracted world, it is a precious one.", "zh": "如果我们按价格来衡量礼物的价值，这份礼物也许一文不值；但在一个注意力涣散的世界里，它弥足珍贵。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "The other day I had to log into a service I hadn’t used before.", "zh": "前几天，我得登录一项以前从没用过的服务。"},
+          {"en": "Since I was a new user, the website decided that it needed to check I wasn’t a robot and so set me a Captcha test to determine whether the user is a person or a machine.", "zh": "因为我是新用户，网站认为需要确认我不是机器人，于是给我出了一道验证码测试，用来判断用户是人还是机器。"}
+        ]},
+        {"sentences": [
+          {"en": "I was presented with an image of a roadside scene over which was laid a grid.", "zh": "屏幕上出现了一张路边场景的图片，上面叠着一层网格。"},
+          {"en": "My “challenge” was to click on each cell in the grid that contained a traffic sign.", "zh": "我的“挑战”是点击网格中每一个含有交通标志的格子。"},
+          {"en": "I did so, a bit irritated.", "zh": "我照做了，心里有点恼火。"},
+          {"en": "Then I was presented with another image and another grid — also with a request to identify road signs.", "zh": "接着又出现了另一张图片和另一层网格——同样要我找出路标。"},
+          {"en": "Like a lamb, I complied, after which the website accepted my input.", "zh": "我像只温顺的羔羊一样乖乖照办，之后网站才接受了我的输入。"}
+        ]},
+        {"sentences": [
+          {"en": "And then I realised what I had been doing was adding to a dataset for training the machine-learning software that guides self-driving cars.", "zh": "然后我才意识到，我刚才所做的，其实是在为一个数据集添砖加瓦，而这个数据集是用来训练引导自动驾驶汽车的机器学习软件的。"},
+          {"en": "So, to gain access to an automated service that will benefit financially from my input, I first have to do some unpaid labor to help improve the performance of autonomous vehicles.", "zh": "所以，为了使用一项会从我的输入中获得经济利益的自动化服务，我首先得做一些无偿劳动，去帮助提升自动驾驶汽车的性能。"},
+          {"en": "Neat, eh?", "zh": "妙吧，嗯？"},
+          {"en": "But note also the delicious additional irony that the Captcha is described as an “automated Turing test”.", "zh": "但还请注意另一个绝妙的讽刺：验证码被称为一种“自动化的图灵测试”。"},
+          {"en": "The Turing test was conceived, you may recall, as a way of enabling humans to determine whether a machine could respond in such a way that one couldn’t tell whether it was a human or a robot.", "zh": "你也许还记得，图灵测试最初的构想，是让人类能够判断一台机器的回应是否能让人分辨不出它究竟是人还是机器人。"},
+          {"en": "So we have wandered into a world in which machines make us do tricks to prove that we are humans!", "zh": "于是，我们不知不觉闯进了这样一个世界：机器让我们表演把戏来证明自己是人！"}
+        ]},
+        {"sentences": [
+          {"en": "The strangest aspect of this unparalleled shift is how under-discussed it has been.", "zh": "这一前所未有的转变最奇怪的地方，在于人们对它的讨论少得可怜。"},
+          {"en": "The metaphor of the boiling frog comes to mind.", "zh": "我不禁想起“温水煮青蛙”这个比喻。"},
+          {"en": "Have we become so subtly conditioned by digital technology that we don’t see what’s been happening to us?", "zh": "我们是否已经被数字技术潜移默化地驯化到看不见自己身上正在发生什么了？"},
+          {"en": "Have we been conditioned to accept a world governed by “smart” tech, trading convenience to the point where we become a bit like machines ourselves?", "zh": "我们是否已经被驯化得接受一个由“智能”技术主宰的世界，为了便利不断让步，以至于自己也变得有点像机器了？"}
+        ]},
+        {"sentences": [
+          {"en": "In a recent startling and thoughtful book, two scholars — Brett Frischmann, a law professor, and Evan Selinger, a philosopher — argue that the answer to that question is “yes”.", "zh": "在最近出版的一本令人震惊又发人深省的书中，两位学者——法学教授布雷特·弗里施曼和哲学家埃文·塞林格——认为，这个问题的答案是“是的”。"}
+        ]},
+        {"sentences": [
+          {"en": "And they’re right.", "zh": "他们说得没错。"},
+          {"en": "There’s nothing technophobic (技术恐惧的) about that.", "zh": "这并不是什么技术恐惧。"},
+          {"en": "We shape our tools and then our tools shape us.", "zh": "我们塑造了工具，然后工具又反过来塑造了我们。"},
+          {"en": "Technology is supposed to provide tools that serve human ends.", "zh": "技术本应提供为人类目的服务的工具。"},
+          {"en": "But, as the machine-learning Captcha demonstrates, a significant proportion of digital tech now sees (and uses) humans as means to ends that are not ours.", "zh": "但正如机器学习验证码所展示的那样，如今相当一部分数字技术把人类看作（并当作）实现并非我们自己目的的手段。"},
+          {"en": "In the process, they reduce us to the status of cheery rats running on treadmills (踏车) designed by people who do not have our interests at heart.", "zh": "在这个过程中，它们把我们贬低成了一群欢快的老鼠，在那些并不真正关心我们利益的人所设计的踏车上不停奔跑。"},
+          {"en": "So back to the frog metaphor.", "zh": "那么，回到青蛙的比喻。"},
+          {"en": "Are we smart enough to jump out before it’s too late?", "zh": "我们是否足够聪明，能在为时已晚之前跳出来？"},
+          {"en": "You don’t even have to Google it to know the answer.", "zh": "这个问题的答案，你甚至都不用上网搜索就知道。"}
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "cet6-2020-12-3",
+  "title": "2020年12月 六级真题 第3套",
+  "category": "CET-6",
+  "date": "2020-12",
+  "source": "2020年12月六级真题(第3套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Why lifelong learning is the international passport to success",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Picture yourself at a college graduation day, with a fresh cohort of students about to set sail for new horizons.", "zh": "想象一下你正在大学毕业典礼现场，新一届学生即将扬帆奔赴新的天地。"},
+          {"en": "What are they thinking while they throw their caps in the air?", "zh": "他们把学位帽抛向空中时，在想些什么？"},
+          {"en": "What is it with this thin sheet of paper that makes it so precious?", "zh": "这张薄薄的纸究竟有什么特别之处，竟让它如此珍贵？"},
+          {"en": "It's not only the proof of acquired knowledge but plays into the reputation game of where you were trained.", "zh": "它不仅是你所学知识的证明，还牵涉到你受训院校的声誉较量。"},
+          {"en": "Being a graduate from Harvard Law School carries that extra glamour, doesn't it?", "zh": "毕业于哈佛法学院会多一层光环，不是吗？"},
+          {"en": "Yet take a closer look, and the diploma is the perfect ending to the modern tragedy of education.", "zh": "然而，再仔细看看，文凭就是现代教育悲剧的完美结局。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Why?", "zh": "为什么？"},
+          {"en": "Because universities and curricula are designed along the three unities of French classical tragedy: time, action, and place.", "zh": "因为大学和课程体系是依照法国古典悲剧的“三一律”来设计的：时间、情节和地点。"},
+          {"en": "Students meet at the university campus (unity of place) for classes (unity of action) during their 20s (unity of time).", "zh": "学生在 20 多岁期间（时间一致）于校园里（地点一致）相聚上课（情节一致）。"},
+          {"en": "This classical model has traditionally produced prestigious universities, but it is now challenged by the digitalisation of society-which allows everybody who is connected to the internet to access learning-and by the need to acquire skills in step with a fast-changing world.", "zh": "这种古典模式传统上造就了名牌大学，但如今它受到两方面的挑战：一是社会数字化，这让所有能上网的人都能获取学习资源；二是需要掌握与快速变化的世界同步的技能。"},
+          {"en": "Universities must realise that learning in your 20s won't be enough; If technological diffusion and implementation develop faster, workers will have to constantly refresh their skills.", "zh": "大学必须认识到，在 20 多岁学习是不够的；如果技术传播和应用发展得更快，劳动者将不得不不断更新自己的技能。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "The university model needs to evolve.", "zh": "大学模式需要演变。"},
+          {"en": "It must equip students with the right skills and knowledge to compete in a world 'where value will be derived largely from human interaction and the ability to invent and interpret things that machines cannot', as the English futurist Richard Watson puts it.", "zh": "正如英国未来学家理查德·沃森所说，大学必须让学生掌握合适的技能和知识，从而在一个“价值将主要源自人际互动，以及发明和解释机器无法做到之事的能力”的世界中竞争。"},
+          {"en": "By teaching foundational knowledge and up-to-date skills, universities will provide students with the future-proof skills of lifelong learning, not just get them 'job-ready'.", "zh": "通过教授基础知识和最新技能，大学将为学生提供面向未来的终身学习技能，而不仅仅是让他们“具备就业能力”。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Some universities already play a critical role in lifelong learning as they want to keep the value of their diplomas.", "zh": "一些大学已经在终身学习中发挥关键作用，因为它们想保持文凭的价值。"},
+          {"en": "This new role comes with a huge set of challenges, and needs largely to be invented.", "zh": "这一新角色带来一系列巨大挑战，而且这个角色在很大程度上还有待开创。"},
+          {"en": "One way to start this transformation process could be to go beyond the 'five-year diploma model' to adapt curricula to lifelong learning.", "zh": "启动这一转变过程的一种方式，可能是超越“五年文凭模式”，使课程适应终身学习。"},
+          {"en": "We call this model the lifelong passport.", "zh": "我们称这种模式为“终身护照”。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "The Bachelor's degree could be your passport to lifelong learning.", "zh": "学士学位可以成为你通往终身学习的护照。"},
+          {"en": "For the first few years, students would 'learn to learn' and get endowed with reasoning skills that remain with them for the rest of their lives.", "zh": "在最初几年，学生将“学会学习”，并获得终身受用的推理能力。"},
+          {"en": "For instance, physics allows you to observe and rationalise the world, but also to integrate observations into models and, sometimes, models into theories or laws that can be used to make predictions.", "zh": "例如，物理学让你能够观察世界并对其进行理性解释，还能把观察结果整合进模型，有时再把模型整合成可用于预测的理论或定律。"},
+          {"en": "Mathematics is the language used to formulate the laws of physics or economy, and to make rigorous computations that turn into predictions.", "zh": "数学是用于表述物理或经济规律、并进行严谨计算从而作出预测的语言。"},
+          {"en": "These two disciplines naturally form the foundational pillars of education in technical universities.", "zh": "这两门学科自然构成理工科大学教育的基础支柱。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Recent advances in computational methods and data science push us into rethinking science and engineering.", "zh": "计算方法和数据科学的最新进展促使我们重新思考科学与工程。"},
+          {"en": "Computers increasingly become principal actors in leveraging data to formulate questions, which requires radically new ways of reasoning.", "zh": "计算机日益成为利用数据提出问题的关键角色，而这要求全新的推理方式。"},
+          {"en": "Therefore, a new discipline blending computer science, programming, statistics and machine learning should be added to the traditional foundational topics of mathematics and physics.", "zh": "因此，除了数学和物理这些传统基础学科之外，还应增加一门融合计算机科学、编程、统计学和机器学习的新学科。"},
+          {"en": "These three pillars would allow you to keep learning complex technical subjects all your life because numeracy is the foundation upon which everything else is eventually built.", "zh": "这三大支柱将使你一生都能持续学习复杂的技术学科，因为数理能力是最终构建其他一切的基础。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "According to this new model, the Master of Science (MSc) would become the first stamp in the lifelong learning journey.", "zh": "按照这种新模式，理学硕士（MSc）将成为终身学习之旅中的第一个印章。"},
+          {"en": "The MSc curriculum should prepare students for their professional career by allowing them to focus on acquiring practical skills through projects.", "zh": "理学硕士课程应让学生专注于通过项目获得实用技能，从而为职业生涯做好准备。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Those projects are then interwoven with fast-paced technical modules learned 'on-the-fly' and 'at will' depending on the nature of the project.", "zh": "随后，这些项目会与快节奏的技术模块交织在一起，学生根据项目性质，以“边干边学”和“按需学习”的方式学习这些模块。"},
+          {"en": "If, for instance, your project is developing an integrated circuit, you will have to take a module on advanced concepts in microelectronics.", "zh": "例如，如果你的项目是开发集成电路，你就必须修读一门关于微电子学高级概念的课程模块。"},
+          {"en": "The most critical skills will be developed before the project even starts, in the form of boot camps, while the rest can be fostered along with the project, putting them to immediate use and thus providing a rich learning context;", "zh": "最关键技能将在项目开始前以训练营的形式培养，其余技能则可以随着项目开展而培养，使其立即得到运用，从而提供丰富的学习情境。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "In addition to technical capabilities, the very nature of projects develops social and entrepreneurial skills, such as design thinking, initiative taking, team leading, activity reporting or resource planning.", "zh": "除了技术能力之外，项目本身的性质还能培养社交和创业技能，例如设计思维、主动进取、团队领导、活动汇报或资源规划。"},
+          {"en": "Not only will those skills be actually integrated into the curriculum but they will be very important to have in the future because they are difficult to automate.", "zh": "这些技能不仅会真正融入课程，而且因为难以自动化，将来会非常重要。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "After the MSc diploma is earned, there would be many more stamps of lifelong learning over the years.", "zh": "获得理学硕士学位后，今后还会有许多终身学习的印章。"},
+          {"en": "If universities decide to engage in this learning model, they will have to cope with many organisational challenges that might shake their unity of place and action.", "zh": "如果大学决定采用这种学习模式，它们将不得不应对许多组织方面的挑战，这些挑战可能动摇其“地点一致”和“情节一致”原则。"},
+          {"en": "First, the number of students would be unpredictable.", "zh": "首先，学生人数将难以预测。"},
+          {"en": "If all of a university's alumni were to become students again, the student body would be much bigger than it is now, and it could become unsustainable for the campus in terms of both size and resources.", "zh": "如果一所大学的校友全都重新成为学生，学生总数将比现在大得多，而校园在规模和资源两方面都可能难以为继。"},
+          {"en": "Second, freshly graduated students would mix with professionally experienced ones.", "zh": "其次，刚毕业的学生会与有职业经验的学生混在一起。"},
+          {"en": "This would change the classroom dynamics, perhaps for the best.", "zh": "这会改变课堂动态，也许还会往好的方向改变。"},
+          {"en": "Project-based learning with a mixed team reflects the reality of the professional world and could therefore be a better preparation for it.", "zh": "混合团队开展的项目式学习反映了职业世界的现实，因此可能为学生进入职场做更好的准备。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Sound like science fiction?", "zh": "听起来像科幻小说？"},
+          {"en": "In many countries, part-time studying is not exceptional: on average across OECD countries, part-time students in 2016 represented 20 per cent of enrolment in tertiary education.", "zh": "在许多国家，非全日制学习并不罕见：经合组织国家平均而言，2016 年非全日制学生占高等教育注册人数的 20%。"},
+          {"en": "In many countries, this share is higher and can exceed 40 per cent in Australia, New Zealand and Sweden.", "zh": "在许多国家，这一比例更高，在澳大利亚、新西兰和瑞典可超过 40%。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "If lifelong learning were to become a priority and the new norm, diplomas, just like passports, could be revalidated periodically.", "zh": "如果终身学习成为优先事项和新常态，文凭就像护照一样，可以定期重新认证。"},
+          {"en": "A time-determined revalidation would ease administration for everybody.", "zh": "按固定时间进行重新认证，会让各方的管理都更简便。"},
+          {"en": "Universities as well as employers and employees would know when they have to retrain.", "zh": "大学以及雇主和雇员都会知道何时必须重新培训。"},
+          {"en": "For instance, graduates from the year 2000 would have to come back in 2005.", "zh": "例如，2000 年的毕业生将不得不在 2005 年回来。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "This could fix the main organisational challenges for the university, but not for the learners, due to lack of time, family obligations or funds.", "zh": "这可以解决大学面临的主要组织挑战，但无法解决学习者面临的挑战，因为他们可能缺乏时间、受家庭义务所限或缺少资金。"},
+          {"en": "Here, online learning might be an option because it allows you to save your 'travel time', but it has its limits.", "zh": "在这方面，在线学习可能是一种选择，因为它能让你省下“通勤时间”，但它也有局限。"},
+          {"en": "So far, none of the major employers associated with online learning platforms such as Coursera and Udacity has committed to hire or even interview graduates of their new online programmes.", "zh": "到目前为止，与 Coursera、Udacity 等在线学习平台合作的大雇主中，还没有一家承诺雇用、甚至面试这些平台新在线项目的毕业生。"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Even if time were not an issue, who will pay for lifelong, learning?", "zh": "即使时间不成问题，谁来为终身学习付费？"},
+          {"en": "That's the eternal debate: should it be the learner's responsibility, that of his employer, or of the state?", "zh": "这是一个永恒的争论：这应该是学习者本人的责任，是其雇主的责任，还是国家的责任？"},
+          {"en": "For example, in Massachusetts, the healthcare professions require continuing education credits, which are carefully evidenced and documented.", "zh": "例如，在马萨诸塞州，医疗保健行业要求继续教育学分，这些学分须有详细的证明和记录。"},
+          {"en": "Yet the same state's lawyers don't require continuing legal education, although most lawyers do participate in it informally.", "zh": "然而，该州的律师无需接受继续法律教育，尽管大多数律师确实会非正式地参加。"},
+          {"en": "One explanation is that technology is less of a factor in law than it is in healthcare.", "zh": "一种解释是，技术在法律领域的作用不如在医疗保健领域那么大。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "Europe has many scenarios, but the French and Swiss ones are interesting to compare .", "zh": "欧洲有许多情况，但法国和瑞士的情况值得比较。"},
+          {"en": "In France, every individual has a right to lifelong learning, organised via a personal learning account that is credited as you work.", "zh": "在法国，每个人都有权接受终身学习，这种学习通过个人学习账户来组织，账户会在你工作时存入学分。"},
+          {"en": "In Switzerland, lifelong learning is a personal responsibility and not a government one.", "zh": "在瑞士，终身学习是个人的责任，而不是政府的责任。"},
+          {"en": "However, employers and the state encourage continuing education either by funding parts of it or by allowing employees to attend it.", "zh": "然而，雇主和国家鼓励继续教育，或者资助其中一部分，或者允许员工参加。"}
+        ]},
+        {"label": "P", "sentences": [
+          {"en": "Universities have a fundamental role to play in this journey, and higher education is in for a change.", "zh": "大学在这一旅程中可发挥根本性作用，而高等教育必将发生变化。"},
+          {"en": "Just like classical theatre, the old university model produced talent and value for society.", "zh": "就像古典戏剧一样，旧的大学模式为社会培养了人才并创造了价值。"},
+          {"en": "We are not advocating its abolition but rather calling for the adaptation of its characteristics to meet the needs of today.", "zh": "我们并不主张废除它，而是呼吁调整其特征，以满足当今的需要。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Why does social media trigger feelings of loneliness and inadequacy?", "zh": "为什么社交媒体会引发孤独感和自我不足感？"},
+          {"en": "Because instead of being real life, it is, for the most part, impression management, a way of marketing yourself, carefully choosing and filtering the pictures and words to put your best face forward.", "zh": "因为它在很大程度上并非真实生活，而是印象管理，是一种自我营销的方式——精心挑选、筛选图片和文字，把最好的一面展示出来。"}
+        ]},
+        {"sentences": [
+          {"en": "Online \"friends\" made through social media do not follow the normal psychological progression of an interpersonal relationship.", "zh": "通过社交媒体结识的线上“朋友”并不遵循人际交往正常的心理发展过程。"},
+          {"en": "You share neither physical time nor emotional conversations over the Internet.", "zh": "在互联网上，你们既不能共享现实中的相处时间，也无法进行情感交流。"},
+          {"en": "You simply communicate photographs and catchy posts to a diverse group of people whom you have \"friended\" or \"followed\" based on an accidental interaction.", "zh": "你只是把照片和吸引眼球的帖子发给形形色色的人，而这些人是你基于某次偶然互动才“加为好友”或“关注”的。"},
+          {"en": "This is not to say that your social media friends can't be real friends.", "zh": "这并不是说你在社交媒体上的朋友就不能成为真正的朋友。"},
+          {"en": "They absolutely can, but the two are not synonymous.", "zh": "他们完全可以成为真正的朋友，但两者并不是一回事。"},
+          {"en": "Generally speaking, there are no unfiltered comments or casually taken photos on our social media pages.", "zh": "一般来说，我们的社交媒体页面上没有未经筛选的评论，也没有随手拍下的照片。"},
+          {"en": "And, rightfully so, because it wouldn't feel safe to be completely authentic and vulnerable with some of our \"friends\" whom we don't actually know or with whom trust has yet to be built.", "zh": "这也理所应当，因为在我们的一些“朋友”面前完全真实、暴露脆弱会让人感到不安全，这些人我们其实并不认识，或者彼此之间的信任还有待建立。"}
+        ]},
+        {"sentences": [
+          {"en": "Social media can certainly be an escape from the daily grind, but we must be cautioned against the negative effects, such as addiction, on a person's overall psychological well-being As humans, we yearn for social connection.", "zh": "社交媒体当然可以让人暂时逃离日常的琐碎辛苦，但我们必须警惕它对一个人整体心理健康造成的负面影响，比如上瘾。作为人类，我们渴望社会联系。"},
+          {"en": "Scrolling through pages of pictures and comments, however, does not provide the same degree of fulfillment as face to face interactions do.", "zh": "然而，翻看一页页的图片和评论，并不能带来面对面交流那样的满足感。"},
+          {"en": "Also, we tend to idealize others' lives and compare our downfalls to their greatest accomplishments, ending in feelings of loneliness and inadequacy.", "zh": "此外，我们往往会把别人的生活理想化，拿自己的失意去比他们最辉煌的成就，最终产生孤独感和自我不足感。"}
+        ]},
+        {"sentences": [
+          {"en": "Social media can lead people on the unhealthy quest for perfection.", "zh": "社交媒体会引导人们走上不健康的追求完美之路。"},
+          {"en": "Some people begin to attend certain events or travel to different places so that they can snap that \"perfect\" photo.", "zh": "有些人开始参加某些活动或去不同的地方旅行，只为拍下那张“完美”的照片。"},
+          {"en": "They begin to seek validation through the number of people who \"like\" their posts.", "zh": "他们开始通过有多少人给自己的帖子“点赞”来寻求认可。"},
+          {"en": "In order for it to play a psychologically healthy role in your social life, social media should supplement an already healthy social network.", "zh": "要让社交媒体在社交生活中发挥有益心理健康的作用，它应当是对本已健康的社交网络的一种补充。"},
+          {"en": "Pictures and posts should be byproducts of life's treasured moments and fun times, not the planned and calculated image that one is putting out into cyberspace in an attempt to fill insecurities or unmet needs.", "zh": "照片和帖子应当是生活中珍贵时刻和欢乐时光的副产品，而不是一个人为了填补不安全感或未被满足的需求，刻意盘算后发布到网络空间的形象。"},
+          {"en": "Ultimately, social media has increased our ability to connect with various types of people all over the globe.", "zh": "归根结底，社交媒体增强了我们与全球各类人建立联系的能力。"},
+          {"en": "It has opened doors for businesses and allowed us to stay connected to people whom we may not otherwise get to follow.", "zh": "它为企业打开了大门，也让我们能够与那些本来可能无从关注的人保持联系。"},
+          {"en": "However, social media should feel like a fun experience, not one that contributes to negative thoughts and feelings.", "zh": "然而，社交媒体应当让人感到是一种有趣的体验，而不是助长负面想法和情绪的体验。"},
+          {"en": "If the latter is the case, increasing face to face time with trusted friends, and minimizing time scrolling online, will prove to be a reminder that your social network is much more rewarding than any \"like,\" \"follow\" or \"share\" can be.", "zh": "如果属于后一种情况，那么增加与可信赖朋友面对面相处的时间、减少刷手机的时间，将会让你意识到：你的社交网络远比任何“点赞”“关注”或“分享”都更有价值。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Imagine that an alien species landed on Earth and, through their mere presence, those aliens caused our art to vanish, our music to homogenize, and our technological know-how to disappear.", "zh": "想象一下，一个外星物种降落到地球上，而仅仅因为它们的到来，这些外星人就使我们的艺术消失、我们的音乐趋同、我们的技术知识荡然无存。"},
+          {"en": "That is effectively what humans have been doing to our closest relatives-chimps.", "zh": "这实际上正是人类一直以来对我们最亲近的亲属——黑猩猩——所做的事。"}
+        ]},
+        {"sentences": [
+          {"en": "Back in 1999, a team of scientists led by Andrew Whiten showed that chimps from different parts of Africa behave very differently from one another.", "zh": "早在 1999 年，由安德鲁·怀滕领导的一个科学家团队就指出，来自非洲不同地区的黑猩猩彼此的行为方式差异很大。"},
+          {"en": "Some groups would get each other's attention by rapping branches with their knuckles, while others did it by loudly ripping leaves with their teeth.", "zh": "有些群体用指关节敲击树枝来引起彼此的注意，而另一些群体则用牙齿大声撕扯树叶来达到同样的目的。"},
+          {"en": "The team identified 39 of these traditions that are practiced by some communities but not others-a pattern that, at the time, hadn't been seen in any animal except humans.", "zh": "该团队确认了 39 种这样的传统，它们为某些群落所实践，而另一些群落则没有——这种模式在当时除了人类以外，还没有在任何动物身上见过。"},
+          {"en": "It was evidence, the team said, that chimps have their own cultures.", "zh": "研究团队说，这证明黑猩猩有自己的文化。"}
+        ]},
+        {"sentences": [
+          {"en": "It took a long time to convince skeptics that such cultures exist, but now we have plenty of examples of animals learning local traditions from one another.", "zh": "花了很长时间才让持怀疑态度的人相信这类文化确实存在，但如今我们已有大量动物互相学习当地传统的例子。"}
+        ]},
+        {"sentences": [
+          {"en": "But just when many scientists have come to accept the existence of animal cultures, many of those cultures might vanish.", "zh": "但就在许多科学家开始接受动物文化的存在之际，其中许多文化却可能消失。"},
+          {"en": "Ammie Kalan and her colleagues have shown, through years of intensive fieldwork, that the very presence of humans has eroded the diversity of chimp behavior.", "zh": "阿米·卡兰和她的同事通过多年密集的野外考察表明，正是人类的存在侵蚀了黑猩猩行为的多样性。"},
+          {"en": "Where we flourish, their cultures wither.", "zh": "在我们繁荣兴旺的地方，它们的文化却在枯萎。"},
+          {"en": "It is a bitterly ironic thing to learn on the 20th anniversary of Whiten's classic study.", "zh": "在怀滕那项经典研究 20 周年之际得知这一点，实在是一件充满苦涩讽刺意味的事。"},
+          {"en": "\"It's amazing to think that just 60 years ago, we knew next to nothing of the behavior of our sister species in the wild,\" Whiten says.", "zh": "怀滕说：“想想看，仅仅 60 年前，我们对野生环境中姊妹物种的行为几乎一无所知，这真令人惊叹。”"},
+          {"en": "\"But now, just as we are truly getting to know our primate cousins, the actions of humans are closing the window on all we have discovered.\"", "zh": "“但如今，就在我们真正开始了解我们的灵长类近亲时，人类的行为却正在关上我们已发现的一切的窗口。”"}
+        ]},
+        {"sentences": [
+          {"en": "\"Sometimes in the rush to conserve the species, I think we forget about the individuals,'' says Cat Hobaiter, a professor at the University of St. Andrews.", "zh": "圣安德鲁斯大学教授凯特·霍拜特说：“有时在急于保护物种的过程中，我觉得我们忘记了那些个体。”"},
+          {"en": "\"Each population, each community, even each generation of chimps is unique.", "zh": "“每一个种群、每一个群落，甚至每一代黑猩猩都是独特的。"},
+          {"en": "An event might only have a small impact on the total population of chimps, but it may wipe out an entire community-an entire culture.", "zh": "一个事件也许对黑猩猩的总数只有很小的影响，却可能消灭整个群落——一整套文化。"},
+          {"en": "No matter what we do to restore habitat or support population growth, we may never be able to restore that culture.", "zh": "无论我们怎么做来恢复栖息地或支持种群增长，我们也许永远无法恢复那种文化。"},
+          {"en": "\"No one knows whether the destruction of chimp culture is getting worse.", "zh": "“没有人知道黑猩猩文化遭到破坏的情况是否正在恶化。"},
+          {"en": "Few places have tracked chimp behavior over long periods, and those that have are also more likely to have protected their animals from human influence.", "zh": "很少有地方长期追踪黑猩猩的行为，而那些做过长期追踪的地方，也更有可能保护了当地的动物免受人类影响。"}
+        ]},
+        {"sentences": [
+          {"en": "Obviously conservationists need to think about saving species in a completely new way-by preserving animal traditions as well as bodies and genes.", "zh": "显然，自然保护者需要以全新的思路来考虑拯救物种——既要保护动物的传统，也要保护它们的身体和基因。"},
+          {"en": "\"Instead of focusing only on the conservation of genetically based entities like species, we now need to also consider culturally based entities,\" says Andrew Whiten.", "zh": "安德鲁·怀滕说：“我们不能再只关注物种这类基于基因的实体的保护，现在还需要考虑基于文化的实体。”"}
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "cet6-2017-12-3",
+  "title": "2017年12月 六级真题 第3套",
+  "category": "CET-6",
+  "date": "2017-12",
+  "source": "2017年12月六级真题(第3套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Apple’s Stance Highlights a More Confrontational Tech Industry",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "The battle between Apple and law enforcement officials over unlocking a terrorist’s smartphone is the culmination of a slow turning of the tables between the technology industry and the United States government.", "zh": "苹果公司与执法官员之间围绕解锁一名恐怖分子智能手机的这场较量，是科技行业与美国政府之间力量对比缓慢逆转的最终结果。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "After revelations by the former National Security Agency contractor Edward J. Snowden in 2013 that the government both cozied up to (讨好) certain tech companies and hacked into others to gain access to private data on an enormous scale, tech giants began to recognize the United States government as a hostile actor.", "zh": "2013 年，前美国国家安全局承包商雇员爱德华·J·斯诺登披露，美国政府一方面讨好某些科技公司，一方面又入侵其他公司，大规模获取私人数据；此后，科技巨头开始把美国政府视为敌对方。"},
+          {"en": "But if the confrontation has crystallized in this latest battle, it may already be heading toward a predictable conclusion: In the long run, the tech companies are destined to emerge victorious.", "zh": "但如果说双方的对抗在最近的这场较量中已经明朗化，那么它可能已经走向一个可以预见的结局：从长远来看，科技公司注定会获胜。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "It may not seem that way at the moment.", "zh": "眼下看来，情况似乎并非如此。"},
+          {"en": "On the one side, you have the United States government’s mighty legal and security apparatus fighting for data of the most sympathetic sort: the secrets buried in a dead mass murderer’s phone.", "zh": "一方面，美国政府强大的法律和安全机构正在争取获取最能博得同情的那类数据：埋藏在一名已死的大规模杀人犯手机里的秘密。"},
+          {"en": "The action stems from a federal court order issued on Tuesday requiring Apple to help the Federal Bureau of Investigation (F.B.I) to unlock an iPhone used by one of the two attackers who killed 14 people in San Bernardino, California, in December.", "zh": "这一行动源于周二发布的一项联邦法院命令，该命令要求苹果公司协助联邦调查局（F.B.I）解锁一部 iPhone，使用者是 12 月在加州圣贝纳迪诺杀害 14 人的两名袭击者之一。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "In the other corner is the world’s most valuable company, whose chief executive, Timothy D. Cook, has said he will appeal the court’s order.", "zh": "另一边则是全球市值最高的公司，其首席执行官蒂莫西·D·库克表示，他将对法院的命令提起上诉。"},
+          {"en": "Apple argues that it is fighting to preserve a principle that most of us who are addicted to our smartphones can defend: Weaken a single iPhone so that its contents can be viewed by the American government and you risk weakening all iPhones for any government intruder, anywhere.", "zh": "苹果公司主张，它是在为维护一条原则而抗争，而我们大多数沉迷于智能手机的人都能够认同这条原则：只要让一部 iPhone 的安全性变弱、使美国政府能够查看其中的内容，就有可能让所有 iPhone 在面对任何地方任何政府的入侵者时都变得脆弱。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "There will probably be months of legal tussling, and it is not at all clear which side will prevail in court, nor in the battle for public opinion and legislative favor.", "zh": "这场法律上的拉锯战很可能持续数月，而且无论在法庭上，还是在争取公众舆论和立法支持的较量中，哪一方会胜出都完全不明朗。"},
+          {"en": "Yet underlying all of this is a simple dynamic: Apple, Google, Facebook and other companies hold most of the cards in this confrontation.", "zh": "然而，这一切的背后有一个简单的力量格局：在这场对抗中，苹果、谷歌、Facebook 等公司掌握着大部分主动权。"},
+          {"en": "They have our data, and their businesses depend on the global public’s collective belief that they will do everything they can to protect that data.", "zh": "它们掌握着我们的数据，而它们的生意依赖于全球公众的共同信念：它们会竭尽所能保护这些数据。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Any crack in that front could be fatal for tech companies that must operate worldwide.", "zh": "在这道防线上出现任何裂痕，对必须在全球运营的科技公司来说都可能是致命的。"},
+          {"en": "If Apple is forced to open up an iPhone for an American law enforcement investigation, what is to prevent it from doing so for a request from the Chinese or the Iranians?", "zh": "如果苹果公司被迫为美国执法部门的调查而开放一部 iPhone，那么又有什么能阻止它应中国或伊朗的要求也这样做呢？"},
+          {"en": "If Apple is forced to write code that lets the F.B.I. get into the iPhone 5c used by Syed Rizwan Farook, the male attacker in the San Bernardino attack, who would be responsible if some hacker got hold of that code and broke into its other devices?", "zh": "如果苹果公司被迫编写代码，让联邦调查局得以进入圣贝纳迪诺袭击中的男性袭击者赛义德·里兹万·法鲁克所用的那部 iPhone 5c，那么一旦有黑客拿到这段代码并入侵其他设备，谁来负责？"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "Apple’s stance on these issues emerged post-Snowden, when the company started putting in place a series of technologies that, by default, make use of encryption to limit access to people’s data.", "zh": "苹果公司在这些问题上的立场是在斯诺登事件之后形成的，当时该公司开始部署一系列技术，默认使用加密来限制他人获取用户数据。"},
+          {"en": "More than that, Apple - and, in different ways, other tech companies, including Google, Facebook, Twitter and Microsoft - have made their opposition to the government’s claims a point of corporate pride.", "zh": "不仅如此，苹果公司——以及其他科技公司，包括谷歌、Facebook、Twitter 和微软，只是方式各有不同——已经把反对政府的主张变成了一种企业自豪感的来源。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "Apple’s emerging global brand is privacy; it has staked its corporate reputation, not to mention the investment of considerable technical and financial resources, on limiting the sort of mass surveillance that was uncovered by Mr. Snowden.", "zh": "苹果公司正在树立的全球品牌形象就是隐私；它把企业声誉押在了限制斯诺登先生所揭露的那种大规模监控上，更不用说还投入了大量技术和资金资源。"},
+          {"en": "So now, for many cases involving governmental intrusions into data, once-lonely privacy advocates find themselves fighting alongside the most powerful company in the world.", "zh": "所以如今，在许多涉及政府侵入数据的案件中，曾经孤军奋战的隐私倡导者发现自己正与世界上最强大的公司并肩作战。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "“A comparison point is in the 1990s battles over encryption,” said Kurt Opsahl, general counsel of the Electronic Frontier Foundation, a privacy watchdog group.", "zh": "隐私监督组织电子前沿基金会的总法律顾问库尔特·奥普萨尔说：“一个可作对比的例子是 20 世纪 90 年代围绕加密技术的斗争。”"},
+          {"en": "“Then you had a few companies involved, but not one of the largest companies in the world coming out with a lengthy and impassioned post, like we saw yesterday from Tim Cook.", "zh": "“当时有几家公司参与其中，但没有一家跻身全球最大公司之列的企业发表一篇长篇而激昂的声明，就像我们昨天从蒂姆·库克那里看到的那样。"},
+          {"en": "Its profile has really been raised.”", "zh": "它的形象确实得到了提升。”"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "Apple and other tech companies hold another ace: the technical means to keep making their devices more and more inaccessible.", "zh": "苹果公司和其他科技公司还握有一张王牌：通过技术手段让自己的设备变得越来越难以侵入。"},
+          {"en": "Note that Apple’s public opposition to the government’s request is itself a hindrance to mass government intrusion.", "zh": "请注意，苹果公司公开反对政府的要求，这本身就是对政府大规模入侵的一种阻碍。"},
+          {"en": "And to get at the contents of a single iPhone, the government says it needs a court order and Apple’s help to write new code; in earlier versions of the iPhone, ones that were created before Apple found religion on (热衷于) privacy, the F.B.I. may have been able to break into the device by itself.", "zh": "而且，为了获取一部 iPhone 中的内容，政府说它需要法院命令以及苹果公司的帮助来编写新代码；在较早版本的 iPhone 上，也就是在苹果公司开始热衷于隐私之前生产的那些机型上，联邦调查局或许能够自行破解该设备。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "You can expect that noose (束缚) to continue to tighten.", "zh": "可以预料，这道束缚还会继续收紧。"},
+          {"en": "Experts said that whether or not Apple loses this specific case, measures that it could put into place in the future will almost certainly be able to further limit the government’s reach.", "zh": "专家表示，无论苹果公司是否输掉这一具体案件，它未来可能采取的措施几乎肯定能够进一步限制政府的触角。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "That’s not to say that the outcome of the San Bernardino case is insignificant.", "zh": "这并不是说圣贝纳迪诺案的结果无关紧要。"},
+          {"en": "As Apple and several security experts have argued, an order compelling Apple to write software that gives the F.B.I. access to the iPhone in question would establish an unsettling precedent.", "zh": "正如苹果公司和几位安全专家所主张的那样，一项迫使苹果公司编写软件、让联邦调查局得以访问涉案 iPhone 的命令，将开创一个令人不安的先例。"},
+          {"en": "The order essentially asks Apple to hack its own devices, and once it is in place, the precedent could be used to justify law enforcement efforts to get around encryption technologies in other investigations far removed from national security threats.", "zh": "这项命令实质上是要求苹果公司入侵自己的设备；而一旦它生效，这个先例就可能被用来为执法部门在其他与国家安全威胁毫不相干的调查中绕过加密技术的做法提供正当理由。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "Once armed with a method for gaining access to iPhones, the government could ask to use it proactively (先发制人地), before a suspected terrorist attack - leaving Apple in a bind as to whether to comply or risk an attack and suffer a public-relations nightmare.", "zh": "一旦掌握了侵入 iPhone 的方法，政府就可以要求在疑似恐怖袭击发生之前先发制人地使用它——这会让苹果公司陷入两难：要么服从，要么冒着遭受袭击的风险，并陷入公关噩梦。"},
+          {"en": "“This is a brand-new salvo in the war against encryption,” Mr. Opsahl said.", "zh": "奥普萨尔先生说：“这是反加密之战中的一次全新攻击。”"},
+          {"en": "“We’ve had plenty of debates in Congress and the media over whether the government should have a backdoor, and this is an end run around that - here they come with an order to create that backdoor.”", "zh": "“在国会和媒体上，我们已经就政府是否应当拥有后门有过大量辩论，而这是在绕开这一辩论——现在他们直接下命令要造出那个后门。”"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Yet it’s worth noting that even if Apple ultimately loses this case, it has plenty of technical means to close a backdoor over time.", "zh": "然而值得注意的是，即使苹果公司最终输掉此案，它也有大量技术手段可以在日后逐步堵上后门。"},
+          {"en": "“If they’re anywhere near worth their salt as engineers, I bet they’re rethinking their threat model as we speak,” said Jonathan Zdziarski, a digital forensic expert who studies the iPhone and its vulnerabilities.", "zh": "研究 iPhone 及其漏洞的数字取证专家乔纳森·兹贾尔斯基说：“如果他们还算称职的工程师，我敢打赌，就在我们说话的这会儿，他们正在重新考虑自己的威胁模型。”"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "One relatively simple fix, Mr. Zdziarski said, would be for Apple to modify future versions of the iPhone to require a user to enter a passcode before the phone will accept the sort of modified operating system that the F.B.I. wants Apple to create.", "zh": "兹贾尔斯基先生说，一个相对简单的补救办法是，苹果公司修改未来版本的 iPhone，要求用户先输入密码，手机才会接受联邦调查局希望苹果公司编写的那种经过修改的操作系统。"},
+          {"en": "That way, Apple could not unilaterally introduce a code that weakens the iPhone — a user would have to consent to it.", "zh": "这样一来，苹果公司就无法单方面引入削弱 iPhone 安全性的代码——必须得到用户同意才行。"}
+        ]},
+        {"label": "P", "sentences": [
+          {"en": "“Nothing is 100 percent hacker-proof,” Mr. Zdziarski said, but he pointed out that the judge’s order in this case required Apple to provide “reasonable security assistance” to unlock Mr. Farook’s phone.", "zh": "兹贾尔斯基先生说：“没有任何东西能百分之百防黑客，”但他指出，本案中法官的命令要求苹果公司提供“合理的安全协助”来解锁法鲁克先生的手机。"},
+          {"en": "If Apple alters the security model of future iPhones so that even its own engineers’ “reasonable assistance” will not be able to crack a given device when compelled by the government, a precedent set in this case might lose its lasting force.", "zh": "如果苹果公司改变未来 iPhone 的安全模式，使得即使自家工程师在政府强制要求下提供“合理协助”也无法破解某部设备，那么本案确立的先例就可能失去持久的效力。"},
+          {"en": "In other words, even if the F.B.I. wins this case, in the long run, it loses.", "zh": "换句话说，即使联邦调查局赢下此案，从长远来看，它也是输家。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "At the base of a mountain in Tanzania’s Gregory Rift, Lake Natron burns bright red, surrounded by the remains of animals that were unfortunate enough to fall into the salty water.", "zh": "在坦桑尼亚格雷戈里裂谷的一座山脚下，纳特龙湖泛着耀眼的鲜红色，四周是那些不幸落入咸水中的动物的残骸。"},
+          {"en": "Bats, swallows and more are chemically preserved in the pose in which they perished, sealed in the deposits of sodium carbonate in the water.", "zh": "蝙蝠、燕子以及其他动物被化学作用保存下来，保持着死亡时的姿态，封存在水中的碳酸钠沉积物里。"},
+          {"en": "The lake’s landscape is bizarre and deadly—and made even more so by the fact that it’s the place where nearly 75 percent of the world’s flamingos (火烈鸟) are born.", "zh": "这座湖的景观怪异而致命，而世界上近 75% 的火烈鸟都在这里出生，这一事实让它显得更加怪异而致命。"}
+        ]},
+        {"sentences": [
+          {"en": "The water is so corrosive that it can burn the skin and eyes of unadapted animals.", "zh": "湖水腐蚀性极强，能灼伤不适应这种环境的动物的皮肤和眼睛。"},
+          {"en": "Flamingos, however, are the only species that actually makes life in the midst of all that death.", "zh": "然而，火烈鸟是唯一真正能在这一片死亡之中生存的物种。"},
+          {"en": "Once every three or four years, when conditions are right, the lake is covered with the pink birds as they stop flight to breed.", "zh": "每三四年一次，当条件合适时，湖面会布满这些粉红色的鸟，它们会停止飞行，在此繁殖。"},
+          {"en": "Three –quarters of the world’s flamingos fly over from other salt lakes in the Rift Valley and nest on salt-crystal islands that appear when the water is at specific level—too high and the birds can’t build their nests, too low and predators can move briskly across the lake bed and attack.", "zh": "世界上四分之三的火烈鸟从裂谷的其他盐湖飞来，在水位处于特定高度时出现的盐晶岛上筑巢——水位太高，这些鸟就无法筑巢；水位太低，捕食者就能更迅速地穿过湖床发动攻击。"},
+          {"en": "When the water hits the right level.", "zh": "当水位达到合适的高度时。"},
+          {"en": "The baby birds are kept safe from predators by a corrosive ditch.", "zh": "一道腐蚀性的水沟使幼鸟免遭捕食者伤害。"}
+        ]},
+        {"sentences": [
+          {"en": "“Flamingos have evolved very leathery skin on their legs so they can tolerate the salt water,” says David Harper, a professor at the University of Leicester. “ Humans cannot, and would die if their legs were exposed for any length of time.”", "zh": "莱斯特大学教授戴维·哈珀说：“火烈鸟的腿上进化出了非常坚韧的皮肤，因此能够耐受盐水。人类则不行，如果他们的腿暴露在盐水中，无论时间长短，都会死亡。”"},
+          {"en": "So far this year, water levels have been too high for the flamingos to nest.", "zh": "今年到目前为止，水位一直太高，火烈鸟无法筑巢。"}
+        ]},
+        {"sentences": [
+          {"en": "Some fish, too, have had limited success vacationing at the lake as less salty lagoons (泻湖) form on the outer edges from hot springs flowing into Lake Natron.", "zh": "一些鱼也能偶尔成功地在湖里“度假”，因为流入纳特龙湖的温泉在湖的外缘形成了盐度较低的泻湖。"},
+          {"en": "Three species of tilapia (罗非鱼) thrive there part-time.", "zh": "有三种罗非鱼在那里只是部分时间繁盛。"},
+          {"en": "“Fish have a refuge in the streams and can expand into the lagoons when the lake is low and the lagoons are separate,” Harper said.", "zh": "哈珀说：“鱼在溪流中有避难所，当湖水水位低、泻湖彼此分隔时，它们就能扩展到泻湖中。”"},
+          {"en": "“All the lagoons join when the lake is high and fish must retreat to their stream refuges or die.”", "zh": "“湖水水位高时，所有泻湖连成一片，鱼必须退回溪流中的避难所，否则就会死亡。”"},
+          {"en": "Otherwise, no fish are able to survive in the naturally toxic lake.", "zh": "否则，没有鱼能在这座天然有毒的湖中存活。"}
+        ]},
+        {"sentences": [
+          {"en": "This unique ecosystem may soon be under pressure.", "zh": "这一独特的生态系统可能很快就会承受压力。"},
+          {"en": "The Tanzanian government has once again started mining the lake for soda ash, used for making chemicals, glass and detergents.", "zh": "坦桑尼亚政府再次开始从湖中开采纯碱，用于制造化学品、玻璃和洗涤剂。"},
+          {"en": "Although the planned operation will be located more than 40 miles away, drawing the soda ash in through pipelines, conservationists worry it could still upset the natural water cycle and breeding grounds.", "zh": "尽管计划中的作业地点位于 40 多英里之外，并通过管道抽取纯碱，环保人士仍担心它可能会扰乱自然水循环和繁殖地。"},
+          {"en": "For now, though, life prevails – even in a lake that kills almost everything it touches.", "zh": "不过，就目前而言，生命依然占据上风——即便是在一座几乎碰到什么就杀死什么的湖里。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "It is the season for some frantic last-minute math across the country, employees of all stripe are counting backward in an attempt to figure out just how much paid time-off they have left in their reserves.", "zh": "又到了全国各地匆忙做最后盘算的时候，形形色色的员工都在倒着数日子，想弄清楚自己的带薪休假额度里还剩多少天。"},
+          {"en": "More of them, though, will skip those calculations altogether and just power through the holidays into 2017: More than half of American workers don’t use up all of their allotted vacation days each year.", "zh": "不过，更多人会干脆跳过这些计算，一路埋头干过假期，直接进入 2017 年：每年有超过一半的美国员工不会把分配给自己的休假天数全部用完。"}
+        ]},
+        {"sentences": [
+          {"en": "Not so long ago, people would have turned up their noses at that kind of dedication to the job.", "zh": "不久之前，人们还会对这样一心扑在工作上的奉献精神嗤之以鼻。"},
+          {"en": "As marketing professors Silvia Bellezza, Neeru Paharia, and Anat Keinan recently explained in Harvard Business Review (HBR), leisure time was once seen as an indicator of high social status, something attainable only for those at the top.", "zh": "正如营销学教授西尔维娅·贝莱扎、尼鲁·帕哈里亚和阿纳特·凯南最近在《哈佛商业评论》（HBR）上解释的那样，闲暇时间一度被视为高社会地位的标志，是只有身处顶层的人才能拥有的东西。"},
+          {"en": "Since the middle of the 20th century, though, things have turned the opposite way – these days, punishing hours at your desk, rather than days off, are seen as the mark of someone important.", "zh": "不过，自 20 世纪中叶以来，情况却反了过来：如今，被人看作重要人物标志的，是在办公桌前熬过的漫长工时，而不是休假天数。"}
+        ]},
+        {"sentences": [
+          {"en": "In a series of several experiments, the researchers illustrated just how much we’ve come to admire busyness, or at least the appearance of it.", "zh": "在一系列实验中，研究者展示了我们如今对忙碌——或者至少是对忙碌的表象——的推崇到了何等程度。"},
+          {"en": "Volunteers read two passages, one about a man who led a life of leisure and another about a man who was over-worked and over –scheduled; when asked to determine which of the two had a higher social status, the majority of the participants said the latter.", "zh": "志愿者读了两段文字，一段写的是一个过着闲适生活的人，另一段写的是一个工作过度、日程排得满满的人；当被要求判断这两人中谁的社会地位更高时，大多数参与者说是后者。"},
+          {"en": "The same held true for people who used products that implied they were short on time: In one experiment, for example, customers of the grocery-delivery service Peapod were seen as of higher status than people who shopped at grocery stores that were equally expensive; in another, people wearing wireless headphones were considered further up on the social ladder than those wearing regular headphones, even when both were just used to listen to music.", "zh": "对那些使用暗示自己时间紧张的产品的人来说，情况同样如此：例如，在一项实验中，杂货配送服务 Peapod 的顾客被认为比在同样昂贵的杂货店购物的人地位更高；在另一项实验中，戴无线耳机的人被认为比戴普通耳机的人社会阶层更高，即便两者都只是用来听音乐。"},
+          {"en": "In part, the authors wrote in HBR, this pattern may have to do with the way work itself has changed over the past several decades.", "zh": "作者们在《哈佛商业评论》上写道，这种模式在一定程度上可能与过去几十年来工作本身的改变有关。"}
+        ]},
+        {"sentences": [
+          {"en": "We think that the shift from leisure-as-status to busyness-as-status may be linked to the development of knowledge-intensive economies.", "zh": "我们认为，从“闲暇即地位”到“忙碌即地位”的转变，可能与知识密集型经济的发展有关。"},
+          {"en": "In such economies, individuals who possess the human capital characteristics that employers or clients value(e.g., competence and ambition) are expected to be in high demand and short supply on the job market.", "zh": "在这类经济体中，拥有雇主或客户所看重的人力资本特征（如能力和进取心）的人，预计在就业市场上会供不应求。"},
+          {"en": "Thus, by telling others that we are busy and working all the time, we are implicitly suggesting that we are sought after, which enhances our perceived status.", "zh": "因此，通过告诉别人我们很忙、一直在工作，我们其实是在含蓄地暗示自己很抢手，而这会提升别人对我们地位的认知。"}
+        ]},
+        {"sentences": [
+          {"en": "Even if you feel tempted to sacrifice your own vacation days for fake busyness, though, at least consider leaving your weekends unscheduled.", "zh": "不过，即便你忍不住想为了装忙而牺牲自己的休假，至少也考虑一下别把周末安排满。"},
+          {"en": "It’s for your own good.", "zh": "这是为你好。"}
+        ]}
+      ]
+    }
+  ]
+}

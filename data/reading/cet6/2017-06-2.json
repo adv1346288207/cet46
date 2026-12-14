@@ -1,0 +1,174 @@
+{
+  "id": "cet6-2017-06-2",
+  "title": "2017年6月 六级真题 第2套",
+  "category": "CET-6",
+  "date": "2017-06",
+  "source": "2017年6月六级真题(第2套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Elite Math Competitions Struggle to Diversify Their Talent Pool",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Interest in elite high school math competitions has grown in recent years, and in light of last summer’s U.S. win at the International Math Olympiad (IMO)---the first for an American team in more than two decades—the trend is likely to continue.", "zh": "近年来，人们对精英高中数学竞赛的兴趣不断增长；鉴于去年夏天美国队在国际数学奥林匹克竞赛（IMO）中夺冠——这是二十多年来美国队首次夺冠——这一趋势很可能会延续下去。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "But will such contests, which are overwhelmingly dominated by Asian and white students from middle-class and affluent families, become any more diverse?", "zh": "但这类竞赛绝大多数由来自中产阶层和富裕家庭的亚裔和白人学生主导，它们的参与者会变得更加多元化吗？"},
+          {"en": "Many social and cultural factors play roles in determining which promising students get on the path toward international math recognition.", "zh": "许多社会和文化因素都在起作用，决定哪些有潜力的学生能走上获得国际数学界认可的道路。"},
+          {"en": "But efforts are in place to expose more black, Hispanic, and low-income students to advanced math, in the hope that the demographic pool of high-level contenders will eventually begin to shift and become less exclusive.", "zh": "但目前已有多项努力，让更多黑人、拉美裔和低收入学生接触高等数学，希望高水平竞争者的人群构成最终能开始转变，变得不再那么封闭排他。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "“The challenge is if certain types of people are doing something, it’s difficult for other people to break into it,” said Po-Shen Loh, the head coach of last year’s winning U.S. Math Olympiad team.", "zh": "去年夺冠的美国数学奥林匹克队主教练罗博深说：“挑战在于，如果某类人正在做某件事，其他人就很难挤进去。”"},
+          {"en": "Participation grows through friends and networks and if “you realize that’s how they’re growing, you can start to take action” and bring in other students, he said.", "zh": "他说，参与人数是通过朋友和人际网络增长的，如果“你意识到他们就是这样壮大的，你就可以开始采取行动”，把其他学生带进来。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Most of the training for advanced-math competitions happens outside the confines of the normal school day.", "zh": "高等数学竞赛的大部分训练都发生在正常上课时间之外。"},
+          {"en": "Students attend after-school clubs, summer camps, online forums and classes, and university-based “math circles”, to prepare for the competitions.", "zh": "学生们参加课后社团、夏令营、在线论坛和课程，以及设在大学的“数学圈”，为竞赛做准备。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "One of the largest feeders for high school math competitions—including those that eventually lead to the IMO—is a middle school program called Math Counts.", "zh": "为高中数学竞赛——包括最终通向 IMO 的竞赛——输送人才最多的渠道之一，是一个名为 Math Counts 的初中项目。"},
+          {"en": "About 100,000 students around the country participate in the program’s competition series, which culminates in a national game-show-style contest held each May.", "zh": "全美约有 10 万名学生参加该项目的系列赛事，压轴的是每年 5 月举行的、类似电视游戏节目的全国比赛。"},
+          {"en": "The most recent one took place last week in Washington, D.C. Students join a team through their schools, which provide a volunteer coach and pay a nominal fee to send students to regional and state competitions.", "zh": "最近的一届于上周在华盛顿特区举行。学生通过所在学校加入队伍，学校会提供一名志愿教练，并支付少量费用送学生参加地区级和州级比赛。"},
+          {"en": "The 224 students who make it to the national competition get an all-expenses-paid trip.", "zh": "进入全国比赛的 224 名学生可以获得全额资助的行程。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Nearly all members of last year’s winning U.S. IMO team took part in Math Counts as middle school students, as did Loh, the coach.", "zh": "去年夺冠的美国 IMO 队几乎全体队员在初中时都参加过 Math Counts，教练罗博深也是如此。"},
+          {"en": "“Middle school is an important age because students have enough math capability to solve advanced problems, but they haven’t really decided what they want to do with their lives,” said Loh.", "zh": "罗博深说：“初中是一个重要的年龄段，因为学生已经具备足够的数学能力去解决高难度问题，但他们还没有真正决定自己这辈子想做什么。”"},
+          {"en": "“They often get hooked then.”", "zh": "“他们往往就是在那时着迷的。”"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "Another influential feeder for advanced-math students is an online school called Art of Problem Solving, which began about 13 years ago and now has 15,000 users.", "zh": "另一个有影响力的高等数学学生输送渠道，是一所名为 Art of Problem Solving 的网校，它创办于约 13 年前，现在有 1.5 万名用户。"},
+          {"en": "Students use forums to chat, play games, and solve problems together at no cost, or they can pay a few hundred dollars to take courses with trained teachers.", "zh": "学生可以免费使用论坛聊天、玩游戏、一起解题，也可以花几百美元上由受过培训的教师讲授的课程。"},
+          {"en": "According to Richard Rusczyk, the company founder, the six U.S. team members who competed at the IMO last year collectively took more than 40 courses on the site.", "zh": "据公司创始人理查德·鲁斯奇克介绍，去年参加 IMO 的 6 名美国队员在该网站上一共修了 40 多门课程。"},
+          {"en": "Parents of advanced-math students and Math Counts coaches say the children are on the website constantly.", "zh": "高等数学学生的家长和 Math Counts 的教练们说，孩子们一直泡在这个网站上。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "There are also dozens of summer camps—many attached to universities—that aim to prepare elite math students.", "zh": "还有数十个夏令营——其中许多附属于大学——旨在培养精英数学学生。"},
+          {"en": "Some are pricey---a three-week intensive program can cost $4,500 or more—but most offer scholarships.", "zh": "有些收费昂贵——一个为期三周的强化项目可能要 4500 美元甚至更多——但大多数都提供奖学金。"},
+          {"en": "The Math Olympiad Summer Training Program is a three-week math camp held by the Mathematical Association of America that leads straight to the international championship and is free for those who make it.", "zh": "数学奥林匹克夏季训练项目是美国数学协会举办的一个为期三周的数学夏令营，直接通向国际锦标赛，入选者免费参加。"},
+          {"en": "Only about 50 students are invited based on their performance on written tests and at the USA Math Olympiad.", "zh": "只有约 50 名学生能凭借其在笔试和美国数学奥林匹克竞赛中的表现获得邀请。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "Students in university towns may also have access to another lever for involvement in accelerated math: math circles.", "zh": "大学城的学生还可能有另一种参与超前数学学习的途径：数学圈。"},
+          {"en": "In these groups, which came out of an Eastern European tradition of developing young talent, professors teach promising K-12 students advanced mathematics for several hours after school or on weekends.", "zh": "这些团体源自东欧培养青少年人才的传统；在其中，教授们会在放学后或周末用几个小时教有潜力的 K-12 学生高等数学。"},
+          {"en": "The Los Angeles Math Circle, held at the University of California, Los Angeles, began in 2007 with 20 students and now has more than 250.", "zh": "洛杉矶数学圈在加利福尼亚大学洛杉矶分校举办，2007 年创办时只有 20 名学生，现在已有 250 多名。"},
+          {"en": "“These math circles cost nothing, or they’re very cheap for students to get involved in, but you have to know about them,” said Rusczyk.", "zh": "鲁斯奇克说：“这些数学圈不收费，或者学生参与的费用很低，但你必须知道它们的存在。”"},
+          {"en": "“Most people would love to get students from more underserved populations, but they just can’t get them in the door.", "zh": "“大多数人都愿意招收更多来自资源匮乏群体的学生，但就是没法把他们招进门。"},
+          {"en": "Part of it is communication; part of it is transportation.”", "zh": "一部分原因在于沟通，一部分原因在于交通。”"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "It’s no secret in the advanced-math community that diversity is a problem.", "zh": "在高等数学圈子里，多元化是个问题，这已不是什么秘密。"},
+          {"en": "According to Mark Saul, the director of competitions for the Mathematical Association of America, not a single African-American or Hispanic student---and only a handful of girls---has ever made it to the Math Olympiad team in its 50 years of existence.", "zh": "据美国数学协会竞赛主管马克·索尔介绍，在数学奥林匹克队存在的 50 年里，没有一个非裔或拉美裔学生——只有寥寥几名女生——进入过该队。"},
+          {"en": "Many schools simply don’t prioritize academic competitions.", "zh": "许多学校根本不把学科竞赛当回事。"},
+          {"en": "“Do you know who we have to beat?” asked Saul.", "zh": "索尔问道：“你知道我们得打败谁吗？”"},
+          {"en": "“The football team, the basketball team---that’s our competition for resources, student time, attention, school dollars, parent efforts, school enthusiasm.”", "zh": "“橄榄球队、篮球队——它们就是和我们争夺资源、学生时间、注意力、学校经费、家长投入和学校热情的对手。”"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Teachers in low-income urban and rural areas with no history of participating in math competitions may not know about advanced-math opportunities like Math Counts—and those who do may not have support or feel trained to lead them.", "zh": "在低收入的城市和农村地区，从未参加过数学竞赛的教师可能不知道 Math Counts 这类高等数学机会；而知道的教师也可能得不到支持，或觉得自己没受过相关培训、无法带队。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "But there are initiatives in place to try to get more underrepresented students involved in accelerated math.", "zh": "但已经有一些举措，试图让更多代表性不足的学生参与超前数学学习。"},
+          {"en": "A New York City-based nonprofit called Bridge to Enter Mathematics runs a residential summer program aimed at getting underserved students, mostly black and Hispanic, working toward math and science careers.", "zh": "一家总部在纽约市、名为 Bridge to Enter Mathematics 的非营利组织开办了一个住宿制暑期项目，旨在帮助资源匮乏的学生——主要是黑人和拉美裔学生——走上数学和科学职业道路。"},
+          {"en": "The summer after 7th grade, students spend three weeks on a college campus studying advanced math for seven hours a day.", "zh": "七年级结束后的那个夏天，学生们会在大学校园里待三周，每天学习七个小时的高等数学。"},
+          {"en": "Over the next five years, the group helps the students get into other elite summer math programs, high-performing high schools, and eventually college.", "zh": "在接下来的五年里，该组织帮助学生进入其他精英暑期数学项目、表现优异的高中，并最终进入大学。"},
+          {"en": "About 250 students so far have gone through the program, which receives funding from the Jack Kent Cooke Foundation.", "zh": "到目前为止，已有约 250 名学生参加了该项目，项目资金来自杰克·肯特·库克基金会。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "“If you look at a lot of low-income communities in the United States, there are programs that are serving them, but they’ re primarily centered around ‘Let’s get these kids’ grades up’, and not around ‘Let’s get these kids access to the same kinds of opportunities as more-affluent kids,’” said Daniel Zaharopol, the founder and executive director of the program.", "zh": "该项目创始人兼执行主任丹尼尔·扎哈罗波尔说：“如果你看看美国许多低收入社区，确实有一些项目在为它们服务，但这些项目主要围绕‘让这些孩子的成绩提上去’，而不是围绕‘让这些孩子获得与更富裕孩子同样的机会’。”"},
+          {"en": "“We’re trying to create that pathway.”", "zh": "“我们正努力开辟这样一条路径。”"},
+          {"en": "Students apply to the program directly through their schools.", "zh": "学生直接通过所在学校申请该项目。"},
+          {"en": "“We want to reach parents who are not plugged into the system,” said Zaharopol.", "zh": "扎哈罗波尔说：“我们想接触到那些没有融入这个体系的家长。”"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "In the past few years, Math Counts added two new middle school programs to try to diversify its participant pool---the National Math Club and the Math Video Challenge.", "zh": "过去几年里，Math Counts 新增了两个初中项目，试图让参与者群体更加多元化——全国数学俱乐部和数学视频挑战赛。"},
+          {"en": "Schools or teachers who sign up for the National Math Club receive a kit full of activities and resources, but there’s no special teacher training and no competition attached.", "zh": "报名参加全国数学俱乐部的学校或教师会收到一个包含各种活动和资源的工具包，但没有专门的教师培训，也不附带比赛。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "The Math Video Challenge is a competition, but a collaborative one.", "zh": "数学视频挑战赛是一项比赛，但属于合作性质的比赛。"},
+          {"en": "Teams of four students make a video illustrating a math problem and its real-world application.", "zh": "四人一组的学生制作视频，讲解一道数学题及其在现实世界中的应用。"},
+          {"en": "After the high-pressure Countdown round at this year’s national Math Counts competition, in which the top 12 students went head to head solving complex problems in rapid fire, the finalists for the Math Video Challenge took the stage to show their videos.", "zh": "在今年全国 Math Counts 竞赛高压的“倒计时”环节——12 名顶尖学生以快问快答的方式正面交锋、解复杂题——之后，数学视频挑战赛的入围者登台展示他们的视频。"},
+          {"en": "The demographics of that group looked quite different from those in the competition round---of the 16 video finalists, 13 were girls and eight were African-American students.", "zh": "这一群体的人员构成与竞赛环节中的情况大不相同——16 名视频决赛选手中，13 名是女生，8 名是非裔美国学生。"},
+          {"en": "The video challenge does not put individual students on the hot seat---so it’s less intimidating by design.", "zh": "视频挑战赛不会让单个学生坐立不安——所以从设计上就没那么令人生畏。"},
+          {"en": "It also adds the element of artistic creativity to attract a new pool of students who may not see themselves as “math people”.", "zh": "它还加入了艺术创造的元素，以吸引一批可能并不认为自己是“数学人”的新学生。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "We live today indebted to McCardell, Cashin, Hawes, Wilkins, and Maxwell, and other women who liberated American fashion from the confines of Parisian design.", "zh": "我们今天受惠于麦卡德尔、卡欣、霍斯、威尔金斯和马克斯韦尔，以及另外一些女性，她们把美国时尚从巴黎设计的束缚中解放出来。"},
+          {"en": "Independence came in tying, wrapping, storing, harmonizing, and rationalizing that wardrobe.", "zh": "这种独立体现在对衣橱中的衣物进行系扎、包裹、收纳、协调和合理化安排上。"},
+          {"en": "These designers established the modern dress code, letting playsuits and other active wear outfits suffice for casual clothing, allowing pants to enter the wardrobe, and prizing rationalism and versatility in dress, in contradiction to dressing for an occasion or allotment of the day.", "zh": "这些设计师确立了现代着装规范：让连体休闲服和其他运动便装足以充当日常服装，允许长裤进入衣橱，崇尚着装的理性与多用途，这与按场合或一天中的时段来安排着装的做法截然相反。"},
+          {"en": "Fashion in America was logical and answerable to the will of the women who wore it.", "zh": "美国的时尚是合乎逻辑的，回应着穿着它的女性的意愿。"},
+          {"en": "Implicitly or explicitly, American fashion addressed a democracy, whereas traditional Paris-based fashion was prescriptive and imposed on women, willing or not.", "zh": "无论含蓄还是直白，美国时尚所面向的是民主社会，而传统的以巴黎为基地的时尚则是规定性的，无论女性愿意与否，都强加于她们。"}
+        ]},
+        {"sentences": [
+          {"en": "In an earlier time, American fashion had also followed the dictates of Paris, or even copied and pirated specific French designs.", "zh": "在更早的时期，美国时尚也追随巴黎的指令，甚至照抄和盗用具体的法国设计。"},
+          {"en": "Designer sportswear was not modeled on that of Europe, as “modern art” would later be; it was genuinely invented and developed in America.", "zh": "休闲运动装的设计并非仿效欧洲，不像后来的“现代艺术”那样；它真正是在美国发明并发展起来的。"},
+          {"en": "Its designers were not high-end with supplementary lines.", "zh": "其设计师并非那种拥有附属产品线的高端设计师。"},
+          {"en": "The design objective and the business commitment were to sportswear, and the distinctive traits were problem-solving ingenuity and realistic lifestyle applications.", "zh": "其设计目标和业务重心都放在休闲运动装上，其鲜明特点是解决问题的巧妙构思和贴合现实生活方式的应用。"},
+          {"en": "Ease of care was most important: summer dresses and outfits, in particular, were chiefly cotton, readily capable of being washed and pressed at home.", "zh": "易于打理是最重要的：尤其是夏季连衣裙和其他服装，主要用棉布制成，在家中就能很方便地清洗和熨烫。"},
+          {"en": "Closings were simple, practical, and accessible, as the modern woman depended on no personal maid to dress her.", "zh": "开合方式简单、实用、便于操作，因为现代女性不靠私人女佣为她穿衣。"},
+          {"en": "American designers prized resourcefulness and the freedom of women who wore the clothing.", "zh": "美国设计师看重的是巧思和穿着这些服装的女性的自由。"}
+        ]},
+        {"sentences": [
+          {"en": "Many have argued that the women designers of this time were able to project their own clothing values into a new style.", "zh": "许多人认为，这一时期的女性设计师能够把自己对服装的价值观投射到一种新的风格中。"},
+          {"en": "Of course, much of this argument in the 1930s-40s was advanced because there was little or no experience in justifying apparel (服装) on the basis of utility.", "zh": "当然，20 世纪 30 至 40 年代，这一论点之所以被大量提出，是因为当时几乎没有或完全没有经验以实用性为依据来为服装正名。"},
+          {"en": "If Paris was cast aside, the tradition of beauty was also to some degree slighted.", "zh": "如果抛开巴黎，美的传统在某种程度上也遭到了轻视。"},
+          {"en": "Designer sportswear would have to be verified by a standard other than that of pure beauty; the emulation of a designer’s life in designer sportswear was a crude version of this relationship.", "zh": "设计师休闲运动装必须用纯粹美之外的标准来检验；穿着设计师休闲运动装来效仿设计师的生活，是这种关系的一种粗糙翻版。"},
+          {"en": "The consumer was ultimately to be mentioned as well, especially by the likes of Dorothy Shaver, who could point to the sales figures at Lord & Taylor.", "zh": "最终还要提到消费者，尤其是多萝西·谢弗这类人，她能拿出罗德与泰勒百货的销售数据来佐证。"}
+        ]},
+        {"sentences": [
+          {"en": "Could utility alone justify the new ideas of the American designers?", "zh": "仅凭实用性就能证明美国设计师的新理念合理吗？"},
+          {"en": "Fashion is often regarded as a pursuit of beauty, and some cherished fashion’s trivial relationship to the fine arts.", "zh": "时尚常被视为对美的追求，有些人还珍视时尚与美术之间那点微不足道的关系。"},
+          {"en": "What the designers of the American sportswear proved was that fashion is a genuine design art, answering to the demanding needs of service.", "zh": "美国休闲运动装的设计师所证明的是，时尚是一门真正的设计艺术，回应着服务方面的各种严苛需求。"},
+          {"en": "Of course these practical, insightful designers have determined the course of late twentieth-century fashion.", "zh": "当然，这些务实而富有洞见的设计师决定了 20 世纪晚期时尚的走向。"},
+          {"en": "They were the pioneers of gender equity, in their useful, adaptable clothing, which was both made for the masses and capable of self-expression.", "zh": "她们是性别平等的先驱，她们设计的服装实用、适应性强，既面向大众，又能表达自我。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Massive rubbish dumps and sprawling landfills constitute one of the more uncomfortable impacts that humans have on wildlife.", "zh": "巨大的垃圾堆和不断扩张的垃圾填埋场，构成了人类对野生动物较为令人不安的影响之一。"},
+          {"en": "They have led some birds to give up on migration.", "zh": "它们已导致一些鸟类放弃了迁徙。"},
+          {"en": "Instead of flying thousands of miles in search of food, they make the waste sites their winter feeding grounds.", "zh": "它们不再为了寻找食物而飞行数千英里，而是把垃圾场变成了自己的冬季觅食地。"}
+        ]},
+        {"sentences": [
+          {"en": "Researchers in Germany used miniature GPS tags to track the migrations of 70 white storks (鹳) from different sites across Europe and Asia during the first five months of their lives.", "zh": "德国研究人员使用微型 GPS 标签，追踪了来自欧亚各地不同地点的 70 只白鹳在生命最初五个月里的迁徙情况。"},
+          {"en": "While many birds travelled along well-known routes to warmer climates, others stopped short and spent the winter on landfills, feeding on food waste, and the multitudes of insects that thrive on the dumps.", "zh": "许多鸟沿着熟悉的路线飞往更温暖的气候区，另一些鸟却半途而止，在垃圾填埋场过冬，以食物残渣和大量在垃圾堆上繁衍的昆虫为食。"}
+        ]},
+        {"sentences": [
+          {"en": "In the short-term, the birds seem to benefit from overwintering (过冬) on rubbish dumps.", "zh": "短期内，这些鸟似乎从在垃圾堆过冬中获益。"},
+          {"en": "Andrea Flack of the Max Planck Institute found that birds following traditional migration routes were more likely to die than German storks that flew only as far as northern Morocco, and spent the winter there on rubbish dumps.", "zh": "马克斯·普朗克研究所的安德烈娅·弗拉克发现，沿传统迁徙路线飞行的鸟，比那些只飞到摩洛哥北部、在那里垃圾堆上过冬的德国白鹳更容易死亡。"},
+          {"en": "“For the birds it’s a very convenient way to get food.", "zh": "“对鸟来说，这是一种非常方便的获取食物的方式。"},
+          {"en": "There are huge clusters of organic waste they can feed on,” said Flack.", "zh": "有大量成堆的有机垃圾可供它们食用。”弗拉克说。"},
+          {"en": "The meals are not particularly appetising, or even safe.", "zh": "这些食物并不特别诱人，甚至并不安全。"},
+          {"en": "Much of the waste is discarded rotten meat, mixed in with other human debris such as plastic bags and old toys.", "zh": "这些垃圾中很多是被丢弃的腐肉，还混杂着塑料袋、旧玩具等其他人类垃圾。"}
+        ]},
+        {"sentences": [
+          {"en": "“It’s very risky.", "zh": "“这风险很大。"},
+          {"en": "The birds can easily eat pieces of plastic or rubber bands and they can die,” said Flack.", "zh": "这些鸟很容易吃到塑料碎片或橡皮筋，并可能死亡。”弗拉克说。"},
+          {"en": "“And we don’t know about the long-term consequences.", "zh": "“而且我们不知道长期后果如何。"},
+          {"en": "They might eat something toxic and damage their health.", "zh": "它们可能吃到有毒的东西，损害自身健康。"},
+          {"en": "We cannot estimate that yet.”", "zh": "我们目前还无法评估这一点。”"}
+        ]},
+        {"sentences": [
+          {"en": "The scientists tracked white storks from different colonies in Europe and Africa.", "zh": "科学家追踪了来自欧洲和非洲不同群体的白鹳。"},
+          {"en": "The Russian, Greek and Polish storks flew as far as South Africa, while those from Spain, Tunisia and Germany flew only as far as the Sahel.", "zh": "俄罗斯、希腊和波兰的白鹳一直飞到南非，而来自西班牙、突尼斯和德国的白鹳只飞到萨赫勒地区。"},
+          {"en": "Landfill sites on the Iberian peninsula have long attracted local white storks, but all of the Spanish birds tagged in the study flew across the Sahara desert to the western Sahel.", "zh": "伊比利亚半岛的垃圾填埋场长期以来一直吸引着当地的白鹳，但这项研究中被标记的所有西班牙白鹳都飞越撒哈拉沙漠，到了萨赫勒西部。"},
+          {"en": "Writing in the journal, the scientists describe how the storks from Germany were clearly affected by the presence of waste sites, with four out of six birds that survived for at least five months overwintering on rubbish dumps in northern Morocco, instead of migrating to the Sahel.", "zh": "科学家在期刊中写道，德国白鹳明显受到了垃圾场存在的影响：在存活至少五个月的六只鸟中，有四只在摩洛哥北部的垃圾堆过冬，而没有迁徙到萨赫勒。"},
+          {"en": "Flack said it was too early to know whether the benefits of plentiful food outweighed the risks of feeding on landfills.", "zh": "弗拉克说，充足的食物带来的好处是否超过在垃圾填埋场觅食的风险，现在下结论还为时过早。"},
+          {"en": "But that’s not the only uncertainty.", "zh": "但这并不是唯一的不确定之处。"},
+          {"en": "Migrating birds affect ecosystems both at home and at their winter destinations, and disrupting the traditional routes could have unexpected side effects.", "zh": "候鸟会影响其原栖息地和越冬地的生态系统，而扰乱传统迁徙路线可能产生意想不到的副作用。"},
+          {"en": "White storks feed on locusts (蝗虫) and other insects that can become pests if their numbers get out of hand.", "zh": "白鹳以蝗虫和其他昆虫为食，这些昆虫如果数量失控，就可能成为害虫。"},
+          {"en": "“They provide a useful service,” said Flack.", "zh": "“它们提供了有用的服务。”弗拉克说。"}
+        ]}
+      ]
+    }
+  ]
+}

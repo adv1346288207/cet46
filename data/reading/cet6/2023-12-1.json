@@ -1,0 +1,193 @@
+{
+  "id": "cet6-2023-12-1",
+  "title": "2023年12月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2023-12",
+  "source": "2023年12月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · African countries must get smarter with their agriculture",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "On the hills of central Kenya, almost lime-green with the sparkle of tea bushes in the sunlight, farmers know all about climate change.", "zh": "在肯尼亚中部的山丘上，阳光下的茶树闪闪发亮，山色近乎酸橙绿；这里的农民对气候变化再清楚不过。"},
+          {"en": "“The rainy season is no longer predictable,” says one.", "zh": "“雨季不再可预测了，”其中一人说。"},
+          {"en": "“When it is supposed to rain it doesn’t, then it all comes at once.”", "zh": "“该下雨的时候不下，然后一下子全来了。”"},
+          {"en": "Climate change is an issue that will affect everyone on the planet.", "zh": "气候变化是一个将影响地球上每个人的问题。"},
+          {"en": "For Africans its consequences will be particularly bitter: whereas other regions were able to grow rich by burning coal and oil, Africa will pay much of the human price without having enjoyed the benefits.", "zh": "对非洲人来说，其后果将格外惨痛：其他地区靠烧煤和石油得以致富，而非洲却要在未曾享受好处的情况下承担大部分人类代价。"},
+          {"en": "“Africa only represents 2% of global greenhouse-gas emissions but it is the continent that is expected to suffer the most from climate impacts,” says Mafalda Duarte, who runs the World Bank’s $8bn Climate Investment Funds.", "zh": "“非洲仅占全球温室气体排放量的 2%，但预计它将是受气候影响最严重的大陆，”玛法尔达·杜阿尔特说。她负责管理世界银行规模达 80 亿美元的气候投资基金。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Although there are huge uncertainties as to the precise impacts of climate change, enough is known to say that global warming represents one of the main threats to Africa’s prosperity.", "zh": "尽管气候变化的确切影响存在巨大不确定性，但现有认识已足以表明，全球变暖是对非洲繁荣的主要威胁之一。"},
+          {"en": "Parts of the continent are already warming much more quickly than the average: temperatures in southern Africa have increased by about twice the global rate over the past 50 years.", "zh": "非洲部分地区变暖速度已远高于平均水平：过去 50 年，南部非洲的气温上升速度约为全球平均速度的两倍。"},
+          {"en": "Even if the world were to cut emissions enough to keep global warming below 1.5 °C, heat-waves would intensify in Africa and diseases would spread to areas not currently affected.", "zh": "即使世界将排放削减到足以把全球变暖控制在 1.5 °C 以内，非洲的热浪仍会加剧，疾病也会蔓延到目前未受影响的地区。"},
+          {"en": "Farming would also be hit hard.", "zh": "农业也将遭受重创。"},
+          {"en": "About 40% of the land now used to grow maize (玉米) would no longer be suitable for it.", "zh": "目前用于种植玉米的土地中，约 40% 将不再适合种玉米。"},
+          {"en": "Overall, it is estimated that maize yields would fall by 18% - 22%.", "zh": "总体而言，据估计玉米产量将下降 18% - 22%。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Africa is particularly vulnerable, in part because it is already struggling to feed itself and it will have to vastly increase yields and productivity if it is to put food on the plates of a fast-growing population, even without climate change.", "zh": "非洲尤其脆弱，部分原因是它本已难以养活自己；即便没有气候变化，它也必须大幅提高产量和生产率，才能让快速增长的人口有饭吃。"},
+          {"en": "The UN’s Food and Agriculture Organisation reckons that by 2050 global food production would have to rise by about 70% over its level of 2009 to meet demand from a population that is growing in numbers and appetite.", "zh": "联合国粮食及农业组织估计，到 2050 年，全球粮食产量须比 2009 年的水平提高约 70%，才能满足人口数量和胃口都在增长所带来的需求。"},
+          {"en": "Much of this new demand will be in Africa.", "zh": "这些新增需求很大一部分将来自非洲。"},
+          {"en": "Yet the continent already imports about $50bn-worth of food a year and that figure is expected to more than double over the next five years.", "zh": "然而，非洲大陆每年已进口价值约 500 亿美元的粮食，预计这一数字在未来五年将增长一倍以上。"},
+          {"en": "Self-sufficiency is not Africa’s goal, but the fact that it spends more money importing food than it does buying capital goods suggests it has room for improvement.", "zh": "自给自足并非非洲的目标，但非洲花在进口粮食上的钱多于花在购买资本货物上的钱，这一事实表明它仍有改进空间。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Finding out why is not hard.", "zh": "要弄清原因并不难。"},
+          {"en": "Most farms are tiny, ploughed by hand and reliant on rain.", "zh": "大多数农场规模很小，靠人力耕作，还依赖降雨。"},
+          {"en": "More than half of Africa’s people make their living from farming.", "zh": "非洲一半以上的人口以务农为生。"},
+          {"en": "Although its total harvest has climbed over the past few decades, this is mainly because there are more people farming more land.", "zh": "尽管过去几十年非洲的农业总产量有所上升，但这主要是因为务农的人更多、耕种的土地也更多。"},
+          {"en": "But in many places there is no spare land to farm.", "zh": "但在许多地方，已没有多余的土地可供耕种。"},
+          {"en": "Plots in Rwanda are so small that you could fit 250 of them onto the average American farm.", "zh": "卢旺达的地块小到要 250 块才能拼成一个普通美国农场的面积。"},
+          {"en": "And although output per worker has improved by more than half over the past 30 years in Africa, that is still far behind the 2.5 times improvement in Asia.", "zh": "而且，尽管过去 30 年非洲每个劳动者的产出提高了五成以上，但仍远落后于亚洲 2.5 倍的提升幅度。"},
+          {"en": "Yields of maize are generally less than two tonnes per hectare, a fifth the level in America.", "zh": "玉米单产普遍不到每公顷 2 吨，仅为美国水平的五分之一。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "The low productivity of African farmers is reflected in national economic statistics — despite absorbing so much labour, farming generates just 15% of GDP.", "zh": "非洲农民生产率之低反映在国民经济统计中——尽管农业吸纳了大量劳动力，却仅创造了 15% 的 GDP。"},
+          {"en": "“They can’t even feed their families,” says Jennifer Blanke, a vice-president of the African Development Bank in charge of agriculture.", "zh": "“他们甚至养不活自己的家人，”非洲开发银行分管农业的副行长珍妮弗·布兰克说。"},
+          {"en": "“Farm productivity hasn’t improved in many parts of Africa for 100 years.”", "zh": "“非洲许多地区的农业生产率 100 年来毫无提高。”"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "One reason is that in the first few decades of independence, many African governments neglected farming as they focused on industrialising their economies.", "zh": "原因之一是，在独立后的最初几十年里，许多非洲政府专注于经济工业化，忽视了农业。"},
+          {"en": "Others damaged it by pushing down the prices that state monopolies paid for their crops in order to subsidise workers in cities with cheap food.", "zh": "另一些政府则压低国家垄断机构收购农作物的价格，以便用廉价食品补贴城市工人，从而损害了农业。"},
+          {"en": "Ghana taxed cocoa (可可粉) exports so heavily that production collapsed by half between the 1960s and 1980s, despite a jump in the global price of cocoa.", "zh": "加纳对可可出口课以重税，致使 20 世纪 60 年代至 80 年代可可产量减少了一半，尽管全球可可价格大幅上涨。"},
+          {"en": "Yet over the past two decades or so governments and donors have begun to look again at farming as a way of providing jobs for the 13 million young people entering the workforce each year.", "zh": "不过，在过去二十年左右的时间里，政府和捐助方已开始重新审视农业，将其视为为每年进入劳动力市场的 1300 万年轻人提供就业的途径。"},
+          {"en": "Much of the focus has been on getting small farmers to use fertiliser and, more important, better seeds.", "zh": "关注的重点主要是让小农户使用化肥，更重要的是使用更好的种子。"},
+          {"en": "The results can be impressive.", "zh": "成效可能十分显著。"},
+          {"en": "Improved varieties of sorghum (高粱), for instance, can produce a crop that is 40% larger than the usual variety.", "zh": "例如，改良品种的高粱，其产量可比普通品种高出 40%。"},
+          {"en": "Infrastructure is important.", "zh": "基础设施很重要。"},
+          {"en": "A World Bank irrigation project in Ethiopia helped farmers increase their potato harvest from about 8 tonnes per hectare to 35 tonnes.", "zh": "世界银行在埃塞俄比亚的一个灌溉项目帮助农民把马铃薯产量从每公顷约 8 吨提高到 35 吨。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "Better techniques help, too.", "zh": "更好的技术也有帮助。"},
+          {"en": "Small coffee farmers in Kenya are able to increase their incomes by 40% by following a few simple guidelines on caring for their bushes, such as trimming all but three of their stems.", "zh": "肯尼亚的小咖啡种植户只要遵循几条简单的咖啡树养护指南，比如每株只留三根主茎、其余全部剪掉，就能使收入增加 40%。"},
+          {"en": "Many of their neighbours do not follow the advice, because it seems counter-intuitive.", "zh": "他们的许多邻居并不听从这一建议，因为这似乎有悖常理。"},
+          {"en": "More stems ought to lead to more coffee beans, they say.", "zh": "他们说，主茎越多，咖啡豆应该越多。"},
+          {"en": "Yet after seeing those following the advice get bigger harvests for a season or two, many others start doing the same.", "zh": "然而，在看到那些照做的人连续一两个季节获得更高收成后，许多其他人也开始照做。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "One way of spreading knowledge is to link farms to big buyers of their harvests.", "zh": "传播知识的一种方式，是把农场与其收成的大买家对接起来。"},
+          {"en": "When Diageo, a British drinks giant, built a brewery in western Kenya, it wanted to use local crops to make a beer cheap enough to compete with illicit home brew.", "zh": "英国饮品巨头帝亚吉欧在肯尼亚西部建啤酒厂时，希望用当地农作物酿出足够便宜的啤酒，以与非法自酿的酒竞争。"},
+          {"en": "It organised farmers into groups, improved supply chains for them to get seeds and fertiliser and then agreed to buy their grain.", "zh": "它把农民组织成小组，改善供应链以便他们获得种子和化肥，然后同意收购他们的粮食。"},
+          {"en": "It now provides a market to about 17,000 farmers.", "zh": "它现在为约 1.7 万名农民提供市场。"},
+          {"en": "Across the region it has doubled its use of local raw material to about 80% over five years, says John O’Keeffe, who runs its Africa business.", "zh": "负责其非洲业务的约翰·奥基夫说，在整个地区，该公司五年间把本地原料的使用比例提高了一倍，达到约 80%。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "An even more important change is the move from traditional farming to building businesses that can profitably bring technology and investment to small farms.", "zh": "一项更重要的变化是，从传统耕作转向建立企业，而这些企业能以有利可图的方式把技术和投资带给小农场。"},
+          {"en": "Taita Ngetich, a young Kenyan, was studying engineering when he wanted to earn a little money on the side.", "zh": "年轻的肯尼亚人泰塔·恩盖蒂奇在学工程时，想顺便挣点外快。"},
+          {"en": "He scraped together 20,000 Kenyan shillings (about $200) to plant tomatoes.", "zh": "他东拼西凑了 2 万肯尼亚先令（约 200 美元）来种西红柿。"},
+          {"en": "Everything went wrong.", "zh": "结果一切都出了问题。"},
+          {"en": "The crop was attacked by pests.", "zh": "作物遭了虫害。"},
+          {"en": "“Then there was a massive flood that swallowed all our capital,” he says.", "zh": "“接着一场大洪水吞掉了我们所有的本钱，”他说。"},
+          {"en": "Mr Ngetich persevered by looking into buying a greenhouse to protect his plants from bugs and rain.", "zh": "恩盖蒂奇先生没有放弃，而是考虑购买一座温室，以保护植株免受虫害和雨淋。"},
+          {"en": "The cheapest ones cost more than $2,500 each, so he designed his own for half the price.", "zh": "最便宜的温室每座也要 2500 美元以上，于是他自行设计了一座，价格只有一半。"},
+          {"en": "Soon neighbouring farmers started placing orders with him, and now his firm, Illuminum Greenhouses, has sold more than 1,400 greenhouses that provide livelihoods to about 6,000 people.", "zh": "很快，邻近的农民开始向他下单；如今他的公司 Illuminum Greenhouses 已售出 1400 多座温室，为约 6000 人提供了生计。"},
+          {"en": "The business does not stop there; he also supplies fertiliser, high-quality seedlings and smart sensors that increase yields.", "zh": "这门生意并未止步于此；他还供应化肥、优质幼苗以及能提高产量的智能传感器。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "Illuminum’s success shows how technology can help even small farms become more productive.", "zh": "Illuminum 的成功表明，技术甚至能帮助小农场提高生产率。"},
+          {"en": "Because such a large share of Africa’s population earns a living from agriculture, even small improvements in productivity can lift the incomes of millions of people.", "zh": "由于非洲有如此大比例的人口以农业为生，即便生产率小幅提高，也能提升数百万人的收入。"},
+          {"en": "But over the longer run small-scale farming can go only so far, especially in the face of climate change and population pressure.", "zh": "但从更长时期看，小规模农业所能达到的程度有限，尤其是在气候变化和人口压力面前。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "“If we really want to lift people out of poverty we have to finance projects that will get them an income of at least $100 a month so that they can pay for health care and education,” says Mr Ngetich.", "zh": "“如果我们真想让人脱贫，就必须为项目提供资金，让他们每月至少获得 100 美元的收入，这样他们才能付得起医疗和教育费用，”恩盖蒂奇先生说。"},
+          {"en": "“Projects that give them an extra $2 a month from growing beans or maize aren’t going to get them there.”", "zh": "“那些靠种豆子或玉米让他们每月多挣 2 美元的项目，无法让他们达到这一步。”"},
+          {"en": "Getting those big jumps will need better jobs in factories and cities.", "zh": "要实现这些大幅跃升，需要在工厂和城市中提供更好的工作。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "One of the great successes of the Republican Party in recent decades is the relentless propagation of a simple formula for economic growth: tax cuts.", "zh": "近几十年来，共和党的一大成功之处，就是坚持不懈地宣扬一个简单的经济增长公式：减税。"}
+        ]},
+        {"sentences": [
+          {"en": "The formula doesn’t work, but that has not affected its popularity.", "zh": "这个公式行不通，但这丝毫没有影响它的受欢迎程度。"},
+          {"en": "And while the cult of tax cuts has attracted many critics, it lacks for obvious rivals.", "zh": "对减税的推崇招来了许多批评者，但它并没有明显的对手。"}
+        ]},
+        {"sentences": [
+          {"en": "Democratic politicians have tended to campaign on helping people left behind by economic growth.", "zh": "民主党政治人物在竞选时往往主张帮助那些被经济增长甩在后面的人。"},
+          {"en": "When Democrats do talk about encouraging economic growth, they often sound like Republicans.", "zh": "当民主党人真的谈起鼓励经济增长时，他们听起来常常像共和党人。"},
+          {"en": "This is not just a political problem for Democrats; it is an economic problem for the United States.", "zh": "这不仅对民主党人来说是个政治问题，对美国来说也是个经济问题。"},
+          {"en": "The nation needs a better story about the drivers of economic growth.", "zh": "美国需要一套关于经济增长驱动力的更好的叙事。"},
+          {"en": "The painful lessons of recent decades point to a promising candidate: higher wages.", "zh": "近几十年来的痛苦教训指向一个很有希望的候选方案：提高工资。"}
+        ]},
+        {"sentences": [
+          {"en": "Raising the wages of American workers ought to be the priority of economic policymakers.", "zh": "提高美国工人的工资，应当成为经济决策者的优先事项。"},
+          {"en": "We’d all be better off paying less attention to quarterly updates on the growth of the nation’s gross domestic product (GDP) and focusing instead on the growth of workers’ paychecks.", "zh": "如果我们少关注国内生产总值（GDP）增长的季度数据，转而关注劳动者工资的增长，大家的日子都会更好过。"}
+        ]},
+        {"sentences": [
+          {"en": "Set aside, for the moment, the familiar argument for higher wages: fairness.", "zh": "先暂且不谈那个为人熟知的提高工资的理由：公平。"},
+          {"en": "The argument here is that higher wages can fuel the engine of economic growth.", "zh": "这里的论点是，更高的工资能给经济增长的引擎添燃料。"}
+        ]},
+        {"sentences": [
+          {"en": "Perhaps the most famous illustration of the benefits is the story of Henry Ford’s decision in 1914 to pay $5 a day to workers on his Model T assembly lines.", "zh": "或许最能说明这种好处的最著名例子，是亨利·福特 1914 年决定给他的 T 型车装配线上的工人每天开 5 美元工资。"},
+          {"en": "He did it to increase production — he was paying a premium to maintain a reliable workforce.", "zh": "他这么做是为了提高产量——他多付这笔钱，是为了维持一支可靠的劳动力队伍。"},
+          {"en": "The unexpected benefit was that Ford’s factory workers became Ford customers, too.", "zh": "意想不到的好处是，福特的工厂工人也成了福特的顾客。"}
+        ]},
+        {"sentences": [
+          {"en": "The same logic still holds: Consumption drives the American economy, and workers who are paid more can spend more.", "zh": "同样的逻辑依然成立：消费驱动美国经济，工资更高的工人能花得更多。"}
+        ]},
+        {"sentences": [
+          {"en": "Mainstream economists insist that it is impossible to order up a sustainable increase in wages because compensation levels reflect the unerring judgment of market forces.", "zh": "主流经济学家坚持认为，不可能像点菜一样让工资实现可持续增长，因为薪酬水平反映的是市场力量准确无误的判断。"}
+        ]},
+        {"sentences": [
+          {"en": "The conventional wisdom held that productivity growth was the only route to higher wages.", "zh": "传统观点认为，生产率增长是通往更高工资的唯一途径。"},
+          {"en": "Through that lens, efforts to negotiate higher wages were counterproductive.", "zh": "从这个角度看，为争取更高工资而进行的谈判努力反而适得其反。"},
+          {"en": "Minimum-wage laws would raise unemployment because there was only so much money in the wage pool, and if some people got more, others would get none.", "zh": "最低工资法会推高失业率，因为工资总额这块蛋糕就那么大，如果一些人多拿了，其他人就什么也拿不到。"}
+        ]},
+        {"sentences": [
+          {"en": "It was in the context of this worldview that it became popular to argue that tax cuts would drive prosperity.", "zh": "正是在这种世界观的背景下，认为减税会带来繁荣的观点才流行起来。"},
+          {"en": "Rich people would invest, productivity would increase, wages would rise.", "zh": "富人就会投资，生产率就会提高，工资就会上涨。"},
+          {"en": "In the real world, things are more complicated.", "zh": "在现实世界里，事情要复杂得多。"},
+          {"en": "Wages are influenced by a tug of war between employers and workers, and employers have been winning.", "zh": "工资受到雇主与劳动者之间拉锯战的影响，而一直占上风的是雇主。"},
+          {"en": "One clear piece of evidence is the widening gap between productivity growth and wage growth since roughly 1970.", "zh": "一个明确的证据是，大约自 1970 年以来，生产率增长与工资增长之间的差距不断扩大。"},
+          {"en": "Productivity has more than doubled; wages have lagged far behind.", "zh": "生产率增长了一倍多，工资却远远落在后面。"}
+        ]},
+        {"sentences": [
+          {"en": "A focus on wage growth would provide an antidote (矫正方法) to the attractive simplicity of the belief in the magical power of tax cuts.", "zh": "关注工资增长，可以为那种认为减税具有神奇力量、简单得诱人的信念提供一剂解药。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Journal editors decide what gets published and what doesn’t, affecting the careers of other academics and influencing the direction that a field takes.", "zh": "期刊编辑决定哪些论文能发表、哪些不能，这会影响其他学者的职业生涯，也会影响一个学科的发展方向。"},
+          {"en": "You’d hope, then, that journals would do everything they can to establish a diverse editorial board, reflecting a variety of voices, experiences, and identities.", "zh": "那么，你自然会希望期刊尽其所能建立一个多元化的编辑委员会，能反映不同的声音、经历和身份。"},
+          {"en": "Unfortunately a new study in Nature Neuroscience makes for disheartening reading.", "zh": "遗憾的是，《自然·神经科学》上的一项新研究读来令人沮丧。"},
+          {"en": "The team finds that the majority of editors in top psychology and neuroscience journals are male and based in the United States: a situation that may be amplifying existing gender inequalities in the field and influencing the kind of research that gets published.", "zh": "该团队发现，顶尖心理学和神经科学期刊的大多数编辑都是男性，而且都在美国：这种情况可能会加剧该领域已有的性别不平等，并影响哪类研究能够发表。"}
+        ]},
+        {"sentences": [
+          {"en": "Men were found to account for 60% of the editors of psychology journals.", "zh": "研究发现，心理学期刊的编辑中男性占 60%。"},
+          {"en": "There were significantly more male than female editors at each level of seniority, and men made up the majority of editors in over three quarters of the journals.", "zh": "在各个资历层级上，男性编辑都明显多于女性编辑，而且在超过四分之三的期刊中，男性构成了编辑的大多数。"},
+          {"en": "Crucially, the proportion of female editors was significantly lower than the overall proportion of women psychology researchers.", "zh": "关键在于，女性编辑的比例明显低于女性心理学研究人员的总体比例。"}
+        ]},
+        {"sentences": [
+          {"en": "The differences were even starker in the neuroscience journals: 70% of editors were male, and men held the majority of editorial positions in 88% of journals.", "zh": "神经科学期刊中的差异更为鲜明：70% 的编辑是男性，在 88% 的期刊中男性占据了大多数编辑职位。"},
+          {"en": "In this case, the proportion of female editors was not significantly lower than the proportion of female researchers working in neuroscience — a finding that reveals enduring gender disparities in the field more broadly.", "zh": "在这种情况下，女性编辑的比例并不明显低于从事神经科学研究的女性研究人员的比例——这一发现更广泛地揭示了该领域长期存在的性别差异。"}
+        ]},
+        {"sentences": [
+          {"en": "Based on their results, the team concludes that “the ideas, values and decision-making biases of men are overrepresented in the editorial positions of the most recognized academic journals in psychology and neuroscience.”", "zh": "基于研究结果，该团队得出结论：“在心理学和神经科学领域最受认可的学术期刊的编辑职位上，男性的观念、价值观和决策偏见占比过高。”"}
+        ]},
+        {"sentences": [
+          {"en": "Gender inequality in science is often attributed to the fact that senior academics are more likely to be male, because historically science was male-dominated: it’s argued that as time goes on and more women rise to senior roles, the field will become more equal.", "zh": "科学领域的性别不平等常被归因于资深学者更可能是男性这一事实，因为从历史上看科学一直是男性主导的：有人认为，随着时间推移，越来越多女性晋升到资深职位，该领域会变得更加平等。"},
+          {"en": "Yet this study showed that even the junior roles in psychology journals tended to be held disproportionately by men, despite the fact that there are actually more female than male junior psychology faculty.", "zh": "然而这项研究表明，即便是心理学期刊中的初级职位，也往往由男性不成比例地占据，尽管实际上心理学初级教职中女性多于男性。"}
+        ]},
+        {"sentences": [
+          {"en": "This implies that a lack of female academics is not the problem.", "zh": "这意味着女性学者数量不足并不是问题所在。"},
+          {"en": "Instead, there are structural reasons that women are disadvantaged in science.", "zh": "相反，是存在一些结构性原因，使女性在科学领域处于不利地位。"},
+          {"en": "Women receive lower salaries and face greater childcare demands, for instance, which can result in fewer publications and grants — the kinds of things that journals look for when deciding who to appoint.", "zh": "例如，女性薪酬更低，面临的育儿需求更大，这可能导致论文和科研资助更少——而期刊在决定任命谁时会看重这些方面。"},
+          {"en": "Rather than simply blaming the inequality of editorial boards on tradition, we should be actively breaking down these existing barriers.", "zh": "我们不应只是把编辑委员会的不平等归咎于传统，而应积极打破这些现有的障碍。"}
+        ]},
+        {"sentences": [
+          {"en": "A lack of diversity among journal editors also likely contributes to psychology’s WEIRD problem.", "zh": "期刊编辑缺乏多样性，也很可能助长了心理学的 WEIRD 问题。"},
+          {"en": "If journal editors are largely men from the United States, then they will probably place higher value on papers that are relevant to Western, male populations, whether consciously or not.", "zh": "如果期刊编辑大多是来自美国的男性，那么他们可能无论是否有意识，都会更看重与西方男性人群相关的论文。"}
+        ]}
+      ]
+    }
+  ]
+}

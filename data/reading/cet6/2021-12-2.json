@@ -1,0 +1,185 @@
+{
+  "id": "cet6-2021-12-2",
+  "title": "2021年12月 六级真题 第2套",
+  "category": "CET-6",
+  "date": "2021-12",
+  "source": "2021年12月六级真题(第2套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Do music lessons really make children smarter?",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "A recent analysis found that most research mischaracterizes the relationship between music and skills enhancement.", "zh": "最近一项分析发现，大多数研究都错误描述了音乐与技能提升之间的关系。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "In 2004, a paper appeared in the journal Psychological Science, titled \"Music Lessons Enhance IQ.\"", "zh": "2004 年，《心理科学》杂志上发表了一篇论文，题为《音乐课能提高智商》。"},
+          {"en": "The author, composer and psychologist Glenn Schellenberg had conducted an experiment with 144 children randomly assigned to four groups: one learned the keyboard for a year, one took singing lessons, one joined an acting class, and a control group had no extracurricular training.", "zh": "该文作者、作曲家兼心理学家格伦·舍伦贝格做了一项实验：144 名儿童被随机分到四个组，一组学一年键盘，一组上声乐课，一组参加表演班，还有一个对照组不参加任何课外培训。"},
+          {"en": "The IQ of the children in the two musical groups rose by an average of seven points in the course of a year; those in the other two groups gained an average of 4.3 points.", "zh": "两个音乐组的儿童智商在一年内平均提高了 7 分；另外两组的儿童平均提高了 4.3 分。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "Schellenberg had long been skeptical of the science supporting claims that music education enhances children's abstract reasoning, math, or language skills.", "zh": "长期以来，舍伦贝格一直对支持“音乐教育能增强儿童抽象推理、数学或语言能力”这类说法的科学依据持怀疑态度。"},
+          {"en": "If children who play the piano are smarter, he says, it doesn't necessarily mean they are smarter because they play the piano.", "zh": "他说，弹钢琴的孩子如果更聪明，并不一定意味着他们是因为弹钢琴才更聪明。"},
+          {"en": "It could be that the youngsters who play the piano also happen to be more ambitious or better at focusing on a task.", "zh": "也可能这些弹钢琴的孩子恰好更有抱负，或者更善于专注于某项任务。"},
+          {"en": "Correlation, after all, does not prove causation.", "zh": "毕竟，相关性并不能证明因果关系。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "The 2004 paper was specifically designed to address those concerns.", "zh": "2004 年的那篇论文正是为回应这些疑虑而专门设计的。"},
+          {"en": "And as a passionate musician, Schellenberg was delighted when he turned up credible evidence that music has transfer effects on general intelligence.", "zh": "作为一名热爱音乐的音乐人，舍伦贝格在找到音乐对一般智力具有迁移效应的可靠证据时十分高兴。"},
+          {"en": "But nearly a decade later, in 2013, the Education Endowment Foundation funded a bigger study with more than 900 students.", "zh": "但近十年之后，也就是 2013 年，教育捐赠基金会资助了一项规模更大的研究，涉及 900 多名学生。"},
+          {"en": "That study failed to confirm Schellenberg's findings, producing no evidence that music lessons improved math and literacy skills.", "zh": "那项研究未能证实舍伦贝格的发现，没有提供任何证据表明音乐课能提高数学和读写能力。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Schellenberg took that news in stride while continuing to cast a skeptical eye on the research in his field.", "zh": "舍伦贝格对这一消息处之泰然，同时继续以怀疑的眼光看待他这个领域的研究。"},
+          {"en": "Recently, he decided to formally investigate just how often his fellow researchers in psychology and neuroscience make what he believes are erroneous-or at least premature-causal connections between music and intelligence.", "zh": "最近，他决定正式考察一下，心理学和神经科学领域的研究同行们究竟有多经常在音乐与智力之间建立他所认为的错误的——至少是过早的——因果联系。"},
+          {"en": "His results, published in May, suggest that many of his peers do just that.", "zh": "他 5 月发表的研究结果表明，他的许多同行正是这么做的。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "For his recent study, Schellenberg asked two research assistants to look for correlational studies on the effects of music education.", "zh": "为了这项最新研究，舍伦贝格让两名研究助理去查找有关音乐教育效果的相关性研究。"},
+          {"en": "They found a total of 114 papers published since 2000.", "zh": "他们共找到 2000 年以来发表的 114 篇论文。"},
+          {"en": "To assess whether the authors claimed any causation, researchers then looked for telltale verbs in each paper's title and abstract, verbs like \"enhance,\" \"promote,\" \"facilitate,\" and \"strengthen.\"", "zh": "为了判断作者是否宣称了因果关系，研究人员随后在每篇论文的标题和摘要中寻找能说明问题的动词，诸如“增强”“促进”“有助于”和“加强”之类的动词。"},
+          {"en": "The papers were categorized as neuroscience if the study employed a brain imaging method like magnetic resonance, or if the study appeared in a journal that had \"brain,\" \"neuroscience,\" or a related term in its title.", "zh": "如果研究采用了磁共振之类的脑成像方法，或者论文发表于标题中含有“大脑”“神经科学”或相关术语的期刊，就被归为神经科学类。"},
+          {"en": "Otherwise the papers were categorized as psychology.", "zh": "否则，这些论文就被归为心理学类。"},
+          {"en": "Schellenberg didn't tell his assistants what exactly he was trying to prove.", "zh": "舍伦贝格没有告诉助手他到底想要证明什么。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "After computing their assessments, Schellenberg concluded that the majority of the articles erroneously claimed that music training had a causal effect.", "zh": "在汇总他们的评估结果后，舍伦贝格得出结论：大多数文章都错误地宣称音乐训练具有因果效应。"},
+          {"en": "The overselling, he also found, was more prevalent among neuroscience studies, three quarters of which mischaracterized a mere association between music training and skills enhancement as a cause-and-effect relationship.", "zh": "他还发现，这种夸大在神经科学研究中更为普遍，其中四分之三的研究把音乐训练与技能提升之间仅仅是相关的关系，错误地说成了因果关系。"},
+          {"en": "This may come as a surprise to some.", "zh": "这可能会让一些人感到意外。"},
+          {"en": "Psychologists have been battling charges that they don't do \"real\" science for some time-in large part because many findings from classic experiments have proved unreproducible.", "zh": "一段时间以来，心理学家一直在反驳外界对他们不做“真正”科学的指责——这在很大程度上是因为经典实验的许多结果被证明无法重复。"},
+          {"en": "Neuroscientists, on the other hand, armed with brain scans and EEGs, have not been subject to the same degree of critique.", "zh": "另一方面，神经科学家有脑部扫描和脑电图作后盾，没有受到同等程度的批评。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "To argue for a cause-and-effect relationship, scientists must attempt to explain why and how a connection could occur.", "zh": "要论证一种因果关系，科学家必须设法解释这种联系为什么会发生、是如何发生的。"},
+          {"en": "When it comes to transfer effects of music, scientists frequently point to brain plasticity-the fact that the brain changes according to how we use it.", "zh": "说到音乐的迁移效应，科学家常常提到大脑可塑性——即大脑会随着我们如何使用它而发生改变。"},
+          {"en": "When a child learns to play the violin, for example, several studies have shown that the brain region responsible for the fine motor skills of the left hand's fingers is likely to grow.", "zh": "例如，当孩子学拉小提琴时，多项研究表明，负责左手手指精细动作技能的脑区可能会增大。"},
+          {"en": "And many experiments have shown that musical training improves certain hearing capabilities, like filtering voices from background noise or distinguishing the difference between the consonants 'b' and 'g'.", "zh": "许多实验也表明，音乐训练能改善某些听觉能力，比如从背景噪音中分辨出人声，或者区分辅音 b 和 g 的差别。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "But Schellenberg remains highly critical of how the concept of plasticity has been applied in his field.", "zh": "但舍伦贝格对可塑性这一概念在他所在领域的应用方式仍持强烈批评态度。"},
+          {"en": "\"Plasticity has become an industry of its own,\" he wrote in his May paper.", "zh": "他在 5 月的论文中写道：“可塑性已经自成一个产业。”"},
+          {"en": "Practice does change the brain, he allows, but what is questionable is the assertion that these changes affect other brain regions, such as those responsible for spatial reasoning or math problems.", "zh": "他承认，练习确实会改变大脑，但值得质疑的是这样一种断言：这些改变会影响大脑的其他区域，比如负责空间推理或数学题的区域。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "Neuropsychologist Lutz Jancke agrees.", "zh": "神经心理学家卢茨·扬克对此表示同意。"},
+          {"en": "\"Most of these studies don't allow for causal inferences,\" he said.", "zh": "他说：“这些研究大多无法得出因果推论。”"},
+          {"en": "For over two decades, Jancke has researched the effects of music lessons, and like Schellenberg, he believes that the only way to truly understand their effects is to run longitudinal studies.", "zh": "二十多年来，扬克一直在研究音乐课的效果，和舍伦贝格一样，他认为真正了解这些效果的唯一途径是进行纵向研究。"},
+          {"en": "In such studies, researchers would need to follow groups of children with and without music lessons over a long period of time-even if the assignments are not completely random.", "zh": "在这类研究中，研究人员需要长期跟踪上音乐课和不上音乐课的儿童群体——即使分组并非完全随机。"},
+          {"en": "Then they could compare outcomes for each group.", "zh": "然后他们可以比较各组的结果。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "Some researchers are starting to do just that.", "zh": "一些研究人员正开始这样做。"},
+          {"en": "The neuroscientist Peter Schneider from Heidelberg University in Germany, for example, has been following a group of children for ten years now.", "zh": "例如，德国海德堡大学的神经科学家彼得·施奈德追踪一组儿童已有十年之久。"},
+          {"en": "Some of them were handed musical instruments and given lessons through a school-based program in the Ruhr region of Germany called Jedem Kind ein Instrument, or \"an instrument for every child,\" which was carried out with government funding.", "zh": "其中一些孩子通过德国鲁尔区一个名为 Jedem Kind ein Instrument（意为“每个孩子一件乐器”）的学校项目领到了乐器并接受了课程，该项目由政府出资实施。"},
+          {"en": "Among these children, Schneider has found that those who were enthusiastic about music and who practiced voluntarily showed improvements in hearing ability, as well as in more general competencies, such as the ability to concentrate.", "zh": "施奈德发现，在这些孩子中，那些热爱音乐并自愿练习的孩子在听觉能力以及更一般的能力（如专注力）上都有所提高。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "To establish whether effects such as improved concentration are caused by music participation itself, and not by investing time in an extracurricular activity of any kind, Assal Habibi, a psychology professor at the University of Southern California, is conducting a five-year longitudinal study with children from low-income communities in Los Angeles.", "zh": "为了确定专注力提升之类的效果究竟是由参与音乐活动本身造成的，而不是由投入时间参加任何课外活动造成的，南加州大学心理学教授阿萨尔·哈比比正在对洛杉矶低收入社区的儿童开展一项为期五年的纵向研究。"},
+          {"en": "The youngsters fall into three groups: those who take after-school music, those who do after-school sports, and those with no structured after-school program at all.", "zh": "这些孩子分为三组：参加课后音乐活动的，参加课后体育活动的，以及没有任何有组织的课后项目的。"},
+          {"en": "After two years, Habibi and her colleagues reported seeing structural changes in the brains of the musically trained children, both locally and in the pathways connecting different parts of the brain.", "zh": "两年后，哈比比和她的同事报告说，他们在接受音乐训练的儿童大脑中观察到了结构性变化，既体现在局部区域，也体现在连接大脑不同部位的通路上。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "That may seem compelling, but Habibi's children were not selected randomly.", "zh": "这看起来似乎很有说服力，但哈比比研究中的孩子并不是随机选取的。"},
+          {"en": "Did the children who were drawn to music perhaps have something in them from the start that made them different but eluded the brain scanners?", "zh": "那些被音乐吸引的孩子，会不会从一开始身上就有某种使他们与众不同的特质，只是脑部扫描仪没能发现呢？"},
+          {"en": "\"As somebody who started taking piano lessons at the age of five and got up every morning at seven to practice, that experience changed me and made me part of who I am today,\" Schellenberg said.", "zh": "舍伦贝格说：“作为一个五岁开始上钢琴课、每天早上七点起床练琴的人，那段经历改变了我，也构成了今日之我的一部分。”"},
+          {"en": "\"The question is whether those kinds of experiences do so systematically across individuals and create exactly the same changes.", "zh": "“问题在于，这类经历是否会在不同个体身上系统性地产生这种作用，并造成完全相同的改变。"},
+          {"en": "And I think that is that huge leap of faith.\"", "zh": "而我认为，那是信念上的一大飞跃。”"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "Did he have a hidden talent that others didn't have?", "zh": "他是不是有别人没有的隐藏天赋？"},
+          {"en": "Or more endurance than his peers?", "zh": "或者比同龄人更有耐力？"},
+          {"en": "Music researchers tend, like Schellenberg, to be musicians themselves, and as he noted in his recent paper, \"the idea of positive cognitive and neural side effects from music training (and other pleasurable activities) is inherently appealing.\"", "zh": "音乐研究者往往和舍伦贝格一样本身就是音乐人，正如他在最新论文中所指出的：“音乐训练（以及其他令人愉悦的活动）会带来积极的认知和神经方面的附带效应，这个想法本身就很有吸引力。”"},
+          {"en": "He also admits that if he had children of his own, he would encourage them to take music lessons and go to university.", "zh": "他还承认，如果他自己有孩子，他会鼓励他们上音乐课、上大学。"},
+          {"en": "\"I would think that it makes them better people, more critical, just wiser in general,\" he said.", "zh": "他说：“我会认为这能让他们成为更好的人，更具批判性，总体上更明智。”"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "But those convictions should be checked at the entrance to the lab, he added.", "zh": "他补充说，但这些信念应该在实验室门口就被放下。"},
+          {"en": "Otherwise, the work becomes religion or faith.", "zh": "否则，研究工作就变成了宗教或信仰。"},
+          {"en": "\"You have to let go of your faith if you want to be a scientist.\"", "zh": "“如果你想当科学家，就必须放下自己的信仰。”"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "The trend toward rationality and enlightenment was endangered long before the advent of the World Wide Web.", "zh": "早在万维网出现之前很久，走向理性与启蒙的趋势就已岌岌可危。"},
+          {"en": "As Neil Postman noted in his 1985 book Amusing Ourselves to Death, the rise of television introduced not just a new medium but a new discourse: a gradual shift from a typographic culture to a photographic one, which in turn meant a shift from rationality to emotions, exposition to entertainment.", "zh": "正如尼尔·波兹曼在其 1985 年出版的《娱乐至死》一书中所指出的，电视的兴起不仅带来了一种新媒介，还带来了一种新话语：从印刷文化逐渐转向影像文化，而这又意味着从理性转向情感、从论述转向娱乐。"},
+          {"en": "In an image-centered and pleasure-driven world, Postman noted, there is no place for rational thinking, because you simply cannot think with images.", "zh": "波兹曼指出，在一个以图像为中心、以享乐为驱动的世界里，理性思维没有立足之地，因为你根本无法用图像来思考。"},
+          {"en": "It is text that enables us to \"uncover lies, confusions and overgeneralizations, and to detect abuses of logic and common sense.", "zh": "正是文字使我们能够“揭示谎言、混淆和过度概括，并识别出对逻辑和常识的滥用。"},
+          {"en": "It also means to weigh ideas, to compare and contrast assertions, to connect one generalization to another.\"", "zh": "它还意味着权衡各种观点，比较和对照各种论断，把一个概括与另一个概括联系起来。”"}
+        ]},
+        {"sentences": [
+          {"en": "The dominance of television was not confined to our living rooms.", "zh": "电视的主导地位并不局限于我们的客厅。"},
+          {"en": "It overturned all of those habits of mind, fundamentally changing our experience of the world, affecting the conduct of politics, religion, business, and culture.", "zh": "它颠覆了所有这些思维习惯，从根本上改变了我们对世界的体验，影响着政治、宗教、商业和文化活动的运作方式。"},
+          {"en": "It reduced many aspects of modern life to entertainment, sensationalism, and commerce.", "zh": "它把现代生活的许多方面都简化为娱乐、煽情主义和商业。"},
+          {"en": "\"Americans don't talk to each other, we entertain each other,\" Postman wrote.", "zh": "波兹曼写道：“美国人不彼此交谈，我们彼此娱乐。”"},
+          {"en": "\"They don't exchange ideas, they exchange images.", "zh": "“他们不交流思想，他们交换图像。"},
+          {"en": "They do not argue with propositions, they argue with good looks, celebrities and commercials.\"", "zh": "他们不是用观点来辩论，而是用美貌、名人和广告来辩论。”"}
+        ]},
+        {"sentences": [
+          {"en": "At first, the web seemed to push against this trend.", "zh": "起初，网络似乎在抗拒这一趋势。"},
+          {"en": "When it emerged towards the end of the 1980s as a purely text-based medium, it was seen as a tool to pursue knowledge, not pleasure.", "zh": "当它在 20 世纪 80 年代末作为一种纯文本媒介出现时，它被视为追求知识而非追求享乐的工具。"},
+          {"en": "Reason and thought were most valued in this garden - all derived from the project of the Enlightenment.", "zh": "在这座园地里，理性和思考最受重视——而这一切都源自启蒙运动的事业。"},
+          {"en": "Universities around the world were among the first to connect to this new medium, which hosted discussion groups, informative personal or group blogs, electronic magazines, and academic mailing lists and forums.", "zh": "世界各地的大学是最早接入这一新媒介的群体之一，这个媒介承载着讨论组、内容丰富的个人或团体博客、电子杂志，以及学术邮件列表和论坛。"},
+          {"en": "It was an intellectual project, not about commerce or control, created in a scientific research center in Switzerland.", "zh": "这是一个知识项目，与商业或控制无关，由瑞士的一个科学研究中心创建。"},
+          {"en": "And for more than a decade, the web created an alternative space that threatened television's grip on society.", "zh": "而且在十多年里，网络创造出一个另类空间，威胁到了电视对社会的掌控。"}
+        ]},
+        {"sentences": [
+          {"en": "Social networks, though, have since colonized the web for television's values.", "zh": "然而，此后社交网络却为着电视的价值观而占领了网络。"},
+          {"en": "From Facebook to Instagram, the medium refocuses our attention on videos and images, rewarding emotional appeals - 'like' buttons - over rational ones.", "zh": "从 Facebook 到 Instagram，这种媒介把我们的注意力重新聚焦到视频和图像上，奖励情感诉求——“点赞”按钮——而非理性诉求。"},
+          {"en": "Instead of a quest for knowledge, it engages us in an endless zest for instant approval from an audience, for which we are constantly but unconsciously performing.", "zh": "它不再是对知识的追求，而是让我们沉浸于对观众即时认可的无穷热情之中，为此我们不停地、却又不自觉地表演着。"},
+          {"en": "(It's telling that, while Google began life as a PhD thesis, Facebook started as a tool to judge classmates' appearances.)", "zh": "（很能说明问题的是，Google 最初源于一篇博士论文，而 Facebook 最初只是一个评判同学外貌的工具。）"},
+          {"en": "It reduces our curiosity by showing us exactly what we already want and think, based on our profiles and preferences.", "zh": "它根据我们的个人资料和偏好，恰好向我们展示我们本来就想看、本来就认同的东西，从而削弱了我们的好奇心。"},
+          {"en": "The Enlightenment's motto of 'Dare to know' has become 'Dare not to care to know.'", "zh": "启蒙运动“敢于求知”的箴言已经变成了“不敢在乎求知”。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "According to a recent study, a small but growing proportion of the workforce is affected to some degree by a sense of entitlement.", "zh": "根据最近的一项研究，劳动力中有一小部分人受到某种程度的特权感影响，这部分人的比例虽小但不断增长。"},
+          {"en": "Work is less about what they can contribute but more about what they can take.", "zh": "工作对他们来说，与其说是能贡献什么，不如说是能索取什么。"},
+          {"en": "It can lead to workplace dysfunction and diminish their own job satisfaction.", "zh": "这可能导致工作场所运转失灵，也会降低他们自身的工作满意度。"},
+          {"en": "I'm not referring to employees who are legitimately dissatisfied with their employment conditions due to, say, being denied fair pay or flexible work practices.", "zh": "我指的不是那些因正当理由对自身就业条件不满的员工，比如因为拿不到公平的报酬或享受不到弹性工作安排。"},
+          {"en": "I'm talking about those who consistently believe they deserve special treatment and generous rewards.", "zh": "我说的是那些始终认为自己理应得到特殊待遇和丰厚回报的人。"},
+          {"en": "It's an expectation that exists irrespective of their abilities or levels of performance.", "zh": "这种期待与他们的能力高低或业绩好坏无关，始终存在。"}
+        ]},
+        {"sentences": [
+          {"en": "As a result of that discrepancy between the privileges they feel they're owed and their inflated sense of self-worth, they don't work as hard for their employer.", "zh": "由于他们自认为应得的特权与膨胀的自我价值感之间存在落差，他们不会那么卖力地为雇主工作。"},
+          {"en": "They prefer instead to slack off.", "zh": "他们反倒更愿意偷懒。"},
+          {"en": "It's a tendency which many scholars believe begins in childhood due to parents who overindulge their kids.", "zh": "许多学者认为，这种倾向始于童年，原因是父母过分溺爱孩子。"},
+          {"en": "This thereby leads them to expect the same kind of spoilt treatment throughout their adult lives.", "zh": "这就使他们在整个成年生活中都期望得到同样被娇惯的待遇。"},
+          {"en": "And yet despite how these employees feel, it's obviously important for their manager to nonetheless find out how to keep them motivated.", "zh": "然而，尽管这些员工有这种想法，他们的管理者显然仍必须设法弄清如何让他们保持积极性。"},
+          {"en": "And, by virtue of that heightened motivation, to perform well.", "zh": "并且借助这种被激发起来的积极性，让他们表现出色。"}
+        ]},
+        {"sentences": [
+          {"en": "The research team from several American universities surveyed more than 240 individuals.", "zh": "来自美国几所大学的研究团队调查了 240 多人。"},
+          {"en": "They sampled managers as well as team members.", "zh": "他们抽取的样本既有管理者，也有团队成员。"},
+          {"en": "Employee entitlement was measured by statements such as \"I honestly feel I'm just more deserving than others.\"", "zh": "员工的特权感是通过诸如“我真心觉得自己就是比别人更应得”这样的陈述来衡量的。"},
+          {"en": "The respondents had to rate the extent of their agreement.", "zh": "受访者必须对自己的认同程度进行评分。"},
+          {"en": "Employee engagement, meanwhile, was assessed with statements like \"I really throw myself into my work.\"", "zh": "与此同时，员工的敬业度则用“我确实全身心投入工作”这类陈述来评估。"},
+          {"en": "The findings revealed ethical leadership is precisely what alleviates the negative effects of employee entitlement.", "zh": "研究结果显示，伦理型领导恰恰能减轻员工特权感的负面影响。"},
+          {"en": "That's because rather than indulging employees or neglecting them, ethical leaders communicate very direct and clear expectations.", "zh": "这是因为伦理型领导者不会纵容或忽视员工，而是传达非常直接、明确的期望。"},
+          {"en": "They also hold employees accountable for their behaviors and are genuinely committed to doing the right thing.", "zh": "他们还会让员工为自己的行为负责，并真心致力于做正确的事。"},
+          {"en": "Additionally, these leaders are consistent in their standards.", "zh": "此外，这些领导者的标准始终如一。"},
+          {"en": "They're also less likely to deviate in how they treat employees.", "zh": "他们在对待员工的方式上也不太可能出现偏差。"}
+        ]},
+        {"sentences": [
+          {"en": "This means, when confronted by an entitled team member, an ethical leader is significantly disinclined to accommodate their demands.", "zh": "这意味着，面对一个有特权感的团队成员时，伦理型领导者很不愿意迁就他们的要求。"},
+          {"en": "He or she will instead point out, constructively and tactfully, exactly how their inflated sense of deservingness is somewhat distorted.", "zh": "他或她会转而以建设性且委婉的方式，明确指出他们那种膨胀的应得感在哪些方面有所扭曲。"},
+          {"en": "They'd then go further to explain the specific, and objective, criteria the employee must meet to receive their desired rewards.", "zh": "然后他们会进一步说明员工必须达到哪些具体而客观的标准，才能获得自己想要的回报。"},
+          {"en": "This shift away from unrealistic expectations is successful because entitled employees feel more confident that ethical leaders will deliver on their promises.", "zh": "这种让人摆脱不切实际期望的转变之所以有效，是因为有特权感的员工更有信心，认为伦理型领导者会兑现承诺。"},
+          {"en": "This occurs because they're perceived to be fair and trustworthy.", "zh": "之所以如此，是因为人们认为他们公平、可信。"}
+        ]},
+        {"sentences": [
+          {"en": "The researchers, however, exercise caution by warning no one single response is the perfect remedy.", "zh": "不过，研究人员保持谨慎，提醒说没有任何一种单一的应对措施是完美的解决办法。"},
+          {"en": "But there's no denying ethical leadership is at least a critical step in the right direction.", "zh": "但不可否认，伦理型领导至少是朝着正确方向迈出的关键一步。"}
+        ]}
+      ]
+    }
+  ]
+}

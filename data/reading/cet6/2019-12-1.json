@@ -1,0 +1,170 @@
+{
+  "id": "cet6-2019-12-1",
+  "title": "2019年12月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2019-12",
+  "source": "2019年12月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · Increased Screen Time and Wellbeing Decline in Youth",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Have young people never had it so good?", "zh": "年轻人从未过得这么好过吗？"},
+          {"en": "Or do they face more challenges than any previous generation?", "zh": "还是说，他们面临的挑战比以往任何一代人都要多？"},
+          {"en": "Our current era in the West is one of high wealth.", "zh": "我们当前所处的西方时代是一个高度富裕的时代。"},
+          {"en": "This means minors enjoy material benefits and legal protections that would have been the envy of those living in the past.", "zh": "这意味着，如今的未成年人所享有的物质福利和法律保护，会让过去的人羡慕不已。"},
+          {"en": "But there is an increasing suspicion that all is not well for our youth.", "zh": "但越来越多的人怀疑，我们的年轻人并非一切都好。"},
+          {"en": "And one of the most popular explanations, among some experts and the popular media, is that excessive \"screen time\" is to blame.", "zh": "而在一些专家和大众媒体中，最流行的解释之一就是，过多的“屏幕时间”是罪魁祸首。"},
+          {"en": "(This refers to all the attention young people devote to their phones, tablets and laptops.)", "zh": "（这里指的是年轻人花在手机、平板电脑和笔记本电脑上的全部注意力。）"},
+          {"en": "However, this is a contentious theory and such claims have been treated skeptically by some scholars based on their reading of the relevant data.", "zh": "然而，这一理论存在争议，一些学者在解读相关数据后，对这类说法持怀疑态度。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "Now a new study has provided another contribution to the debate, uncovering strong evidence that adolescent wellbeing in the United States really is experiencing a decline and arguing that the most likely cause is the electronic riches we have given them.", "zh": "如今，一项新研究为这场争论增添了新的依据：它发现有力证据表明，美国青少年的幸福感确实正在下降，并认为最可能的原因是我们给予他们的丰富电子资源。"},
+          {"en": "The background to this is that from the 1960s into the early 2000s, measures of average wellbeing went up in the US.", "zh": "这件事的背景是，从 20 世纪 60 年代到 21 世纪初，美国人的平均幸福感指标一直在上升。"},
+          {"en": "This was especially true for younger people.", "zh": "年轻人身上尤其如此。"},
+          {"en": "It reflected the fact that these decades saw a climb in general standards of living and avoidance of mass societal traumas like full-scale war or economic deprivation.", "zh": "这反映出一个事实：这几十年间，整体生活水平不断提高，同时也避免了全面战争或经济匮乏之类的大规模社会创伤。"},
+          {"en": "However, the \"screen time\" hypothesis, advanced by researchers such as Jean Twenge, is that electronic devices and excessive time spent online may have reversed these trends in recent years, causing problems for young people's psychological health.", "zh": "然而，简·特温吉等研究人员提出的“屏幕时间”假说认为，电子设备和过多的上网时间可能已经在近年来逆转了这些趋势，给年轻人的心理健康带来了问题。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "To investigate, Twenge and her colleagues dived into the \"Monitoring the Future\" dataset based on annual surveys of American school students from grades 8, 10, and 12 that started in 1991.", "zh": "为了进行调查，特温吉和同事深入挖掘了“监测未来”数据集，该数据集基于 1991 年起对 8、10、12 年级美国学生开展的年度调查。"},
+          {"en": "In total, 1.1 million young people answered various questions related to their wellbeing.", "zh": "总共有 110 万年轻人回答了与其幸福感相关的各种问题。"},
+          {"en": "Twenge's team's analysis of the answers confirmed the earlier, well-established wellbeing climb, with scores rising across the 1990s, and into the later 2000s.", "zh": "Twenge 团队对这些答案的分析证实了此前已充分确认的幸福感上升趋势：各项得分在 20 世纪 90 年代持续上升，并延续到 2000 年代后期。"},
+          {"en": "This was found across measures like self-esteem, life satisfaction, happiness and satisfaction with individual domains like job, neighborhood, or friends.", "zh": "这一点在自尊、生活满意度、幸福感，以及对工作、邻里或朋友等各个具体领域的满意度等各项指标上都得到了体现。"},
+          {"en": "But around 2012 these measures started to decline.", "zh": "但大约在 2012 年，这些指标开始下降。"},
+          {"en": "This continued through 2016, the most recent year for which data is available.", "zh": "这一趋势一直持续到 2016 年，这是目前可获取数据的最近年份。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "Twenge and her colleagues wanted to understand why this change in average wellbeing occurred.", "zh": "特温吉和同事想弄明白，为什么平均幸福感会发生这样的变化。"},
+          {"en": "However, it is very hard to demonstrate causes using non-experimental data such as this.", "zh": "然而，仅凭这类非实验数据很难证明因果关系。"},
+          {"en": "In fact, when Twenge previously used this data to suggest a screen time effect, some commentators were quick to raise this problem.", "zh": "事实上，当特温吉此前用这些数据提出屏幕时间的影响时，一些评论者很快就指出了这个问题。"},
+          {"en": "They argued that her causal-sounding claims rested on correlational data, and that she had not adequately accounted for other potential causal factors.", "zh": "他们认为，她那些听起来像因果关系的论断建立在相关性数据之上，而且她并未充分考虑到其他可能的因果因素。"},
+          {"en": "This time around, Twenge and her team make a point of saying that they are not trying to establish causes as such, but that they are assessing the plausibility of potential causes.", "zh": "这一次，特温吉和团队特意说明，他们并不试图确立因果关系本身，而是在评估各种潜在原因是否合理。"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "First, they explain that if a given variable is playing a role in affecting wellbeing, then we should expect any change in that variable to correlate with the observed changes in wellbeing.", "zh": "首先，他们解释说，如果某个变量对幸福感有影响，那么该变量的任何变化都应当与观察到的幸福感变化相关。"},
+          {"en": "If not, it is not plausible that the variable is a causal factor.", "zh": "如果不是这样，那这个变量是因果因素的说法就不合理。"},
+          {"en": "So the researchers looked at time spent in a number of activities that could plausibly be driving the wellbeing decline.", "zh": "因此，研究人员考察了人们花在某些活动上的时间，这些活动有可能导致幸福感下降。"},
+          {"en": "Less sport, and fewer meetings with peers correlated with lower wellbeing, as did less time reading print media (newspapers) and, surprisingly, less time doing homework.", "zh": "运动减少、与同龄人见面减少都与较低的幸福感相关，花在阅读纸质媒体（报纸）上的时间减少也是如此；而令人意外的是，做作业时间减少同样与较低幸福感相关。"},
+          {"en": "(This last finding would appear to contradict another popular hypothesis that it is our burdening of students with assignments that is causing all the problems.)", "zh": "（最后这一发现似乎与另一种流行假说相矛盾，即正是我们给学生布置太多作业才造成了所有这些问题。）"},
+          {"en": "In addition, more TV watching and more electronic communication both correlated with lower wellbeing.", "zh": "此外，看电视更多和电子交流更多都与较低的幸福感相关。"},
+          {"en": "All these effects held true for measures of happiness, life satisfaction and self-esteem, with the effects stronger in the 8th and 10th-graders.", "zh": "所有这些效应在幸福感、生活满意度和自尊等指标上都成立，而且在 8 年级和 10 年级学生中效应更强。"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "Next, Twenge's team dug a little deeper into the data on screen time.", "zh": "接下来，特温吉的团队又进一步深入分析了屏幕时间的数据。"},
+          {"en": "They found that adolescents who spent a very small amount of time on digital devices-a couple of hours a week-had the highest wellbeing.", "zh": "他们发现，花在电子设备上的时间极少的青少年——每周几个小时——幸福感最高。"},
+          {"en": "Their wellbeing was even higher than those who never used such devices.", "zh": "他们的幸福感甚至高于从不使用此类设备的青少年。"},
+          {"en": "However, higher doses of screen time were clearly associated with lower happiness.", "zh": "然而，更多的屏幕时间显然与更低的幸福感相关。"},
+          {"en": "Those spending 10-19 hours per week on their devices were 41 percent more likely to be unhappy than lower-frequency users.", "zh": "每周在电子设备上花 10 到 19 小时的人，不快乐的可能性比使用频率较低的人高 41%。"},
+          {"en": "Those who used such devices 40 hours a week or more (one in ten teenagers) were twice as likely to be unhappy.", "zh": "每周使用此类设备 40 小时或以上的人（每十个青少年中有一个），不快乐的可能性是其他人的两倍。"},
+          {"en": "The data was slightly complicated by the fact that there was a tendency for kids who were social in the real world to also use more online communication, but by bracketing out different cases it became clear that the real-world sociality component correlated with greater wellbeing, whereas greater time on screens or online only correlated with poorer wellbeing.", "zh": "数据稍微复杂一点，因为在现实世界中善于社交的孩子往往在网上交流也更多；但把不同情况区分开后可以清楚看到，现实世界中的社交因素与更高的幸福感相关，而花在屏幕或网络上的时间越多，只与更低的幸福感相关。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "So far, so plausible.", "zh": "到目前为止，这些都说得通。"},
+          {"en": "But the next question is, are the drops in average wellbeing happening at the same time as trends toward increased electronic device usage?", "zh": "但下一个问题是：平均幸福感的下降，是否与电子设备使用增加的趋势同时发生？"},
+          {"en": "It looks like it-after all, 2012 was the tipping point when more than half of Americans began owning smartphones.", "zh": "看起来确实如此——毕竟，2012 年是一个转折点，当时超过半数的美国人开始拥有智能手机。"},
+          {"en": "Twenge and her colleagues also found that across the key years of 2013-16, wellbeing was indeed lowest in years where adolescents spent more time online, on social media, and reading news online, and when more youth in the United States had smartphones.", "zh": "特温吉和同事还发现，在 2013 至 2016 这几个关键年份中，幸福感最低的年份，正是青少年上网、使用社交媒体和在线阅读新闻的时间更多，以及美国拥有智能手机的年轻人更多的年份。"},
+          {"en": "And in a second analysis, they found that where technology went, dips in wellbeing followed.", "zh": "在第二项分析中，他们发现，技术发展到哪里，幸福感的下滑就跟到哪里。"},
+          {"en": "For instance, years with a larger increase in online usage were followed by years with lower wellbeing, rather than the other way around.", "zh": "例如，网络使用量增长较大的年份之后，往往跟着幸福感较低的年份，而不是反过来。"},
+          {"en": "This does not prove causality, but is consistent with it.", "zh": "这并不能证明因果关系，但与因果关系相符。"},
+          {"en": "Meanwhile, TV use did not show this tracking.", "zh": "与此同时，电视使用并未显示出这种同步关系。"},
+          {"en": "TV might make you less happy, but this is not what seems to be driving the recent declines in young people's average happiness.", "zh": "看电视或许会让你不那么快乐，但这似乎并不是近年年轻人平均幸福感下降的驱动因素。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "A similar but reversed pattern was found for the activities associated with greater wellbeing.", "zh": "在与更高幸福感相关的活动上，发现了相似但方向相反的模式。"},
+          {"en": "For example, years when people spent more time with friends were better years for wellbeing (and followed by better years).", "zh": "例如，人们与朋友相处时间较多的年份，幸福感也较高（随后的年份也更好）。"},
+          {"en": "Sadly, the data also showed face-to-face socializing and sports activity had declined over the period covered by the survey.", "zh": "遗憾的是，数据还显示，在调查覆盖的这段时期内，面对面社交和体育活动都有所减少。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "There is another explanation that Twenge and her colleagues wanted to address: the impact of the great recession of 2007-2009, which hit a great number of American families and might be affecting adolescents.", "zh": "特温吉和同事还想回应另一种解释：2007 至 2009 年大衰退的影响，这场衰退冲击了大量美国家庭，可能正在影响青少年。"},
+          {"en": "The dataset they used did not include economic data, so instead the researchers looked at whether the 2013-16 well being decline was tracking economic indicators.", "zh": "他们使用的数据集不包含经济数据，因此研究人员转而考察 2013 至 2016 年的幸福感下降是否与经济指标同步变化。"},
+          {"en": "They found some evidence that some crude measures, like income inequality, correlated with changes in wellbeing, but economic measures with a more direct impact, like family income and unemployment rates (which put families into difficulties), had no relationship with wellbeing.", "zh": "他们发现了一些证据表明，收入不平等等粗略指标与幸福感变化相关，但影响更直接的经济指标，如家庭收入和失业率（这两者会使家庭陷入困境），则与幸福感没有关系。"},
+          {"en": "The researchers also note that the recession hit some years before we see the beginning of the wellbeing drop, and before the steepest wellbeing decline, which occurred in 2013.", "zh": "研究人员还指出，经济衰退发生在我们看到幸福感开始下降之前若干年，也早于幸福感最急剧的下降，后者发生在 2013 年。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "The researchers conclude that electronic communication was the only adolescent activity that increased at the same time psychological wellbeing declined.", "zh": "研究人员得出结论：电子交流是唯一在心理幸福感下降的同时有所增加的青少年活动。"},
+          {"en": "I suspect that some experts in the field will be keen to address alternative explanations, such as unassessed variables playing a role in the wellbeing decline.", "zh": "我猜想，该领域的一些专家会很想探讨其他解释，比如某些未评估的变量在幸福感下降中起了作用。"},
+          {"en": "But the new work does go further than previous research and suggests that screen time should still be considered a potential barrier to young people's flourishing.", "zh": "但这项新研究确实比以往的研究更进一步，并表明屏幕时间仍应被视为年轻人茁壮成长的一个潜在障碍。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "\"The dangerous thing about lying is people don't understand how the act changes us,\" says Dan Ariely, behavioural psychologist at Duke University.", "zh": "杜克大学行为心理学家丹·艾瑞里说：“说谎的危险之处在于，人们并不明白这种行为会如何改变我们。”"},
+          {"en": "Psychologists have documented children lying as early as the age of two.", "zh": "心理学家已经记录到，孩子早在两岁时就会说谎。"},
+          {"en": "Some experts even consider lying a developmental milestone, like crawling and walking, because it requires sophisticated planning, attention and the ability to see a situation from someone else's perspective to manipulate them.", "zh": "一些专家甚至把说谎看作一项发育里程碑，就像爬行和走路一样，因为说谎需要精心的筹划、注意力，以及从他人角度看问题从而操纵对方的能力。"},
+          {"en": "But, for most people, lying gets limited as we develop a sense of morality and the ability to self-regulate.", "zh": "但对大多数人来说，随着我们形成道德感和自我调节能力，说谎会受到限制。"}
+        ]},
+        {"sentences": [
+          {"en": "Harvard cognitive neuroscientist Joshua Greene says, for most of us, lying takes work.", "zh": "哈佛大学认知神经科学家乔舒亚·格林说，对我们大多数人而言，说谎是要费一番功夫的。"},
+          {"en": "In studies, he gave study subjects a chance to deceive for monetary gain while examining their brains in a functional MRI machine, which maps blood flow to active parts of the brain.", "zh": "在研究中，他给受试者提供为获取金钱利益而行骗的机会，同时用功能性磁共振成像仪检查他们的大脑，这种仪器能绘制出血液流向大脑活跃区域的情况。"},
+          {"en": "Some people told the truth instantly and instinctively.", "zh": "有些人立刻出于本能地说了实话。"},
+          {"en": "But others opted to lie, and they showed increased activity in their frontal parietal control network, which is involved in difficult or complex thinking.", "zh": "但另一些人则选择说谎，他们的额顶控制网络活动增强，这一网络负责处理困难或复杂的思考。"},
+          {"en": "This suggests that they were deciding between truth and dishonesty-and ultimately opting for the latter.", "zh": "这表明他们当时正在诚实与不诚实之间做抉择——最终选择了后者。"},
+          {"en": "For a follow-up analysis, he found that people whose neural reward centres were more active when they won money were also more likely to be among the group of liars-suggesting that lying may have to do with the inability to resist temptation.", "zh": "在后续分析中他发现，赢钱时神经奖赏中枢更活跃的人，也更有可能属于说谎者那一组——这表明说谎可能与无法抵制诱惑有关。"}
+        ]},
+        {"sentences": [
+          {"en": "External conditions also matter in terms of when and how often we lie.", "zh": "外部条件也关系到我们何时说谎、说谎的频率有多高。"},
+          {"en": "We are more likely to lie, research shows, when we are able to rationalise it, when we are stressed and fatigued or see others being dishonest.", "zh": "研究表明，当我们能为说谎找到合理理由、当我们压力大且疲惫，或者看到别人不诚实时，我们更有可能说谎。"},
+          {"en": "And we are less likely to lie when we have moral reminders or when we think others are watching.", "zh": "而当有道德提醒，或当我们觉得别人在看着自己时，我们就不太可能说谎。"},
+          {"en": "\"We as a society need to understand that, when we don't punish lying, we increase the probability it will happen again,\" Ariely says.", "zh": "艾瑞里说：“我们整个社会需要明白，当我们不惩罚说谎时，我们就会提高它再次发生的概率。”"}
+        ]},
+        {"sentences": [
+          {"en": "In a 2016 study published in the journal Nature Neuroscience, Ariely and colleagues showed how dishonesty alters people's brains, making it easier to tell lies in the future.", "zh": "在 2016 年发表于《自然神经科学》期刊的一项研究中，艾瑞里及其同事揭示出不诚实会如何改变人的大脑，使人今后更容易说谎。"},
+          {"en": "When people uttered a falsehood, the scientists noticed a burst of activity in their amygdala.", "zh": "当人们说出谎话时，科学家注意到他们的杏仁核突然活跃起来。"},
+          {"en": "The amygdala is a crucial part of the brain that produces fear, anxiety and emotional responses including that sinking, guilty feeling you get when you lie.", "zh": "杏仁核是大脑的关键部分，负责产生恐惧、焦虑等情绪反应，包括你说谎时那种心里一沉、愧疚的感觉。"},
+          {"en": "But when scientists had their subjects play a game-in which they won money by deceiving their partner, they noticed the negative signals from the amygdala began to decrease.", "zh": "但当科学家让受试者玩一个游戏——在游戏中他们通过欺骗搭档来赢钱——他们注意到来自杏仁核的负面信号开始减弱。"},
+          {"en": "Not only that, but when people faced no consequences for dishonesty, their falsehoods tended to get even more sensational.", "zh": "不仅如此，当人们的不诚实行为不会带来任何后果时，他们的谎言往往会变得更加耸人听闻。"},
+          {"en": "This means that if you give people multiple opportunities to lie for their own benefit, they start with little lies which get bigger over time.", "zh": "这意味着，如果你给人们多次为自身利益而说谎的机会，他们会从小谎开始，随着时间推移谎言越来越大。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Here's how the Pacific Northwest is preparing for \"The Big One\".", "zh": "以下是太平洋西北地区为应对“大地震”所做的准备。"},
+          {"en": "It's the mother of all disaster drills for what could be the worst disaster in American history.", "zh": "这场演习堪称所有灾难演习之母，所针对的可能是美国历史上最严重的灾难。"},
+          {"en": "California has spent years preparing for \"The Big One\"—the inevitable earthquake that will undoubtedly unleash all kinds of havoc along the famous San Andreas fault.", "zh": "加州多年来一直在为“大地震”做准备——那场不可避免的地震无疑会在著名的圣安德烈亚斯断层沿线造成各种破坏。"},
+          {"en": "But what if the fault that runs along the Pacific Northwest delivers a gigantic earthquake of its own?", "zh": "但要是横贯太平洋西北地区的那条断层自己也引发一场特大地震呢？"},
+          {"en": "If the people of the Cascadia region have anything to do with it, they won't be caught unawares.", "zh": "如果卡斯卡迪亚地区的民众参与其中，他们就不会措手不及。"}
+        ]},
+        {"sentences": [
+          {"en": "The region is engaged in a multi-day earthquake-and-tsunami drill involving around 20,000 people.", "zh": "该地区正在举行一场为期多天的地震和海啸演习，约 2 万人参与。"},
+          {"en": "The Cascadia Rising drill gives area residents and emergency responders a chance to practice what to do in case of a 9.0-magnitude earthquake and tsunami along one of the nation's dangerous-and underestimated-faults.", "zh": "这场名为“卡斯卡迪亚崛起”的演习让当地居民和应急人员有机会演练：一旦本国危险且被低估的断层之一沿线发生 9.0 级地震和海啸，他们该怎么做。"}
+        ]},
+        {"sentences": [
+          {"en": "The Cascadia Earthquake Zone is big enough to compete with San Andreas (it's been called the most dangerous fault in America), but it's much lesser known than its California cousin.", "zh": "卡斯卡迪亚地震带规模之大足以与圣安德烈亚斯断层相提并论（卡斯卡迪亚地震带被称为美国最危险的断层），但它的知名度远不及加州那个“表亲”。"},
+          {"en": "Nearly 700 miles long, the earthquake zone is located by the North American Plate off the coast of Pacific British Columbia, Washington, Oregon and Northern California.", "zh": "这条地震带长约 700 英里，位于北美板块附近，地处太平洋沿岸的不列颠哥伦比亚省、华盛顿州、俄勒冈州和北加州近海。"}
+        ]},
+        {"sentences": [
+          {"en": "Cascadia is what's known as a \"megathrust \"fault.", "zh": "卡斯卡迪亚是所谓的“巨型逆冲”断层。"},
+          {"en": "Megathrusts are created in earthquake zones-land plate boundaries where two plates converge.", "zh": "巨型逆冲断层形成于地震带——即两个板块汇聚的板块边界处。"},
+          {"en": "In the areas where one plate is beneath another, stress builds up over time.", "zh": "在一个板块位于另一个板块之下的区域，应力会随时间不断积累。"},
+          {"en": "During a megathrust event, all of that stress releases and some of the world's most powerful earthquakes occur.", "zh": "在巨型逆冲事件中，这些应力会全部释放，世界上最强烈的一些地震便随之发生。"},
+          {"en": "Remember the 9.1 earthquake and tsunami in the Indian Ocean off Sumatra in 2004?", "zh": "还记得 2004 年苏门答腊附近印度洋发生的 9.1 级地震和海啸吗？"},
+          {"en": "It was caused by a megathrust event as the India plate moved beneath the Burma micro-plate.", "zh": "那是由印度板块向缅甸微板块之下运动时发生的一次巨型逆冲事件引发的。"}
+        ]},
+        {"sentences": [
+          {"en": "The last time a major earthquake occurred along the Cascadia fault was in 1700, so officials worry that another event could occur any time.", "zh": "卡斯卡迪亚断层沿线上一次发生大地震是在 1700 年，因此官员们担心下一次随时可能发生。"},
+          {"en": "To prevent that event from becoming a catastrophe, first responders will join members of the public in rehearsals that involve communication, evacuation, search and rescue, and other scenarios.", "zh": "为防止这一事件演变成大灾难，一线应急人员将与公众一起参加演练，内容包括通信、疏散、搜救以及其他情景。"}
+        ]},
+        {"sentences": [
+          {"en": "Thousands of casualties are expected if a 9.0 earthquake were to occur.", "zh": "一旦发生 9.0 级地震，预计会有数千人伤亡。"},
+          {"en": "First, the earthquake would shake metropolitan areas including Seattle and Portland.", "zh": "首先，地震会撼动包括西雅图和波特兰在内的大都市区。"},
+          {"en": "This could trigger a tsunami that would create havoc along the coast.", "zh": "这可能引发海啸，在沿海地区造成严重破坏。"},
+          {"en": "Not all casualties can necessarily be prevented-but by coordinating across local, state, and even national borders, officials hope that the worst-case scenario can be averted.", "zh": "并非所有伤亡都一定能避免——但通过跨地方、跨州乃至跨国界的协调，官员们希望能避免最坏的情况发生。"},
+          {"en": "On the exercise's website, officials explain that the report they prepare during this rehearsal will inform disaster management for years to come.", "zh": "官员们在演习网站上解释说，他们在这次演练中编写的报告将为今后多年的灾害管理提供依据。"}
+        ]},
+        {"sentences": [
+          {"en": "For hundreds of thousands of Cascadia residents, \"The Big One\" isn't a question of if, only when.", "zh": "对数十万卡斯卡迪亚居民来说，“大地震”不是会不会发生的问题，而只是何时发生的问题。"},
+          {"en": "And it's never too early to get ready for the inevitable.", "zh": "为这场不可避免的灾难做准备，任何时候都不算早。"}
+        ]}
+      ]
+    }
+  ]
+}

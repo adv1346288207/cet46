@@ -1,0 +1,195 @@
+{
+  "id": "cet6-2019-06-1",
+  "title": "2019年6月 六级真题 第1套",
+  "category": "CET-6",
+  "date": "2019-06",
+  "source": "2019年6月六级真题(第1套)",
+  "passages": [
+    {
+      "id": "B",
+      "title": "Section B · The Best Retailers Combine Bricks and Clicks",
+      "paragraphs": [
+        {"label": "A", "sentences": [
+          {"en": "Retail profits are falling sharply.", "zh": "零售利润正在急剧下滑。"},
+          {"en": "Stores are closing.", "zh": "商店纷纷关门。"},
+          {"en": "Malls are emptying.", "zh": "购物中心日渐空荡。"},
+          {"en": "The depressing stories just keep coming.", "zh": "令人沮丧的消息接连不断。"},
+          {"en": "Reading the earnings announcements of large retail stores like Macy’s, Nordstrom, and Target is about as uplifting as a tour of an intensive care unit.", "zh": "读梅西百货、诺德斯特龙和塔吉特等大型零售店的财报，其令人振奋的程度差不多相当于去重症监护室参观一趟。"},
+          {"en": "The internet is apparently taking down yet another industry.", "zh": "互联网显然正在击垮又一个行业。"},
+          {"en": "Brick and mortar stores (实体店) seem to be going the way of the yellow pages.", "zh": "实体店似乎正走上黄页电话簿的老路。"},
+          {"en": "Sure enough, the Census Bureau just released data showing that online retail sales surged 15.2 percent between the first quarter of 2015 and the first quarter of 2016.", "zh": "果然，美国人口普查局刚刚公布的数据显示，2015 年第一季度到 2016 年第一季度，网上零售额激增了 15.2%。"}
+        ]},
+        {"label": "B", "sentences": [
+          {"en": "But before you dump all of your retail stocks, there are more facts you should consider.", "zh": "但在你抛售全部零售股之前，还有一些事实值得考虑。"},
+          {"en": "Looking only at that 15.2 percent \"surge\" would be misleading.", "zh": "只看那 15.2% 的“激增”是会误导人的。"},
+          {"en": "It was an increase that was on a small base of 6.9 percent.", "zh": "这一增长是建立在 6.9% 的小基数之上的。"},
+          {"en": "Even when a tiny number grows by a large percentage terms, it is often still tiny.", "zh": "即使一个很小的数字以很大的百分比增长，它往往仍然很小。"}
+        ]},
+        {"label": "C", "sentences": [
+          {"en": "More than 20 years after the internet was opened to commerce, the Census Bureau tells us that brick and mortar sales accounted for 92.3 percent of retail sales in the first quarter of 2016.", "zh": "互联网向商业开放 20 多年后，人口普查局告诉我们，2016 年第一季度实体店销售额占零售总额的 92.3%。"},
+          {"en": "Their data show that only 0.8 percent of retail sales shifted from offline to online between the beginning of 2015 and 2016.", "zh": "他们的数据显示，从 2015 年初到 2016 年，只有 0.8% 的零售额从线下转移到了线上。"}
+        ]},
+        {"label": "D", "sentences": [
+          {"en": "So, despite all the talk about drone (无人机) deliveries to your doorstep, all the retail executives expressing anxiety over consumers going online, and even a Presidential candidate exclaiming that Amazon has a \"huge antitrust problem,\" the Census data suggest that physical retail is thriving.", "zh": "所以，尽管人们大谈用无人机送货上门，尽管零售业高管纷纷对消费者转向线上表示担忧，甚至有一位总统候选人都惊呼亚马逊存在“巨大的反垄断问题”，人口普查数据却表明实体零售正在蓬勃发展。"},
+          {"en": "Of course, the closed stores, depressed executives, and sinking stocks suggest otherwise.", "zh": "当然，关门的店铺、沮丧的高管和下跌的股价都表明情况并非如此。"},
+          {"en": "What's the real story?", "zh": "真实情况究竟是怎样的？"}
+        ]},
+        {"label": "E", "sentences": [
+          {"en": "Many firms operating brick and mortar stores are in trouble.", "zh": "许多经营实体店的公司陷入了困境。"},
+          {"en": "The retail industry is getting “reinvented,” as we describe in our new book.", "zh": "正如我们在新书中所描述的，零售业正在被“重新发明”。"},
+          {"en": "Matchmakers.", "zh": "《撮合者》。"},
+          {"en": "It’s standing in the path of what Schumpeter called a gale (大风) of creative destruction.", "zh": "它正处在熊彼特所说的“创造性破坏的大风”的行进路线上。"},
+          {"en": "That storm has been brewing for some time, and as it has reached gale force, most large retailers are searching for a response.", "zh": "这场风暴已酝酿多时，而随着它达到大风级的强度，大多数大型零售商都在寻找应对之策。"},
+          {"en": "As the CFO of Macy’s put it recently, “We’re frankly scratching our heads.”", "zh": "正如梅西百货的首席财务官最近所说：“坦白讲，我们也摸不着头脑。”"}
+        ]},
+        {"label": "F", "sentences": [
+          {"en": "But it’s not happening as experts predicted.", "zh": "但事情并没有像专家预测的那样发生。"},
+          {"en": "In the peak of the dot. com bubble, brick and mortar retail was one of those industries the internet was going to kill—and quickly.", "zh": "在互联网泡沫的顶峰时期，实体零售是互联网将要摧毁的行业之一——而且会很快被摧毁。"},
+          {"en": "The dot.com bust discredited most predictions of that sort and in the years that followed, conventional retailers’ confidence in the future increased as Census continued to report weak online sales.", "zh": "互联网泡沫的破灭使大多数这类预测失去了可信度；在随后的几年里，由于人口普查局持续报告线上销售疲软，传统零售商对未来的信心不断增强。"},
+          {"en": "And then the gale hit.", "zh": "然后，大风刮来了。"}
+        ]},
+        {"label": "G", "sentences": [
+          {"en": "It is becoming increasingly clear that retail reinvention isn’t a simple battle to the death between bricks and clicks.", "zh": "越来越清楚的是，零售业的重塑并不是实体店与网店之间一场你死我活的简单战斗。"},
+          {"en": "It is about devising retail models that work for people who are making increasing use of a growing array of internet-connected tools to change how they search, shop, and buy.", "zh": "关键在于设计出适合人们的零售模式——这些人越来越多地使用种类日益丰富的联网工具，来改变自己搜索、逛店和购买的方式。"},
+          {"en": "Creative retailers are using the new technologies to innovate just about everything stores do from managing inventory, to marketing, to getting paid.", "zh": "富有创意的零售商正在利用新技术对商店所做的几乎一切进行创新，从库存管理到营销，再到收款。"}
+        ]},
+        {"label": "H", "sentences": [
+          {"en": "More than drones dropping a new supply of underwear on your doorstep, Apple’s massively successful brick-and-mortar-and-glass retail stores and Amazon’s small steps in the same direction are what should keep old-fashioned retailers awake at night.", "zh": "比起用无人机把一批新内衣送到你家门口，苹果大获成功的实体与玻璃幕墙相结合的零售店，以及亚马逊朝同一方向迈出的小步，才是应该让老派零售商夜不能寐的事情。"},
+          {"en": "Not to mention the large number of creative new retailers, like Bonobos, that are blending online and offline experiences in creative ways.", "zh": "更不用说大量像 Bonobos 这样富有创意的新零售商，它们正以富有创意的方式把线上和线下体验融合起来。"}
+        ]},
+        {"label": "I", "sentences": [
+          {"en": "Retail reinvention is not a simple process, and it’s also not happening on what used to be called \"Internet Time.\"", "zh": "零售业的重塑不是一个简单的过程，也不在以过去所谓“互联网时间”的速度发生。"},
+          {"en": "Some internet-driven changes have happened quickly, of course.", "zh": "当然，一些由互联网驱动的变化发生得很快。"},
+          {"en": "Craigslist quickly overtook newspaper classified ads and turned newspaper economics upside down.", "zh": "Craigslist 迅速取代了报纸分类广告，彻底颠覆了报业的经济模式。"},
+          {"en": "But many widely anticipated changes weren’t quick, and some haven’t really started.", "zh": "但许多被广泛预期的变化并没有很快发生，有些甚至还没有真正开始。"},
+          {"en": "With the benefit of hindsight (后见之明), it looks like the internet will transform the economy at something like the pace of other great inventions like electricity.", "zh": "事后看来，互联网将改造经济，其速度大概与电力等其他伟大发明类似。"},
+          {"en": "B2B commerce, for example, didn’t move mainly online by 2005 as many had predicted in 2000, nor even by 2016, but that doesn’t mean it won’t do so over the next few decades.", "zh": "例如，B2B 电子商务并没有像许多人在 2000 年预测的那样，到 2005 年就主要转移到线上，甚至到 2016 年也没有，但这并不意味着在未来几十年里它不会如此。"}
+        ]},
+        {"label": "J", "sentences": [
+          {"en": "But the gale is still blowing.", "zh": "但大风仍在刮。"},
+          {"en": "The sudden decline in foot traffic in recent years, even though it hasn’t been accompanied by a massive decline in physical sales, is a critical warning.", "zh": "近年来实体店客流量的骤降，尽管并未伴随实体销售额的大幅下降，却是一个至关重要的警示。"},
+          {"en": "People can shop more efficiently online and therefore don’t need to go to as many stores to find what they want.", "zh": "人们可以在网上更高效地购物，因此不必跑那么多家店去找自己想要的东西。"},
+          {"en": "There’s a surplus of physical shopping space for the crowds, which is one reason why stores are downsizing and closing.", "zh": "相对于人流而言，实体购物空间出现了过剩，这也是商店缩小规模并关门的原因之一。"}
+        ]},
+        {"label": "K", "sentences": [
+          {"en": "The rise of the mobile phone has recently added a new level of complexity to the process of retail reinvention.", "zh": "手机的兴起近来又给零售业的重塑过程增添了新的复杂因素。"},
+          {"en": "Even five years ago most people faced a choice.", "zh": "就在五年前，大多数人还面临一个选择。"},
+          {"en": "Sit at your computer, probably at home or at the office, search and browse, and buy.", "zh": "坐在电脑前——可能是在家里或在办公室——搜索、浏览，然后购买。"},
+          {"en": "Or head out to the mall, or Main Street, look and shop, and buy.", "zh": "或者出门去购物中心，或者去主街，看看、逛逛，然后购买。"},
+          {"en": "Now, just about everyone has a smartphone, connected to the internet almost everywhere almost all the time.", "zh": "而现在，几乎每个人都有一部智能手机，几乎随时随地都能联网。"},
+          {"en": "Even when a retailer gets a customer to walk in the store, she can easily see if there’s a better deal online or at another store nearby.", "zh": "即便零售商把顾客吸引进了店里，她也能轻易地查看网上或附近其他商店是否有更划算的交易。"}
+        ]},
+        {"label": "L", "sentences": [
+          {"en": "So far, the main thing many large retailers have done in response to all this is to open online stores, so people will come to them directly rather than to Amazon and its smaller online rivals.", "zh": "到目前为止，许多大型零售商为应对这一切所做的主要事情就是开网店，这样人们就会直接来找它们，而不是去找亚马逊及其规模较小的在线竞争对手。"},
+          {"en": "Many are having the same problem that newspapers have.", "zh": "许多零售商正面临与报纸相同的问题。"},
+          {"en": "Even if they get online traffic, they struggle to make enough money online to compensate for what they are losing offline.", "zh": "即使它们获得了线上流量，也难以在网上赚到足够的钱来弥补线下的损失。"}
+        ]},
+        {"label": "M", "sentences": [
+          {"en": "A few seem to be making this work.", "zh": "少数零售商似乎做到了这一点。"},
+          {"en": "Among large traditional retailers, Walmart recently reported the best results, leading its stock price to surge, while Macy’s, Target, and Nordstrom’s dropped.", "zh": "在大型传统零售商中，沃尔玛最近公布的业绩最好，带动其股价大涨，而梅西百货、塔吉特和诺德斯特龙的股价则下跌了。"},
+          {"en": "Yet Walmart’s year-over-year online sales only grew 7 percent, leading its CEO to lament (哀叹), “Growth here is too slow. ”Part of the problem is that almost two decades after Amazon filed the one. click patent, the online retail shopping and buying experience is filled with frictions.", "zh": "然而，沃尔玛的在线销售额同比仅增长 7%，其首席执行官因此哀叹：“这里的增长太慢了。”问题的一部分在于，在亚马逊申请“一键下单”专利近 20 年后，网上零售的购物和购买体验仍充满摩擦。"},
+          {"en": "A recent study graded more than 600 internet retailers on how easy it was for consumers to shop, buy, and pay.", "zh": "最近一项研究对 600 多家网络零售商进行了评分，考察消费者在其网站上购物、购买和付款的便捷程度。"},
+          {"en": "Almost half of the sites didn’t get a passing grade and only 18 percent got an A or B.", "zh": "近半数网站未能及格，只有 18% 获得了 A 或 B 的成绩。"}
+        ]},
+        {"label": "N", "sentences": [
+          {"en": "The turmoil on the ground in physical retail is hard to square with the Census data.", "zh": "实体零售业的现实动荡很难与人口普查数据对上号。"},
+          {"en": "Unfortunately, part of the explanation is that the Census retail data are unreliable.", "zh": "遗憾的是，部分原因在于人口普查局的零售数据并不可靠。"},
+          {"en": "Our deep look into those data and their preparation revealed serious problems.", "zh": "我们对这些数据及其编制过程的深入探究揭示了严重问题。"},
+          {"en": "It seems likely that Census simply misclassifies a large chunk of online sales.", "zh": "人口普查局很可能只是把很大一部分网上销售额归错了类。"},
+          {"en": "It is certain that the Census procedures, which lump the online sales of major traditional retailers like Walmart with “non-store retailers\" like food trucks, can mask major changes in individual retail categories.", "zh": "可以肯定的是，人口普查局的统计流程把沃尔玛等主要传统零售商的网上销售额与流动餐车之类的“无店铺零售商”归在一起，这会掩盖各个零售品类的重大变化。"},
+          {"en": "The bureau could easily present their data in more useful ways, but they have chosen not to.", "zh": "该局本可以以更有用的方式呈现数据，但他们选择不这么做。"}
+        ]},
+        {"label": "O", "sentences": [
+          {"en": "Despite the turmoil, brick and mortar won’t disappear any time soon.", "zh": "尽管动荡不安，实体店不会很快消失。"},
+          {"en": "The big questions are which, if any, of the large traditional retailers will still be on the scene in a decade or two because they have successfully reinvented themselves, which new players will operate busy stores on Main Streets and maybe even in shopping malls, and how the shopping and buying experience will have changed in each retail category.", "zh": "大问题是：在一二十年后，大型传统零售商中哪些（如果有的话）还能屹立不倒，因为它们已成功重塑自我；哪些新玩家会在主街、甚至可能在购物中心经营热闹的店铺；以及各个零售品类的购物和购买体验将会发生怎样的变化。"},
+          {"en": "Investors shouldn’t write off brick and mortar.", "zh": "投资者不应放弃实体店。"},
+          {"en": "Whether they should bet on the traditional players who run those stores now is another matter", "zh": "至于他们是否应该押注于现在经营这些商店的传统企业，那就是另一回事了。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Section C · Passage One",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "Professor Stephen Hawking has warned that the creation of powerful artificial intelligence (AI) will be “either the best, or the worst thing, ever to happen to humanity”, and praised the creation of an academic institute dedicated to researching the future of intelligence as “ crucial to the future of our civilisation and our species”.", "zh": "斯蒂芬·霍金教授警告说，创造强大的人工智能（AI）将是“人类有史以来要么最好、要么最糟的事情”，并称赞成立一家专门研究智能未来的学术机构“对我们文明和我们物种的未来至关重要”。"},
+          {"en": "Hawking was speaking at the opening of the Leverhulme Centre for the Future of Intelligence(LCFI) at Cambridge University, a multi-disciplinary institute that will attempt to tackle some of the open-ended questions raised by the rapid pace of development in AI research.", "zh": "霍金是在剑桥大学勒弗休姆未来智能研究中心（LCFI）的成立仪式上讲这番话的，该中心是一个多学科研究机构，将尝试应对人工智能研究快速发展所提出的一些尚无定论的问题。"},
+          {"en": "“We spend a great deal of time studying history,” Hawking said, “which, let’s face it, is mostly the history of stupidity.", "zh": "霍金说：“我们花大量时间研究历史，而老实说，这主要是愚蠢的历史。"},
+          {"en": "So it’s a welcome change that people are studying instead the future of intelligence.”", "zh": "所以，人们转而研究智能的未来，这是一个可喜的变化。”"}
+        ]},
+        {"sentences": [
+          {"en": "While the world-renowned physicist has often been cautious about AI, raising concerns that humanity could be the architect of its own destruction if it creates a super-intelligence with a will of its own, he was also quick to highlight the positives that AI research can bring.", "zh": "这位举世闻名的物理学家常常对人工智能持谨慎态度，担心人类如果创造出有自主意志的超级智能，就可能成为自身毁灭的始作俑者；但他同时也很快强调了人工智能研究能够带来的积极面。"},
+          {"en": "“The potential benefits of creating intelligence are huge,” he said.", "zh": "他说：“创造智能的潜在好处是巨大的。"},
+          {"en": "“We cannot predict what we might achieve when our own minds are amplified by AI.", "zh": "我们无法预测，当自己的头脑被人工智能增强后，我们可能取得怎样的成就。"},
+          {"en": "Perhaps with the tools of this new technological revolution, we will be able to undo some of the damage done to the natural world by the last one—industrialisation.", "zh": "也许借助这场新技术革命的工具，我们能够弥补上一次革命——工业化——给自然界造成的一些损害。"},
+          {"en": "And surely we will aim to finally eradicate disease and poverty.", "zh": "而且我们一定会力求最终消除疾病和贫困。"},
+          {"en": "And every aspect of our lives will be transformed.", "zh": "我们生活的方方面面都将发生改变。"},
+          {"en": "In short, success in creating AI could be the biggest event in the history of our civilisation.”", "zh": "简而言之，成功创造出人工智能，可能是我们文明史上最重大的事件。”"}
+        ]},
+        {"sentences": [
+          {"en": "Huw Price, the centre’s academic director and the Bertrand Russell professor of philosophy at Cambridge University, where Hawking is also an academic, said that the centre came about partially as a result of the university’s Centre for Existential Risk.", "zh": "该中心的学术主任、剑桥大学伯特兰·罗素哲学讲席教授休·普赖斯说，这个中心的成立部分源于剑桥大学的存在性风险研究中心；霍金也是剑桥大学的学者。"},
+          {"en": "That institute examined a wider range of potential problems for humanity, while the LCFI has a narrow focus.", "zh": "那家研究机构考察的是人类面临的更广泛的潜在问题，而 LCFI 的关注范围则较窄。"}
+        ]},
+        {"sentences": [
+          {"en": "AI pioneer Margaret Boden, professor of cognitive science at the University of Sussex, praised the progress of such discussions.", "zh": "人工智能先驱、萨塞克斯大学认知科学教授玛格丽特·博登称赞了这类讨论所取得的进展。"},
+          {"en": "As recently as 2009, she said, the topic wasn’t taken seriously, even among AI researchers.", "zh": "她说，就在 2009 年，这个话题还没有被认真对待，甚至在人工智能研究人员中也是如此。"},
+          {"en": "“AI is hugely exciting,” she said, “but it has limitations, which present grave dangers given uncritical use.”", "zh": "她说：“人工智能非常令人兴奋，但它有局限性；如果对其不加批判地使用，这些局限性会带来严重危险。”"},
+          {"en": "The academic community is not alone in warning about the potential dangers of AI as well as the potential benefits.", "zh": "提醒人们注意人工智能的潜在危险与潜在益处的不只是学术界。"},
+          {"en": "A number of pioneers from the technology industry, most famously the entrepreneur Elon Musk, have also expressed their concerns about the damage that a super-intelligent AI could do to humanity.", "zh": "科技行业的一些先驱——其中最著名的是企业家埃隆·马斯克——也表达了对超级智能 AI 可能给人类造成损害的担忧。"}
+        ]}
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Section C · Passage Two",
+      "paragraphs": [
+        {"sentences": [
+          {"en": "The market for products designed specifically for older adults could reach $30 billion by next year, and startups (初创公司) want in on the action.", "zh": "专为老年人设计的产品市场到明年可能达到 300 亿美元，初创公司也想从中分一杯羹。"},
+          {"en": "What they sometimes lack is feedback from the people who they hope will use their products.", "zh": "它们有时缺少的，恰恰是来自那些它们希望会使用其产品的人的反馈。"},
+          {"en": "So Brookdale, the country’s largest owner of retirement communities, has been inviting a few select entrepreneurs just to move in for a few days, show off their products and hear what the residents have to say.", "zh": "因此，美国最大的退休社区所有者 Brookdale 一直在邀请几位精挑细选的创业者，请他们住上几天，展示自己的产品，并听听住户们怎么说。"}
+        ]},
+        {"sentences": [
+          {"en": "That’s what brought Dayle Rodriguez, 28, all the way from England to the dining room of Brookdale South Bay in Torrance, California.", "zh": "正是这件事让 28 岁的戴尔·罗德里格斯从英国远道而来，走进加州托伦斯市 Brookdale South Bay 的餐厅。"},
+          {"en": "Rodriguez is the community and marketing manager for a company called Sentab.", "zh": "罗德里格斯是一家名为 Sentab 的公司的社区与营销经理。"},
+          {"en": "The startup’s product, SentabTV, enables older adults who may not be comfortable with computers to access email, video chat and social media using just their televisions and a remote control.", "zh": "这家初创公司的产品 SentabTV 让那些可能不太习惯用电脑的老年人只需通过电视和遥控器，就能收发电子邮件、进行视频聊天和使用社交媒体。"}
+        ]},
+        {"sentences": [
+          {"en": "“It’s nothing new, it’s nothing too complicated and it’s natural because lots of people have TV remotes,” says Rodriguez.", "zh": "罗德里格斯说：“这没什么新鲜的，也不复杂，而且很自然，因为很多人都有电视遥控器。”"}
+        ]},
+        {"sentences": [
+          {"en": "But none of that is the topic of conversation in the Brookdale dining room.", "zh": "但在 Brookdale 的餐厅里，这些都不是聊天的主题。"},
+          {"en": "Instead, Rodriguez solicits residents’ advice on what he should get on his cheeseburger and how he should spend the afternoon.", "zh": "相反，罗德里格斯向住户们讨教：他的芝士汉堡上该加点什么，下午又该怎么打发。"},
+          {"en": "Playing cards was on the agenda, as well as learning to play mahjong (麻将).", "zh": "打牌被列入了安排，学打麻将也在其中。"}
+        ]},
+        {"sentences": [
+          {"en": "Rodriguez says it’s important that residents here don’t feel like he’s selling them something.", "zh": "罗德里格斯说，重要的是让这里的住户不觉得他是在向他们推销东西。"},
+          {"en": "“I’ve had more feedback in a passive approach,” he says.", "zh": "他说：“用被动一点的方式，我得到的反馈更多。"},
+          {"en": "“Playing pool, playing cards, having dinner, having lunch,” all work better “than going through a survey of questions.", "zh": "“打台球、打牌、吃晚饭、吃午饭”，这些都比“逐条回答一份问卷”效果更好。"},
+          {"en": "When they get to know me and to trust me, knowing for sure I’m not selling them something—there’ll be more honest feedback from them.”", "zh": "等他们了解我、信任我，确信我不是在向他们推销东西，他们就会给出更坦诚的反馈。”"}
+        ]},
+        {"sentences": [
+          {"en": "Rodriguez is just the seventh entrepreneur to move into one of Brookdale’s 1,100 senior living communities.", "zh": "罗德里格斯只是第七位入住 Brookdale 旗下 1100 个老年生活社区之一的创业者。"},
+          {"en": "Other new products in the program have included a kind of full-body blow dryer and specially designed clothing that allows people with disabilities to dress and undress themselves.", "zh": "该项目中的其他新产品还包括一种全身吹风机，以及为方便残障人士自己穿脱衣服而专门设计的服装。"}
+        ]},
+        {"sentences": [
+          {"en": "Mary Lou Busch, 93, agreed to try the Sentab system.", "zh": "93 岁的玛丽·卢·布施同意试用 Sentab 系统。"},
+          {"en": "She tells Rodriguez that it might be good for someone, but not for her.", "zh": "她告诉罗德里格斯，这套系统对某些人可能不错，但不适合她。"}
+        ]},
+        {"sentences": [
+          {"en": "“I have the computer and FaceTime, which I talk with my family on,” she explains.", "zh": "她解释说：“我有电脑，还有 FaceTime，我用它和家人通话。”"},
+          {"en": "She also has an iPad and a smartphone.", "zh": "她还有一台 iPad 和一部智能手机。"},
+          {"en": "“So I do pretty much everything I need to do.”", "zh": "“所以我需要做的事几乎都能做。”"}
+        ]},
+        {"sentences": [
+          {"en": "To be fair, if Rodriguez had wanted feedback from some more technophobic (害怕技术的) seniors, he might have ended up in the wrong Brookdale community.", "zh": "平心而论，如果罗德里格斯想从一些更害怕科技的老年人那里获得反馈，他可能来错了 Brookdale 社区。"},
+          {"en": "This one is located in the heart of Southern California’s aerospace corridor.", "zh": "这个社区位于南加州航空航天产业走廊的中心地带。"},
+          {"en": "Many residents have backgrounds in engineering, business and academic circles.", "zh": "许多住户都有工程、商业和学术界的背景。"},
+          {"en": "But Rodriguez says he's still learning something important by moving into this Brookdale community: “People are more tech-proficient than we thought.”", "zh": "但罗德里格斯说，搬进这个 Brookdale 社区后，他仍在不断学到重要的东西：“人们比我们想象的更精通技术。”"}
+        ]},
+        {"sentences": [
+          {"en": "And besides, where else would he learn to play mahjong?", "zh": "再说，他还能到哪里去学打麻将呢？"}
+        ]}
+      ]
+    }
+  ]
+}
