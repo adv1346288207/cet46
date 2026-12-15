@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>朗读测试</title>
+<!-- 朗读排查页：在没声音的设备上逐个试几种读法，记下每句的开始 / 结束 / 出错事件。
+     网站设置里「试听」旁边有链接过来；也可以直接打开 …/cet46/tools/tts-test.html -->
+<style>
+  body { margin: 0; padding: 14px; font: 15px/1.6 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color: #1f2937; background: #f4f5fa; }
+  h1 { font-size: 1.15rem; margin: 0 0 4px; color: #1a237e; }
+  p { margin: 4px 0; }
+  .box { background: #fff; border-radius: 10px; padding: 10px 12px; margin: 10px 0; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); }
+  .box h2 { font-size: .95rem; margin: 0 0 6px; color: #3949ab; display: flex; align-items: center; gap: 10px; }
+  button { font: inherit; font-size: .9rem; padding: 8px 12px; margin: 3px 0; border: 1px solid #c5cae9; border-radius: 8px; background: #fff; color: #283593; cursor: pointer; text-align: left; }
+  button:active { background: #e8eaf6; }
+  #tests button, #voices button { display: block; width: 100%; }
+  #log div { font: 12.5px/1.5 Consolas, "Courier New", monospace; white-space: pre-wrap; word-break: break-all; border-bottom: 1px solid #f0f0f5; }
+  #env { font-size: .8rem; color: #4b5565; white-space: pre-wrap; word-break: break-all; }
+  .ok { color: #2e7d32; } .bad { color: #c62828; } .muted { color: #8a93a6; }
+  #toast { display: none; }
+</style>
+</head>
+<body>
+<h1>朗读测试</h1>
+<p>把音量调大，从上往下逐个点按钮，每个按钮会用英文读出自己的编号。记下<b>哪几个有声音</b>，最后点「复制结果」把文字发过来（复制不了就截图）。</p>
+<p>对照：先在<a href="https://adv1346288207.github.io/cet4words/" target="_blank" rel="noopener">旧背单词网站</a>点一个 🔊，确认这台设备现在还能出声。</p>
+
+<div class="box"><h2>几种读法</h2><div id="tests"></div></div>
+<div class="box"><h2>这台设备上的英文声音（点一下单独试）</h2><div id="voices" class="muted">读取中…</div></div>
+<div class="box"><h2>记录 <button id="copy">复制结果</button></h2><div id="log"></div></div>
+<div class="box"><h2>设备信息</h2><div id="env"></div></div>
+<div id="toast"></div>
+
+<script>
+(function () {
+  var ss = window.speechSynthesis, T0 = Date.now(), lines = [], keep = [], voiceText = '';
+  var $ = function (id) { return document.getElementById(id); };
+  var NUM = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+
+  function log(text, cls) {
+    var s = ((Date.now() - T0) / 1000).toFixed(1) + 's  ' + text, d = document.createElement('div');
+    lines.push(s);
+    d.textContent = s;
+    if (cls) d.className = cls;
+    $('log').appendChild(d);
+  }
+  window.addEventListener('error', function (e) {
+    log('页面出错：' + (e.message || e) + (e.filename ? '（' + e.filename.split('/').pop() + ':' + e.lineno + '）' : ''), 'bad');
+  });
+  function all() { try { return ss ? ss.getVoices() : []; } catch (e) { return []; } }
+  function isEn(v) { return /^en([-_]|$)/i.test(v.lang); }
+  function en() { return all().filter(isEn); }
+  function vdesc(v) {
+    return v ? v.name + '（' + v.lang + (v.localService ? '，本机' : '，联网') + (v['default'] ? '，默认' : '') + '）' : '不指定';
+  }
+  function state() { return 'speaking=' + ss.speaking + ' pending=' + ss.pending + ' paused=' + ss.paused; }
+
+  // 给一句话挂上事件记录；5 秒内什么事件都没有也记一笔
+  function watch(u, label) {
+    var t = Date.now(), heard = false;
+    keep.push(u);                                    // 留住引用，免得被回收后事件不来
+    log('▶ ' + label + '｜lang=' + (u.lang || '空') + '｜声音：' + vdesc(u.voice) + '｜语速 ' + u.rate);
+    u.addEventListener('start', function () { heard = true; log('    开始 ' + (Date.now() - t) + 'ms', 'ok'); });
+    u.addEventListener('end', function () { heard = true; log('    结束 ' + (Date.now() - t) + 'ms', 'ok'); });
+    u.addEventListener('error', function (e) { heard = true; log('    出错：' + (e && e.error) + ' ' + (Date.now() - t) + 'ms', 'bad'); });
+    setTimeout(function () { if (!heard) log('    5 秒内没有任何事件（' + state() + '）', 'bad'); }, 5000);
+  }
+
+  // 自己的几种读法：上一句没读完就先停掉，等 0.3 秒再读。mode：'cancel' 先 cancel 再马上读；'delay' 点完等 1 秒再读
+  function say(label, text, setup, mode) {
+    if (!ss || !window.SpeechSynthesisUtterance) { log(label + '：这个浏览器不支持朗读', 'bad'); return; }
+    var go = function () {
+      var u = new SpeechSynthesisUtterance(text);
+      u._mine = true;
+      setup(u);
+      watch(u, label);
+      try { ss.speak(u); } catch (err) { log('    speak() 抛错：' + err.message, 'bad'); }
+    };
+    if (mode === 'cancel') { ss.cancel(); go(); }
+    else if (mode === 'delay') { log('    （1 秒后读）', 'muted'); setTimeout(go, 1000); }
+    else if (ss.speaking || ss.pending) { log('    （上一句还没完：' + state() + '，先停掉，0.3 秒后再读）', 'muted'); ss.cancel(); setTimeout(go, 300); }
+    else go();
+  }
+
+  function firstLocal() {
+    var v = en();
+    for (var i = 0; i < v.length; i++) if (v[i].localService) return v[i];
+    return v[0] || null;
+  }
+  function usVoice() {
+    var v = en(), i, us = function (x) { return /^en[-_]us/i.test(x.lang); };
+    for (i = 0; i < v.length; i++) if (us(v[i]) && v[i].localService) return v[i];
+    for (i = 0; i < v.length; i++) if (us(v[i])) return v[i];
+    return v[0] || null;
+  }
+
+  var tests = [
+    ['不指定声音，只给 lang=en-US', function (u) { u.lang = 'en-US'; }],
+    ['什么都不设', function () {}],
+    ['第一个本机英文声音 + lang=en-US + 语速 0.85（旧网站的读法）', function (u) { u.lang = 'en-US'; u.rate = 0.85; var v = firstLocal(); if (v) u.voice = v; }],
+    ['美式英语声音 + lang=en-US', function (u) { u.lang = 'en-US'; var v = usVoice(); if (v) u.voice = v; }],
+    ['lang=en_US（下划线）', function (u) { u.lang = 'en_US'; }],
+    ['lang=en', function (u) { u.lang = 'en'; }],
+    ['先 cancel() 再马上读（lang=en-US）', function (u) { u.lang = 'en-US'; }, 'cancel'],
+    ['点完等 1 秒再读（lang=en-US；连读、自动发音都是延后读的）', function (u) { u.lang = 'en-US'; }, 'delay']
+  ];
+  tests.forEach(function (t, i) {
+    var b = document.createElement('button');
+    b.textContent = (i + 1) + '. ' + t[0];
+    b.onclick = function () { say('读法 ' + (i + 1), 'Test ' + NUM[i] + '.', t[1], t[2]); };
+    $('tests').appendChild(b);
+  });
+
+  // 最后一项：加载网站最新的 js/core.js（带时间戳，不用缓存），用网站自己的 TTS.speak 读，设置也是这台设备上存的
+  var appN = tests.length + 1, appBtn = document.createElement('button'), appReady = false;
+  appBtn.textContent = appN + '. 网站里的读法（加载最新的 js/core.js）';
+  appBtn.onclick = function () {
+    if (!window.TTS || !appReady) { log('读法 ' + appN + '：js/core.js 还没加载好', 'bad'); return; }
+    try {
+      log('▷ 读法 ' + appN + '：网站选的声音 = ' + vdesc(TTS.voice()) + '｜' + state(), 'muted');
+      TTS.speak('Test ' + NUM[appN - 1] + '.', { onend: function () { log('    网站的 onend 回调到了', 'ok'); } });
+    } catch (err) { log('    网站的 TTS.speak 抛错：' + err.message, 'bad'); }
+  };
+  $('tests').appendChild(appBtn);
+  if (ss) {
+    var rawSpeak = ss.speak;                         // 记下网站代码发出的每一句
+    ss.speak = function (u) {
+      if (u && !u._mine) watch(u, '读法 ' + appN + '（网站代码）');
+      return rawSpeak.call(ss, u);
+    };
+  }
+  var s = document.createElement('script');
+  s.src = '../js/core.js?t=' + Date.now();
+  s.onload = function () {
+    try { TTS.init(); appReady = true; } catch (e) { log('网站的 TTS.init() 出错：' + e.message, 'bad'); }
+    showEnv();
+  };
+  s.onerror = function () { log('加载 js/core.js 失败', 'bad'); };
+  document.body.appendChild(s);
+
+  function showVoices() {
+    var A = all(), E = A.filter(isEn), box = $('voices'), byLang = {}, dflt = null;
+    A.forEach(function (v) {
+      var k = String(v.lang).slice(0, 2).toLowerCase();
+      byLang[k] = (byLang[k] || 0) + 1;
+      if (v['default']) dflt = v;
+    });
+    var head = '共 ' + A.length + ' 个声音，英文 ' + E.length + ' 个；按语言：' +
+      (Object.keys(byLang).map(function (k) { return k + ' ' + byLang[k]; }).join('，') || '无') + '；默认声音：' + vdesc(dflt);
+    box.className = '';
+    box.innerHTML = '';
+    var p = document.createElement('p');
+    p.className = 'muted';
+    p.textContent = head;
+    box.appendChild(p);
+    E.forEach(function (v, i) {
+      var b = document.createElement('button');
+      b.textContent = '▶ ' + (i + 1) + '. ' + vdesc(v);
+      b.onclick = function () {
+        say('声音 ' + (i + 1), 'Voice ' + (NUM[i] || i + 1) + '.', function (u) { u.voice = v; u.lang = String(v.lang).replace('_', '-'); });
+      };
+      box.appendChild(b);
+    });
+    voiceText = head + '\n' + E.map(function (v, i) { return '  ' + (i + 1) + '. ' + vdesc(v); }).join('\n');
+  }
+  if (ss) {
+    showVoices();
+    if (ss.addEventListener) ss.addEventListener('voiceschanged', showVoices); else ss.onvoiceschanged = showVoices;
+    setTimeout(showVoices, 1000);                    // 有的安卓不发 voiceschanged
+    setTimeout(showVoices, 3000);
+  } else $('voices').textContent = '这个浏览器不支持朗读（没有 speechSynthesis）';
+
+  var env = [];
+  function showEnv() {
+    var uad = navigator.userAgentData, st = '';
+    try { st = localStorage.getItem('cet46.settings') || '（没改过，用默认）'; } catch (e) { st = '读不到'; }
+    env = [
+      'UA：' + navigator.userAgent,
+      'platform：' + navigator.platform + '　触点：' + (navigator.maxTouchPoints || 0) +
+        (uad ? '　UA-CH：mobile=' + uad.mobile + ' platform=' + uad.platform : ''),
+      '屏幕：' + screen.width + '×' + screen.height + '　窗口：' + innerWidth + '×' + innerHeight,
+      'speechSynthesis：' + (ss ? '有（' + state() + '）' : '没有'),
+      '网站的朗读设置：' + st
+    ];
+    $('env').textContent = env.join('\n');
+  }
+  showEnv();
+
+  $('copy').onclick = function () {
+    var text = '【设备】\n' + env.join('\n') + '\n\n【声音】\n' + voiceText + '\n\n【记录】\n' + lines.join('\n');
+    var done = function (ok) { log(ok ? '已复制，可以粘贴了' : '复制失败，请截图', ok ? 'ok' : 'bad'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(copyOld(text)); });
+    } else done(copyOld(text));
+  };
+  function copyOld(text) {
+    var ta = document.createElement('textarea'), ok = false;
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+})();
+</script>
+</body>
+</html>

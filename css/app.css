@@ -407,6 +407,7 @@ body.nav-folded { --topbar: 0px; }
 .field > label { width: 84px; flex-shrink: 0; font-size: .88rem; color: var(--ink-2); }
 .field select { flex: 1; min-width: 0; }
 .field input[type=range] { flex: 1; }
+.field-link { font-size: .85rem; color: var(--muted); }
 .range { display: flex; align-items: center; gap: 8px; color: var(--muted); }
 .range input { width: 90px; text-align: center; }
 .seg { display: inline-flex; border: 1px solid #d5d9e4; border-radius: 8px; overflow: hidden; }

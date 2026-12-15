@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>英语学习 · 单词与阅读精翻</title>
-  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/app.css?v=20261215b">
 </head>
 <body>
 
@@ -295,7 +295,7 @@
     <div class="field"><label>声音</label><select id="ms-voice"></select></div>
     <p class="hint warn" id="ms-voice-hint" hidden>这个浏览器里没有英文语音，朗读会用系统默认的声音（可能是中文口音）。Windows 可以在「设置 → 时间和语言 → 语音 → 添加语音」里装 English (United States)，或者换 Edge / Chrome 浏览器（自带在线英文语音）。</p>
     <div class="field"><label>语速 <span id="ms-rate-v"></span></label><input type="range" id="ms-rate" min="0.5" max="1.3" step="0.05"></div>
-    <div class="field"><label></label><button class="btn" id="ms-test">试听</button></div>
+    <div class="field"><label></label><button class="btn" id="ms-test">试听</button><a class="field-link" href="tools/tts-test.html" target="_blank" rel="noopener">没声音？</a></div>
     <label class="check"><input type="checkbox" id="ms-word-auto"> 单词：切换时自动发音</label>
     <label class="check"><input type="checkbox" id="ms-sent-auto"> 阅读：切换句子时自动朗读</label>
     <label class="check"><input type="checkbox" id="ms-sent-focus"> 阅读：切换句子后直接进入输入框</label>
@@ -313,9 +313,9 @@
 <div id="toast" class="toast"></div>
 <div id="print-area"></div>
 
-<script src="js/core.js"></script>
-<script src="js/words.js"></script>
-<script src="js/reading.js"></script>
-<script src="js/main.js"></script>
+<script src="js/core.js?v=20261215b"></script>
+<script src="js/words.js?v=20261215b"></script>
+<script src="js/reading.js?v=20261215b"></script>
+<script src="js/main.js?v=20261215b"></script>
 </body>
 </html>

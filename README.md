@@ -8,6 +8,7 @@
 - **双击 `start.bat`**（需要 Python 3），会自动打开 <http://localhost:8765/>。关掉黑窗口就停止。
 - 或者在本目录运行 `python tools/serve.py`，再打开上面的地址。
 - 直接双击 `index.html` 也能打开，但浏览器不允许网页读本地文件，内置的单词本和真题加载不了；这时可以点右上角「导入」手动导入 JSON。
+- **没声音**：点「设置」里「试听」旁边的「没声音？」，打开朗读测试页（<https://adv1346288207.github.io/cet46/tools/tts-test.html>），逐个点按钮，记下哪几个有声音，再点「复制结果」。
 
 ## 单词
 
@@ -92,7 +93,7 @@ js/words.js                  单词：列表、自测、听写、打印
 js/reading.js                阅读：书架、逐句精翻、收藏
 js/main.js                   路由、导入、设置、全局快捷键
 data/                        单词本、阅读、index.json 目录
-tools/                       数据工具（Python）
+tools/                       数据工具（Python）、朗读测试页 tts-test.html
 docs/data-format.md          数据格式
 start.bat                    本地启动
 ```

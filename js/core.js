@@ -177,17 +177,15 @@ var TTS = {
   load: function () {
     this.voices = speechSynthesis.getVoices().filter(function (v) { return /^en([-_]|$)/i.test(v.lang); });
   },
-  /** 设置里选过的声音优先。没选时：安卓列出来的「声音」只是它支持的语言代码，不一定真装了，干脆不指定，
-   *  只给 lang = en-US，交给系统默认的英文声音；其他平台优先本机的美式英语。语言代码有的写 en-US，有的写 en_us。 */
+  /** 设置里选过的声音优先；没选时和旧背单词网站一样：第一个本机（localService）英文声音，没有就第一个英文声音，
+   *  lang 一律 en-US（见 speak）。旧网站这样读，在用户的安卓平板上有声音；平板上的 Chrome 常用电脑版 UA，按 UA 认安卓靠不住。
+   *  在某台设备上没声音时，用 tools/tts-test.html 逐个试读法。 */
   voice: function () {
     if (!this.voices.length) this.load();            // 安卓上 voiceschanged 有时不来
     var uri = Settings.get().voice, bad = this._bad;
     var v = this.voices.filter(function (x) { return x.voiceURI !== bad; });
-    var mine = uri ? v.find(function (x) { return x.voiceURI === uri; }) : null;
-    if (mine) return mine;
-    if (/Android/i.test(navigator.userAgent)) return null;
-    var us = function (x) { return /^en[-_]us/i.test(x.lang); };
-    return v.find(function (x) { return us(x) && x.localService; }) || v.find(us) || v[0] || null;
+    return (uri ? v.find(function (x) { return x.voiceURI === uri; }) : null) ||
+      v.find(function (x) { return x.localService; }) || v[0] || null;
   },
   /** 朗读英文。opts: { rate, onend }。新的朗读会打断旧的，旧回调不再触发。 */
   speak: function (text, opts) {
@@ -209,7 +207,7 @@ var TTS = {
       if (i >= chunks.length) { if (opts.onend) opts.onend(); return; }
       var part = chunks[i], v = voice && voice.voiceURI !== self._bad ? voice : null;
       var u = new SpeechSynthesisUtterance(part);
-      u.lang = v ? String(v.lang).replace('_', '-') : 'en-US';
+      u.lang = 'en-US';                                // 和旧网站一样，不跟着声音写 en_us 之类
       if (v) u.voice = v;
       u.rate = rate;
       self._u = u;                                     // 留住引用：有的浏览器会回收没人引用的朗读，onend 就不来了
