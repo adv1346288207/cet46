@@ -130,6 +130,10 @@ function fillSettings() {
   $('#ms-word-auto').checked = s.wordAutoSpeak;
   $('#ms-sent-auto').checked = s.sentAutoSpeak;
   $('#ms-sent-focus').checked = s.sentAutoFocus;
+  // 这个浏览器里有旧背单词网站的记录、而且有本站还没有的词时，才显示导入按钮
+  var old = Backup.legacy();
+  $('#ms-legacy').hidden = !old.fresh;
+  $('#ms-legacy').textContent = '导入旧网站的记录（' + old.fresh + ' 个词）';
 }
 
 function bindSettings() {
@@ -153,6 +157,15 @@ function bindSettings() {
       if (Words.deck) Words.load(Words.deck.id);
       toast(n ? '已合并 ' + n + ' 项学习记录' : '文件里没有可导入的记录', 2500);
     }).catch(function (e) { toast('导入失败：' + e.message, 3000); });
+  });
+  $('#ms-legacy').addEventListener('click', function () {
+    var old = Backup.legacy();
+    if (old.fresh) {
+      Backup.importObject(old.data);
+      if (Words.deck) Words.load(Words.deck.id);
+      toast('已合并旧网站的 ' + old.fresh + ' 个词（重点 / 没记住）', 2500);
+    }
+    fillSettings();
   });
   document.addEventListener('voices-changed', function () { if (!$('#m-settings').hidden) fillSettings(); });
 }
@@ -193,6 +206,14 @@ function bindGlobal() {
     if ((e.key === 'Enter' || e.key === ' ') && t && /^(BUTTON|A|SUMMARY|LABEL)$/.test(t.tagName)) return;
     if (t && t.tagName === 'SELECT' && /^(Arrow|Enter$| $)/.test(e.key)) return;
     if (App.view && App.view.onKey) App.view.onKey(e, isTyping(t));
+  });
+
+  // 鼠标 / 手指点过的按钮、链接不留焦点：不然之后按空格、回车会被上面那条规则交给浏览器，
+  // 又点一次这个按钮（比如连读时按空格，结果点了卡片上的 🔊，跳回那个词）。用 Tab 选中的按钮（detail 为 0）照旧。
+  document.addEventListener('click', function (e) {
+    if (!e.detail || !e.target.closest) return;
+    var el = e.target.closest('button, a[href], summary');
+    if (el && document.activeElement === el) el.blur();
   });
 
   window.addEventListener('afterprint', function () { $('#print-area').innerHTML = ''; });

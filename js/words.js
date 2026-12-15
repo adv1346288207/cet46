@@ -204,11 +204,22 @@ var Words = {
       $('#w-deck').value = id;
       self.buildGroupSelect();
       $('#w-deck').title = deck.description || '选择单词本';   // 单词本简介只放在悬停提示里
+      $('#w-list').style.setProperty('--wcol', self.headWidth(deck.words));
       self.refresh(self.ui.cur);
     }).catch(function (e) {
       $('#w-list').innerHTML = '';
       self.showEmpty('加载失败：' + e.message);
     });
+  },
+
+  /** 卡片左边单词一栏的宽度（rem）：这个单词本里九成的词连音标、🔊 一行放得下，释义对齐在右边。
+   *  词句改写这种整句的，左右各占一半。按字数估，长的个别词在栏里换行。 */
+  headWidth: function (words) {
+    var w = words.map(function (x) {
+      return x.word.length * 0.6 + (x.phonetic ? x.phonetic.length * 0.45 + 0.6 : 0) + 1.9;
+    }).sort(function (a, b) { return a - b; });
+    var p = w[Math.floor((w.length - 1) * 0.9)] || 8;
+    return p > 24 ? '45%' : Math.max(7, Math.ceil(p * 2) / 2) + 'rem';
   },
 
   buildGroupSelect: function () {
@@ -266,10 +277,11 @@ var Words = {
       '<span class="w-no">' + (w.n + 1) + '</span>' +
       '<div class="w-body"><div class="w-head"><span class="w-word">' + esc(w.word) + '</span>' +
       (w.phonetic ? '<span class="w-phon">/' + esc(w.phonetic) + '/</span>' : '') +
-      '<button class="w-say" data-act="say" title="发音">🔊</button>' + tags + '</div>' +
-      '<div class="w-mean">' + esc(w.meaning) + '</div>' +
+      '<button class="w-say" data-act="say" title="发音">🔊</button></div>' +
+      '<div class="w-text"><div class="w-mean">' + esc(w.meaning) + '</div>' +
       (w.syn ? '<div class="w-syn">≈ ' + esc(w.syn) + '</div>' : '') +
       (w.example ? '<div class="w-ex">' + esc(w.example) + '</div>' : '') + '</div>' +
+      (tags ? '<div class="w-tags">' + tags + '</div>' : '') + '</div>' +
       (wrongTab ? '<button class="w-unwrong" data-act="unwrong" title="移出「没记住」">✓ 记住了</button>' : '') +
       '<button class="w-star" data-act="star" title="标重点 (D)">' + (st ? '★' : '☆') + '</button></div>';
   },
@@ -371,7 +383,6 @@ var Words = {
     this.hide = !this.hide;
     $('#w-list').classList.toggle('hide-mean', this.hide);
     $$('#w-list .peek').forEach(function (c) { c.classList.remove('peek'); });
-    toast(this.hide ? '释义已隐藏：X 偷看当前词，再按 H 显示' : '释义已显示');
     this.syncFloat();
   },
 

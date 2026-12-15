@@ -163,29 +163,38 @@ var TTS = {
   ok: 'speechSynthesis' in window,
   voices: [],
   _gen: 0,
+  _cut: 0,      // 上次打断（cancel）的时间
+  _bad: '',     // 读失败过的声音，这次打开页面不再用它
+  _u: null,
   init: function () {
     if (!this.ok) return;
     var self = this;
-    var load = function () {
-      self.voices = speechSynthesis.getVoices().filter(function (v) { return /^en([-_]|$)/i.test(v.lang); });
-      document.dispatchEvent(new Event('voices-changed'));
-    };
+    var load = function () { self.load(); document.dispatchEvent(new Event('voices-changed')); };
     load();
     if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', load);
     else speechSynthesis.onvoiceschanged = load;
   },
+  load: function () {
+    this.voices = speechSynthesis.getVoices().filter(function (v) { return /^en([-_]|$)/i.test(v.lang); });
+  },
+  /** 设置里选过的声音优先。没选时：安卓列出来的「声音」只是它支持的语言代码，不一定真装了，干脆不指定，
+   *  只给 lang = en-US，交给系统默认的英文声音；其他平台优先本机的美式英语。语言代码有的写 en-US，有的写 en_us。 */
   voice: function () {
-    var uri = Settings.get().voice, v = this.voices;
-    return v.find(function (x) { return x.voiceURI === uri; }) ||
-      v.find(function (x) { return x.lang === 'en-US' && x.localService; }) ||
-      v.find(function (x) { return /^en-US/i.test(x.lang); }) || v[0] || null;
+    if (!this.voices.length) this.load();            // 安卓上 voiceschanged 有时不来
+    var uri = Settings.get().voice, bad = this._bad;
+    var v = this.voices.filter(function (x) { return x.voiceURI !== bad; });
+    var mine = uri ? v.find(function (x) { return x.voiceURI === uri; }) : null;
+    if (mine) return mine;
+    if (/Android/i.test(navigator.userAgent)) return null;
+    var us = function (x) { return /^en[-_]us/i.test(x.lang); };
+    return v.find(function (x) { return us(x) && x.localService; }) || v.find(us) || v[0] || null;
   },
   /** 朗读英文。opts: { rate, onend }。新的朗读会打断旧的，旧回调不再触发。 */
   speak: function (text, opts) {
     opts = opts || {};
     if (!this.ok) { toast('当前浏览器不支持语音朗读'); return; }
     var gen = ++this._gen, self = this;
-    speechSynthesis.cancel();
+    this.cut();
     if (speechSynthesis.paused) speechSynthesis.resume();
     // 去掉中文注释，如 “pickles (腌菜)”
     var clean = String(text)
@@ -198,22 +207,41 @@ var TTS = {
     var next = function () {
       if (gen !== self._gen) return;
       if (i >= chunks.length) { if (opts.onend) opts.onend(); return; }
-      var part = chunks[i++];
+      var part = chunks[i], v = voice && voice.voiceURI !== self._bad ? voice : null;
       var u = new SpeechSynthesisUtterance(part);
-      u.lang = voice ? voice.lang : 'en-US';
-      if (voice) u.voice = voice;
+      u.lang = v ? String(v.lang).replace('_', '-') : 'en-US';
+      if (v) u.voice = v;
       u.rate = rate;
-      var done = false;
-      var fin = function () { if (done) return; done = true; clearTimeout(timer); next(); };
+      self._u = u;                                     // 留住引用：有的浏览器会回收没人引用的朗读，onend 就不来了
+      var done = false, timer;
+      var fin = function (again) {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        if (!again) i++;
+        next();
+      };
       // 个别浏览器偶尔不触发 onend，按长度估一个兜底时间
-      var timer = setTimeout(fin, part.length * 120 / rate + 3000);
-      u.onend = fin;
-      u.onerror = fin;
+      timer = setTimeout(function () { fin(); }, part.length * 120 / rate + 3000);
+      u.onend = function () { fin(); };
+      u.onerror = function (e) {
+        var err = (e && e.error) || '';
+        // 指定的声音读不出来（没装、要联网等）：以后不用它，这一段改用系统默认的英文声音重读
+        if (v && /voice|synthesis|language|network|argument/.test(err)) { self._bad = v.voiceURI; fin(true); return; }
+        if (err && !/interrupted|canceled|not-allowed/.test(err)) toast('朗读失败（' + err + '）', 3000);
+        fin();
+      };
       speechSynthesis.speak(u);
     };
-    next();
+    // 刚打断过就稍等再读：安卓 / iOS 上 cancel() 之后马上 speak()，常常一点声音都没有
+    var wait = this._cut + 250 - Date.now();
+    if (wait > 0) setTimeout(next, wait); else next();
   },
-  stop: function () { this._gen++; if (this.ok) speechSynthesis.cancel(); }
+  /** 打断正在读的。只在真有东西在读时才 cancel，免得白白触发上面那个「刚打断过」的问题。 */
+  cut: function () {
+    if (speechSynthesis.speaking || speechSynthesis.pending) { speechSynthesis.cancel(); this._cut = Date.now(); }
+  },
+  stop: function () { this._gen++; if (this.ok) this.cut(); }
 };
 
 /** 长句按标点切成多段，避免部分浏览器朗读长文本被截断 */
@@ -403,6 +431,29 @@ var Data = {
 };
 
 // ---------------------------------------------------------------- 学习记录备份
+// 旧背单词网站的一项记录 → 本站的词 key，规则同 normalizeDeck。重点存的是小写词，没记住存的是整个词条，
+// 词句改写本的旧词条没有 word、只有 en。
+function oldKey(w) {
+  return str(w && typeof w === 'object' ? pick(w, ['word', 'en']) : w).toLowerCase();
+}
+
+// 旧网站的 vocab_<单词本>_star|deep（数组或 JSON 字符串）→ { 'words.<单词本>.star|wrong': 去重后的词 key }
+function fromOldSite(obj) {
+  var out = {};
+  Object.keys(obj).forEach(function (k) {
+    var m = /^vocab_(.+)_(star|deep)$/.exec(k), v = obj[k], seen = Object.create(null);
+    if (!m) return;
+    if (typeof v === 'string') { try { v = JSON.parse(v); } catch (e) { return; } }
+    if (!Array.isArray(v)) return;
+    out['words.' + m[1] + '.' + (m[2] === 'star' ? 'star' : 'wrong')] = v.map(oldKey).filter(function (w) {
+      if (!w || seen[w]) return false;
+      seen[w] = 1;
+      return true;
+    });
+  });
+  return out;
+}
+
 var Backup = {
   exportFile: function () {
     var out = { app: 'cet46', version: 1, exportedAt: new Date().toISOString(), data: {} };
@@ -413,18 +464,7 @@ var Backup = {
   importObject: function (obj) {
     var incoming = {};
     if (obj && obj.app === 'cet46' && obj.data) incoming = obj.data;
-    else if (obj && typeof obj === 'object') {
-      Object.keys(obj).forEach(function (k) {
-        var m = /^vocab_(.+)_(star|deep)$/.exec(k);
-        if (!m) return;
-        var v = obj[k];
-        if (typeof v === 'string') { try { v = JSON.parse(v); } catch (e) { return; } }
-        if (!Array.isArray(v)) return;
-        incoming['words.' + m[1] + '.' + (m[2] === 'star' ? 'star' : 'wrong')] = v.map(function (w) {
-          return String(typeof w === 'object' && w ? w.word : w).toLowerCase();
-        });
-      });
-    }
+    else if (obj && typeof obj === 'object') incoming = fromOldSite(obj);
     var n = 0;
     Object.keys(incoming).forEach(function (k) {
       if (k === 'settings') return;
@@ -435,7 +475,8 @@ var Backup = {
           var seen = {};
           merged = cur.concat(inc).filter(function (f) { if (!f || seen[f.k]) return false; seen[f.k] = 1; return true; });
         } else {
-          merged = cur.concat(inc.filter(function (x) { return cur.indexOf(x) < 0; }));
+          merged = cur.slice();
+          inc.forEach(function (x) { if (merged.indexOf(x) < 0) merged.push(x); });
         }
       } else if (inc && typeof inc === 'object' && cur && typeof cur === 'object' && !Array.isArray(inc)) {
         merged = Object.assign({}, inc, cur);
@@ -446,5 +487,26 @@ var Backup = {
       n++;
     });
     return n;
+  },
+  /** 旧背单词网站（cet4words）和线上版同一个域名，它的 vocab_<单词本>_star|deep 就在这个浏览器里。
+   *  返回 { data, fresh }：data 可直接交给 importObject；fresh 是本站还没有的词数，0 表示不用导。 */
+  legacy: function () {
+    var data = {}, fresh = 0;
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (/^vocab_.+_(star|deep)$/.test(k)) data[k] = localStorage.getItem(k);
+      }
+      // 更早的版本只有六级一个单词本，键名不同
+      if (!data.vocab_cet6_star && localStorage.getItem('cet6_starList')) data.vocab_cet6_star = localStorage.getItem('cet6_starList');
+      if (!data.vocab_cet6_deep && localStorage.getItem('cet6_deepList')) data.vocab_cet6_deep = localStorage.getItem('cet6_deepList');
+    } catch (e) { return { data: {}, fresh: 0 }; }
+    var lists = fromOldSite(data);
+    Object.keys(lists).forEach(function (k) {
+      var have = Store.get(k);
+      if (have != null && !Array.isArray(have)) return;   // 本站这一项不是数组，importObject 也会跳过
+      lists[k].forEach(function (w) { if (!have || have.indexOf(w) < 0) fresh++; });
+    });
+    return { data: data, fresh: fresh };
   }
 };

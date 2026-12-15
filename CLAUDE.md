@@ -30,6 +30,9 @@
 
 - 阅读练习：原文占满一栏（最宽 940px），练习面板 `#pr-panel` 固定在底部。`Reading.syncPanel()` 把面板高度写进 CSS 变量 `--panel-h`（原文底部留同样的空白，最后几句也能滚到面板上方）和 `--toast-b`（提示条浮在面板上方），离开练习页时清掉；`showCur()` 把当前句滚到顶栏和面板之间。改了面板内容或高度后调 `keepCur()`。
 - 面板收起记在 `reading.ui.fold`：Esc 收起，Enter / H 展开，点面板标题栏切换。面板里重复显示的英文句 `#pr-en` 只在触屏上出现（手机键盘弹出时看不到原文），电脑上隐藏。
+- 单词卡片：左边单词（连音标、🔊），右边释义，一个词通常只占一行。单词栏宽 `--wcol` 由 `Words.headWidth()` 按单词本估（九成的词一行放得下；整句的词句改写本左右各半），≤640px 时释义回到单词下面。按 H 隐藏释义不弹提示。
+- 焦点：鼠标 / 手指点过的按钮、链接马上失去焦点（main.js 里的 click 监听），所以空格 / 回车总走快捷键（否则连读时按空格会再点一次卡片上的 🔊，跳回那个词）；只有用 Tab 选中的按钮才由浏览器处理空格 / 回车。
+- 发音 `TTS`：只在真有东西在读时才 `cancel()`，打断后等 250ms 再读（安卓 / iOS 上 cancel 后马上 speak 常常没声音）；安卓上没在设置里选声音时不指定 voice，只给 `lang = en-US`（安卓列出的「声音」只是语言代码，不一定装了，代码还可能写成 `en_us`）；指定的声音读失败就记下，改用系统默认声音重读。这套做法还没在真的安卓平板上验证过。
 - 导航栏收起：`body.nav-folded`（`--topbar: 0px`，`.topbar` 隐藏），右上角留 `#nav-show` 小把手；窄屏下练习页顶栏和单词页顶部给把手让了位置。
 - 书架年份取 `date` 的前 4 位，少于两个年份时不显示；搜索时不按年份过滤，点年份会清空搜索。只有一个分类时隐藏分类按钮。
 - 快捷键列表：`[data-keys="<id>"]` 按钮开关 `.keys-pop#<id>`，点别处或 Esc 关掉；触屏（`hover: none`）上不显示按钮。
@@ -39,7 +42,7 @@
 - localStorage（`cet46.` 前缀）：`settings`；`ui`（`navFold`：导航栏收起）；`words.last`；`words.<deck>.star` / `.wrong`（小写单词数组）/ `.ui`；`reading.ui`（`cat` / `bi` / `year` / `fold`）、`reading.fav`（收藏，含 en/zh 快照）、`reading.mine`（用户译文）、`reading.bold`（加粗的句子，句子 key → 1）、`reading.seen`、`reading.prog`（`<套>#<篇>` → 进度）。
 - 句子的身份是 `sentKey(en)`：英文小写、合并空白后的 53 位哈希。**改句子英文 = 丢掉这句的译文/收藏/加粗/已练记录**；改 `id` 同理。
 - IndexedDB `cet46` / `items`：页面里导入的单词本和阅读（`kind:id` 为键），同 id 时覆盖内置数据。
-- `Backup` 导出 / 合并导入全部 `cet46.*` 键，也接受旧站 localStorage 里的 `vocab_<id>_star|deep`。
+- `Backup` 导出 / 合并导入全部 `cet46.*` 键，也接受旧站 localStorage 里的 `vocab_<id>_star|deep`（单词本 id 和旧站一致）。`Backup.legacy()` 直接读本浏览器里旧站的这些键（更早的 `cet6_starList` / `cet6_deepList` 算六级），数出本站还没有的词；设置里的「导入旧网站的记录」按钮只在这个数大于 0 时出现，导入只增不减，不动旧站的键。
 - 线上站和旧背单词站 `cet4words` 同在 `adv1346288207.github.io` 下，**共用同一份 localStorage / IndexedDB**：新加的键一律带 `cet46.` 前缀，别和旧站的 `vocab_*` 撞名。
 
 ## 数据流程

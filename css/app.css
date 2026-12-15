@@ -170,20 +170,27 @@ body.nav-folded { --topbar: 0px; }
 
 .w-list { display: grid; gap: 6px; }
 .wcard {
-  display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px 10px 8px;
+  display: flex; align-items: baseline; gap: 10px; padding: 7px 12px 7px 8px;
   background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
   border: 2px solid transparent; scroll-margin: 90px 0 120px;
-  content-visibility: auto; contain-intrinsic-size: auto 66px;   /* 考研 5000+ 词时只排版屏幕附近的卡片 */
+  content-visibility: auto; contain-intrinsic-size: auto 28px;   /* 考研 5000+ 词时只排版屏幕附近的卡片 */
 }
 .wcard.cur { border-color: var(--primary); background: #f7f8ff; }
-.w-no { min-width: 40px; text-align: right; color: #b3bac8; font-size: .78rem; padding-top: 4px; }
-.w-body { flex: 1; min-width: 0; }
-.w-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.w-no { min-width: 40px; text-align: right; color: #b3bac8; font-size: .78rem; }
+/* 左边单词（连音标、🔊），右边释义，一个词通常只占一行；单词栏宽 --wcol 按单词本算（Words.headWidth） */
+.w-body {
+  flex: 1; min-width: 0; display: grid; align-items: baseline; column-gap: 16px;
+  grid-template-columns: minmax(0, var(--wcol, 13rem)) minmax(0, 1fr) auto;
+  grid-template-areas: "head text tags";
+}
+.w-head { grid-area: head; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
+.w-text { grid-area: text; }
+.w-tags { grid-area: tags; display: flex; gap: 4px; }
 .w-word { font-size: 1.08rem; font-weight: 650; color: var(--primary-ink); word-break: break-word; }
 .w-phon { font-family: "Lucida Sans Unicode", "Segoe UI", "DejaVu Sans", serif; font-size: .85rem; color: #7986cb; }
 .w-say { border: none; background: none; cursor: pointer; padding: 0 2px; font-size: .95rem; opacity: .4; align-self: center; }
 .w-say:hover { opacity: 1; }
-.w-mean { color: var(--ink-2); margin-top: 2px; word-break: break-word; }
+.w-mean { color: var(--ink-2); word-break: break-word; }
 .w-syn { color: #6271c4; font-size: .85rem; margin-top: 2px; }
 .w-ex { color: var(--muted); font-size: .85rem; font-style: italic; margin-top: 2px; }
 .w-star, .w-unwrong {
@@ -191,7 +198,7 @@ body.nav-folded { --topbar: 0px; }
 }
 .w-star:hover { color: var(--star); }
 .wcard.starred .w-star { color: var(--star); }
-.w-unwrong { font-size: .8rem; color: var(--good); border: 1px solid #a5d6a7; border-radius: 12px; padding: 1px 8px; margin-top: 3px; }
+.w-unwrong { font-size: .8rem; color: var(--good); border: 1px solid #a5d6a7; border-radius: 12px; padding: 1px 8px; white-space: nowrap; }
 .w-unwrong:hover { background: var(--good); color: #fff; }
 .hide-mean .wcard:not(.peek) .w-mean,
 .hide-mean .wcard:not(.peek) .w-syn,
@@ -415,7 +422,7 @@ body.nav-folded { --topbar: 0px; }
 #mq-chunks { margin: -2px 0 6px 96px; }
 #mq-chunks button.on { background: var(--primary-soft); color: var(--primary-ink); border-color: var(--primary); }
 .check { display: flex; align-items: center; gap: 8px; font-size: .9rem; margin: 8px 0; cursor: pointer; }
-.row { display: flex; gap: 8px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; }
 .drop {
   display: block; padding: 26px 16px; text-align: center; color: var(--ink-2); cursor: pointer;
   border: 2px dashed #c5cae9; border-radius: 12px; background: #fafbff; transition: background .15s, border-color .15s;
@@ -481,6 +488,8 @@ body.nav-folded { --topbar: 0px; }
   .w-actions .btn { flex: 1; }
   .tabs button { padding: 8px 10px; }
   .w-no { min-width: 28px; }
+  .w-body { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "head tags" "text text"; }   /* 手机太窄：释义放回单词下面 */
+  .wcard { contain-intrinsic-size: auto 52px; }
   .float-bar { bottom: 10px; gap: 4px; padding: 6px; }
   .float-bar button { min-width: 36px; padding: 0 8px; font-size: .85rem; }
   .q-word { font-size: 1.8rem; }
