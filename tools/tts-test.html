@@ -103,7 +103,7 @@
     ['lang=en_US（下划线）', function (u) { u.lang = 'en_US'; }],
     ['lang=en', function (u) { u.lang = 'en'; }],
     ['先 cancel() 再马上读（lang=en-US）', function (u) { u.lang = 'en-US'; }, 'cancel'],
-    ['点完等 1 秒再读（lang=en-US；连读、自动发音都是延后读的）', function (u) { u.lang = 'en-US'; }, 'delay']
+    ['点完等 1 秒再读（lang=en-US；连读就是这样延后读的）', function (u) { u.lang = 'en-US'; }, 'delay']
   ];
   tests.forEach(function (t, i) {
     var b = document.createElement('button');
